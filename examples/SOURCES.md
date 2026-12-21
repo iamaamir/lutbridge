@@ -45,6 +45,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Source: [File:Sloping Sand (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg)
 - License: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - Used in: [film-08/example-1.jpg](film-08/example-1.jpg), [teal-orange/example-2.jpg](teal-orange/example-2.jpg), [golden-hour/example-1.jpg](golden-hour/example-1.jpg)
+- Also used in: [teal-orange-enhanced/example-1.jpg](teal-orange-enhanced/example-1.jpg), [teal-orange-enhanced/core-vs-enhanced.jpg](teal-orange-enhanced/core-vs-enhanced.jpg)
 
 ## Canal in Burano.JPG
 
@@ -159,6 +160,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Source: [File:Smiling woman with curly hair relaxing in a garden.jpg](https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg)
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - Used in: [film-03/example-1.jpg](film-03/example-1.jpg), [portrait/example-1.jpg](portrait/example-1.jpg), [golden-hour/example-2.jpg](golden-hour/example-2.jpg)
+- Also used in: [teal-orange-enhanced/example-3.jpg](teal-orange-enhanced/example-3.jpg)
 
 ## Turquoise sea at San Gemiliano beach, Tortolì, Sardinia, Italy.jpg
 
@@ -185,3 +187,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 ## Night street
 - Photographer: Aamir Khan ([@iamaamir](https://github.com/iamaamir)). Used with permission for this project; no separate reuse license is granted.
 - Used in: [cinematic-night-enhanced/example-3.jpg](cinematic-night-enhanced/example-3.jpg).
+
+## Orange building
+- Photographer: Aamir Khan ([@iamaamir](https://github.com/iamaamir)). Used with permission for this project; no separate reuse license is granted.
+- Used in: [teal-orange-enhanced/example-2.jpg](teal-orange-enhanced/example-2.jpg), [teal-orange-enhanced/core-vs-enhanced.jpg](teal-orange-enhanced/core-vs-enhanced.jpg).

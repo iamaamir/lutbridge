@@ -4,6 +4,8 @@ A restrained teal-and-orange palette with cooler shadows, warmer highlights and 
 
 **[Download teal-orange.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/teal-orange/teal-orange.cube)**
 
+For richer teal blues and cleaner neutral highlights, try [Teal & Orange Enhanced](../teal-orange-enhanced/). This original Core LUT is unchanged.
+
 ## When to use or avoid
 
 - **Use:** Street scenes, sunsets and architecture with complementary warm and cool colors. Adds teal shadows and warm highlights.

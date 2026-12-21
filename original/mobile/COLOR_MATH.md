@@ -88,6 +88,10 @@ RGB bounds use the encoded source.
 - Opponent vector: (0.91−0.42c)[(1−A−B)v+C(AT+BO)] + m[q(−0.024,−0.012)+p(0.018,0.027)].
 - The cool-side chroma reduction leaves room for hue movement rather than forcing saturated colors against the RGB boundary.
 
+### Teal & Orange Enhanced
+
+An independent design with a bounded blue-to-teal RGB channel mix, partial lightness compensation, selective warm enrichment and skin-like hue protection. See the [Enhanced color mathematics and validation](teal-orange-enhanced/COLOR_MATH.md).
+
 ### Bleach Bypass
 
 - Tone k=0.96, u=0.005 (guarded).
