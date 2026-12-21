@@ -12,6 +12,36 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 The previews are resized to 760 × 760 pixels. All metrics below use the original full-resolution chart exports (3040 × 3040 pixels).
 
+## Color conversion
+
+![Input and output color swatches calculated from the LUT](color-conversion.png)
+
+Representative 8-bit sRGB input and output values at 100% strength, calculated from the published CUBE using trilinear interpolation and rounded to the nearest integer. Skin-like, foliage and sky samples are illustrative RGB values, not measured real-world subjects. These are numerical predictions, not new application validation.
+
+<details>
+<summary>RGB values and channel changes</summary>
+
+| Sample | Input RGB | Output RGB | ΔR, ΔG, ΔB |
+| --- | --- | --- | --- |
+| Black | 0, 0, 0 | 10, 24, 28 | +10, +24, +28 |
+| Deep grey | 32, 32, 32 | 26, 43, 46 | -6, +11, +14 |
+| Dark grey | 64, 64, 64 | 64, 76, 72 | +0, +12, +8 |
+| Mid grey | 128, 128, 128 | 160, 155, 129 | +32, +27, +1 |
+| Light grey | 192, 192, 192 | 205, 201, 183 | +13, +9, -9 |
+| White | 255, 255, 255 | 255, 255, 255 | +0, +0, +0 |
+| Red | 255, 0, 0 | 255, 80, 33 | +0, +80, +33 |
+| Green | 0, 255, 0 | 130, 250, 84 | +130, -5, +84 |
+| Blue | 0, 0, 255 | 109, 10, 245 | +109, +10, -10 |
+| Cyan | 0, 255, 255 | 118, 255, 253 | +118, +0, -2 |
+| Magenta | 255, 0, 255 | 255, 90, 245 | +0, +90, -10 |
+| Yellow | 255, 255, 0 | 255, 251, 100 | +0, -4, +100 |
+| Light skin-like | 215, 166, 131 | 220, 185, 133 | +5, +19, +2 |
+| Deep skin-like | 96, 61, 43 | 108, 73, 55 | +12, +12, +12 |
+| Foliage | 80, 120, 50 | 92, 149, 54 | +12, +29, +4 |
+| Sky | 85, 155, 210 | 142, 175, 196 | +57, +20, -14 |
+
+</details>
+
 ## Technical specifications
 
 | Property | Value |

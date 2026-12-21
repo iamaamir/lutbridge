@@ -12,6 +12,36 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 05.
 
 The previews are 760 × 760 pixels. The LUT preview was rendered numerically, **not exported from Snapseed**. Metrics were calculated using the full-resolution 3040 × 3040 sRGB TIFF and the reference chart.
 
+## Color conversion
+
+![Input and output color swatches calculated from the LUT](color-conversion.png)
+
+Representative 8-bit sRGB input and output values at 100% strength, calculated from the published CUBE using trilinear interpolation and rounded to the nearest integer. Skin-like, foliage and sky samples are illustrative RGB values, not measured real-world subjects. These are numerical predictions, not new application validation.
+
+<details>
+<summary>RGB values and channel changes</summary>
+
+| Sample | Input RGB | Output RGB | ΔR, ΔG, ΔB |
+| --- | --- | --- | --- |
+| Black | 0, 0, 0 | 29, 28, 24 | +29, +28, +24 |
+| Deep grey | 32, 32, 32 | 48, 47, 40 | +16, +15, +8 |
+| Dark grey | 64, 64, 64 | 72, 76, 64 | +8, +12, +0 |
+| Mid grey | 128, 128, 128 | 151, 160, 143 | +23, +32, +15 |
+| Light grey | 192, 192, 192 | 222, 227, 219 | +30, +35, +27 |
+| White | 255, 255, 255 | 255, 255, 255 | +0, +0, +0 |
+| Red | 255, 0, 0 | 255, 95, 0 | +0, +95, +0 |
+| Green | 0, 255, 0 | 0, 255, 3 | +0, +0, +3 |
+| Blue | 0, 0, 255 | 59, 113, 255 | +59, +113, +0 |
+| Cyan | 0, 255, 255 | 176, 255, 252 | +176, +0, -3 |
+| Magenta | 255, 0, 255 | 255, 0, 255 | +0, +0, +0 |
+| Yellow | 255, 255, 0 | 255, 255, 0 | +0, +0, +0 |
+| Light skin-like | 215, 166, 131 | 253, 195, 135 | +38, +29, +4 |
+| Deep skin-like | 96, 61, 43 | 112, 71, 41 | +16, +10, -2 |
+| Foliage | 80, 120, 50 | 68, 147, 29 | -12, +27, -21 |
+| Sky | 85, 155, 210 | 137, 203, 232 | +52, +48, +22 |
+
+</details>
+
 ## Technical specifications
 
 | Property | Value |
