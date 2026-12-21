@@ -10,7 +10,7 @@ args=parser.parse_args()
 src=args.source
 files={'orange-building':src/'reference.jpg', **{x:src/'showcases'/f'{x}.jpg' for x in ['temple','beach','portrait','night-street','rampur-station','snow-mountain','atrium']}}
 scratch=tempfile.TemporaryDirectory(); variants=Path(scratch.name)
-show={'documentary':'temple','portrait':'portrait','cinematic-night':'night-street','silver-gelatin':'snow-mountain'}
+show={'documentary':'temple','portrait':'portrait','cinematic-night':'night-street','silver-gelatin':'snow-mountain','teal-orange':'night-street','bleach-bypass':'atrium','cross-process':'beach','vintage-fade':'rampur-station','golden-hour':'beach'}
 img_metrics={}
 for name,path in files.items():
     im=Image.open(path).convert('RGB'); rgb=np.asarray(im)/255
@@ -36,35 +36,40 @@ def font(n,b=False):
     except OSError:
         return ImageFont.load_default(size=n)
 def pair_sheet():
-    sheet=Image.new('RGB',(1500,1220),'#f5f4f0'); d=ImageDraw.Draw(sheet)
+    sheet=Image.new('RGB',(1800,1195),'#f5f4f0'); d=ImageDraw.Draw(sheet)
     d.text((24,15),'LUTBridge | Original mobile collection',font=font(32,True),fill='#242424')
     d.text((24,59),'Source (left) / Original LUT at 100% (right)',font=font(21),fill='#525252')
     for i,look in enumerate(g.LOOKS):
-        x=(i%2)*750;y=(i//2)*550+100
-        d.text((x+20,y),g.NAMES[look],font=font(28,True),fill='#242424')
+        x=(i%3)*600;y=(i//3)*365+100
+        d.text((x+20,y),g.NAMES[look],font=font(26,True),fill='#242424')
         for k,path in enumerate([files[show[look]],root/look/'showcase.jpg']):
-            im=Image.open(path); im.thumbnail((352,465),Image.Resampling.LANCZOS)
-            sheet.paste(im,(x+18+k*366+(352-im.width)//2,y+46+(465-im.height)//2))
+            im=Image.open(path); im.thumbnail((280,300),Image.Resampling.LANCZOS)
+            sheet.paste(im,(x+16+k*289+(280-im.width)//2,y+42+(300-im.height)//2))
     sheet.save(root/'showcases.jpg',quality=86,subsampling=0,optimize=True,icc_profile=Image.open(files['portrait']).info['icc_profile'])
 pair_sheet()
-sheet=Image.new('RGB',(1500,8*220+40),'#f5f4f0');d=ImageDraw.Draw(sheet)
-for j,(name,path) in enumerate(files.items()):
-    y=j*220+35
-    for i,p in enumerate([path]+[variants/f'{name}-{look}.jpg' for look in g.LOOKS]):
-        im=Image.open(p);im.thumbnail((288,192),Image.Resampling.LANCZOS)
-        sheet.paste(im,(i*300+(300-im.width)//2,y+(192-im.height)//2))
-        d.text((i*300+8,y+193),name if i==0 else g.NAMES[g.LOOKS[i-1]],font=font(14),fill='#222')
-sheet.save(root/'validation'/'all-photos.jpg',quality=85,optimize=True,icc_profile=Image.open(files['portrait']).info['icc_profile'])
+
+def review_sheet(looks, filename):
+    sheet=Image.new('RGB',(300*(len(looks)+1),8*220+40),'#f5f4f0');d=ImageDraw.Draw(sheet)
+    for j,(name,path) in enumerate(files.items()):
+        y=j*220+35
+        for i,p in enumerate([path]+[variants/f'{name}-{look}.jpg' for look in looks]):
+            im=Image.open(p);im.thumbnail((288,192),Image.Resampling.LANCZOS)
+            sheet.paste(im,(i*300+(300-im.width)//2,y+(192-im.height)//2))
+            d.text((i*300+8,y+193),name if i==0 else g.NAMES[looks[i-1]],font=font(14),fill='#222')
+    sheet.save(root/'validation'/filename,quality=85,optimize=True,icc_profile=Image.open(files['portrait']).info['icc_profile'])
+
+review_sheet(g.LOOKS[:4], 'all-photos.jpg')
+review_sheet(g.LOOKS[4:], 'all-classic-photos.jpg')
 (root/'validation'/'photo-metrics.json').write_text(json.dumps(img_metrics,indent=2)+'\n')
-# Common comparison: original at top, 2×2 outputs below.
-sheet=Image.new('RGB',(1440,1200),'#f5f4f0');d=ImageDraw.Draw(sheet)
-d.text((20,10),'LUTBridge | Same photograph, four looks',font=font(32,True),fill='#222')
+# Common comparison: original at top, three-by-three outputs below.
+sheet=Image.new('RGB',(1800,1370),'#f5f4f0');d=ImageDraw.Draw(sheet)
+d.text((20,10),'LUTBridge | Same photograph, nine looks',font=font(32,True),fill='#222')
 ims=[('Source',files['orange-building'])]+[(g.NAMES[k],root/k/'comparison.jpg') for k in g.LOOKS]
 for i,(label,path) in enumerate(ims):
-    if i==0: x,y,w=360,57,720
-    else: x,y,w=((i-1)%2)*720,440+((i-1)//2)*375,720
-    img=Image.open(path);img.thumbnail((700,345),Image.Resampling.LANCZOS);sheet.paste(img,(x+10,y))
-    d.text((x+10,y+348),label,font=font(21,True),fill='#222')
+    if i==0: x,y,w=600,58,600
+    else: x,y,w=((i-1)%3)*600,385+((i-1)//3)*320,600
+    img=Image.open(path);img.thumbnail((580,288),Image.Resampling.LANCZOS);sheet.paste(img,(x+10,y))
+    d.text((x+10,y+290),label,font=font(21,True),fill='#222')
 sheet.save(root/'comparison.jpg',quality=85,subsampling=0,optimize=True,icc_profile=Image.open(files['orange-building']).info['icc_profile'])
 
 # Representative colors; skin-like RGB values are not measured skin.

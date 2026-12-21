@@ -27,7 +27,7 @@ Prior to Oklab conversion in the color looks, a blue-boundary protection mixture
 - Let b = s(0.05,0.22,B−max(R,G)) and d = 1−s(0.015,0.15,min(R,G)), using encoded RGB.
 - In linear light, mix a fraction 0.065bd toward the equal-channel gray Y. This provides margin near the non-convex blue cusp of the gamut.
 
-Given target Oklab (L,a,b), if the linear RGB output is outside sRGB, search for a chroma multiplier in [0,1] with 25 bisection iterations, retaining an in-gamut lower bound. Use (L,sa,sb), preserving the target hue and lightness at this step. This is a conservative bounded search, not a claim to find the global maximum feasible chroma along every ray. No per-channel clipping is used other than floating-point roundoff at encoding. Exact source black and white are preserved.
+Given target Oklab (L,a,b), if the linear RGB output is outside sRGB, search for a chroma multiplier in [0,1] with 25 bisection iterations, retaining an in-gamut lower bound. Use (L,sa,sb), preserving the target hue and lightness at this step. This is a conservative bounded search, not a claim to find the global maximum feasible chroma along every ray. No per-channel clipping is used other than floating-point roundoff at encoding. Exact source black and white are preserved except for the intentional endpoint compression in Vintage Fade.
 
 ## Documentary
 
@@ -63,8 +63,55 @@ Intent: separate mixed warm and cool lighting without tinting absolute black or 
 
 Compute linear-light luminance Y, take L = cube_root(Y), and apply T(L; 0.95, 0.03). Cube the resulting neutral lightness and encode it as equal sRGB channels. This is a digital print-inspired monochrome conversion, not a physical model of silver halide film, paper, grain or development. A global LUT cannot add grain or depend on location or neighboring pixels.
 
+## Classic creative looks
+
+These five original transforms interpret widely used photographic aesthetics. They do not model particular film stocks, proprietary presets or chemical processes.
+
+Define D(h,t) as the shortest signed angular distance from target hue t. Let
+w(h,t,σ) = exp((cos(D(h,t))−1)/σ²), with σ in radians. All functions below use the Oklab L, opponent vector v=(a,b), chroma C=|v| and hue h after the shared blue-boundary pre-mixture.
+
+Common classic tint protection m = [1−0.85s(0.045,0.17,C)] × s(0,0.14,min(R,G,B)) × s(0,0.16,1−max(R,G,B)).
+Shadow q = s(0.03,0.20,L) × [1−s(0.30,0.70,L)].
+Highlight p = s(0.40,0.73,L) × [1−s(0.85,1.00,L)].
+RGB bounds use the encoded source.
+
+### Teal & Orange
+
+- Tone k=0.60, u=0.035 (guarded).
+- Cool weight c=w(h,240°,34°), warm weight w=w(h,50°,33°).
+- Edge e=s(0,0.22,min(R,G,B)) × s(0,0.22,1−max(R,G,B)).
+- Blend weights A=0.40ec and B=0.15ew. Unit vectors T and O point to 195° (teal) and 50° (orange).
+- Opponent vector: (0.91−0.42c)[(1−A−B)v+C(AT+BO)] + m[q(−0.024,−0.012)+p(0.018,0.027)].
+- The cool-side chroma reduction leaves room for hue movement rather than forcing saturated colors against the RGB boundary.
+
+### Bleach Bypass
+
+- Tone k=0.96, u=0.005 (guarded).
+- Opponent vector 0.53v, exact gray-axis behavior before sampling.
+- The result is a low-chroma, higher-contrast digital look, not a physical retained-silver process.
+
+### Cross Process
+
+- Tone k=0.72, u=0.015 (guarded).
+- Opponent vector 0.85v + m[q(0.018,−0.022)+p(−0.022,0.037)].
+- Separate cool/magenta shadows from yellow-green highlights.
+
+### Vintage Fade
+
+- Tone k=−0.32, u=0.025 (guarded).
+- Convert the resulting neutral lightness to encoded sRGB gray g, then compress it to (18+229g)/255. Decode and take the cube root to get the target Oklab L.
+- Opponent vector 0.66s(0,0.13,max(R,G,B))v + m[q(−0.007,0.010)+p(0.009,0.022)].
+- Source black and white are explicitly anchored at equal-channel 18/255 and 247/255. This intentional floor and ceiling are not clipping errors.
+
+### Golden Hour
+
+- Tone k=0.12, u=0.065 (guarded).
+- Warmth z=s(0.16,0.48,L) × [1−s(0.80,1,L)].
+- Opponent vector 0.96v + mz(0.014,0.034).
+- Warm the middle and upper tonal range while leaving pure black and white neutral.
+
 ## Grid and verification
 
-33³ uniformly spaced encoded sRGB samples, with red index varying fastest. Serialized values have eight decimal places. Independent trilinear interpolation is compared to the analytic function on the held-out and stress test sets; all nodes must be finite and in gamut, exact black/white endpoints must survive, neutral lightness must increase monotonically, and monochrome results must have identical channels. See [metrics.json](validation/metrics.json) for RGB errors and Euclidean Oklab distance (ΔE_OK, not CIEDE2000). The test thresholds are engineering tolerances, not just-noticeable-difference or application compatibility claims.
+33³ uniformly spaced encoded sRGB samples, with red index varying fastest. Serialized values have eight decimal places. Independent trilinear interpolation is compared to the analytic function on the held-out and stress test sets; all nodes must be finite and in gamut, each look must meet its specified black/white endpoints, neutral lightness must increase monotonically, and monochrome results must have identical channels. See [metrics.json](validation/metrics.json) for RGB errors and Euclidean Oklab distance (ΔE_OK, not CIEDE2000). The test thresholds are engineering tolerances, not just-noticeable-difference or application compatibility claims.
 
 Creative parameters are deliberately fixed. Use a native editor's LUT strength control to change intensity. The same LUT applied to other color spaces or in a different interpolation pipeline may not give the same result.

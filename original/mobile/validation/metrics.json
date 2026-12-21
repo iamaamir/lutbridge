@@ -50,6 +50,66 @@
       "min_gray_lightness_step": 9.441074992289078e-05,
       "all_grid_values_in_gamut": true,
       "exact_black_and_white": true
+    },
+    "teal-orange": {
+      "mean_absolute_rgb_error_8bit_held_out": 0.07532162924885169,
+      "p95_absolute_rgb_error_8bit_held_out": 0.24544148139837146,
+      "max_absolute_rgb_error_8bit_all": 3.1897114210419106,
+      "mean_delta_ok_held_out": 0.00021405447815216617,
+      "p95_delta_ok_held_out": 0.0005569884493720273,
+      "max_delta_ok_all": 0.00653948107722895,
+      "max_gray_channel_spread_8bit": 37.83289633656869,
+      "min_gray_lightness_step": 5.795689795384806e-05,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true
+    },
+    "bleach-bypass": {
+      "mean_absolute_rgb_error_8bit_held_out": 0.04910848858408597,
+      "p95_absolute_rgb_error_8bit_held_out": 0.1352149706631202,
+      "max_absolute_rgb_error_8bit_all": 0.8851323462353583,
+      "mean_delta_ok_held_out": 0.00016665640113277042,
+      "p95_delta_ok_held_out": 0.0004283040696373704,
+      "max_delta_ok_all": 0.003555189777851095,
+      "max_gray_channel_spread_8bit": 0.40113301730775824,
+      "min_gray_lightness_step": 6.942854602232096e-06,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true
+    },
+    "cross-process": {
+      "mean_absolute_rgb_error_8bit_held_out": 0.05425700242954623,
+      "p95_absolute_rgb_error_8bit_held_out": 0.16496512705271899,
+      "max_absolute_rgb_error_8bit_all": 1.2002286283418062,
+      "mean_delta_ok_held_out": 0.0001882645293217007,
+      "p95_delta_ok_held_out": 0.0004725410022686133,
+      "max_delta_ok_all": 0.004128079619414223,
+      "max_gray_channel_spread_8bit": 31.20011595161136,
+      "min_gray_lightness_step": 4.624961731580779e-05,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true
+    },
+    "vintage-fade": {
+      "mean_absolute_rgb_error_8bit_held_out": 0.035745597408242145,
+      "p95_absolute_rgb_error_8bit_held_out": 0.11606702890337213,
+      "max_absolute_rgb_error_8bit_all": 1.7016058816898092,
+      "mean_delta_ok_held_out": 0.00010895534465719499,
+      "p95_delta_ok_held_out": 0.0002608990996813339,
+      "max_delta_ok_all": 0.0033422508229926586,
+      "max_gray_channel_spread_8bit": 26.699542970122536,
+      "min_gray_lightness_step": 0.00017013958669154228,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": false
+    },
+    "golden-hour": {
+      "mean_absolute_rgb_error_8bit_held_out": 0.06407687801244014,
+      "p95_absolute_rgb_error_8bit_held_out": 0.2238042209078064,
+      "max_absolute_rgb_error_8bit_all": 3.6292412438174733,
+      "mean_delta_ok_held_out": 0.00013918240292909619,
+      "p95_delta_ok_held_out": 0.00035356525192389984,
+      "max_delta_ok_all": 0.004648729200323503,
+      "max_gray_channel_spread_8bit": 41.255543415516485,
+      "min_gray_lightness_step": 0.00013352436938862677,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true
     }
   }
 }

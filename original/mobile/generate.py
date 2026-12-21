@@ -1,4 +1,4 @@
-"""Generate four original, image-referred SDR sRGB LUTs.
+"""Generate original, image-referred SDR sRGB LUTs.
 
 Requires Python 3 and NumPy. The input and output are encoded sRGB,
 not scene-linear, RAW, HDR, or camera log. CUBE red index varies fastest.
@@ -25,8 +25,12 @@ RGB_TO_LMS /= RGB_TO_LMS.sum(axis=1, keepdims=True)
 LMS_TO_LAB[:, 2] = np.array([1.0, 0.0, 0.0]) - LMS_TO_LAB[:, :2].sum(axis=1)
 LAB_TO_LMS = np.linalg.inv(LMS_TO_LAB)
 LMS_TO_RGB = np.linalg.inv(RGB_TO_LMS)
-LOOKS = ("documentary", "portrait", "cinematic-night", "silver-gelatin")
-NAMES = dict(zip(LOOKS, ("Documentary", "Portrait", "Cinematic Night", "Silver Gelatin")))
+LOOKS = ("documentary", "portrait", "cinematic-night", "silver-gelatin",
+         "teal-orange", "bleach-bypass", "cross-process", "vintage-fade", "golden-hour")
+NAMES = dict(zip(LOOKS, ("Documentary", "Portrait", "Cinematic Night", "Silver Gelatin",
+                         "Teal & Orange", "Bleach Bypass", "Cross Process",
+                         "Vintage Fade", "Golden Hour")))
+
 SIZE = 33
 
 
@@ -98,6 +102,60 @@ def gamut_map(lab):
     return rgb
 
 
+def hue_distance(hue, target_degrees):
+    difference = hue - np.deg2rad(target_degrees)
+    return np.arctan2(np.sin(difference), np.cos(difference))
+
+
+def tint_guard(rgb, chroma):
+    """Smoothly taper creative color offsets near strong RGB boundaries."""
+    return ((1 - 0.85 * smoothstep(0.045, 0.17, chroma)) *
+            smoothstep(0, 0.14, rgb.min(axis=1)) *
+            smoothstep(0, 0.16, 1 - rgb.max(axis=1)))
+
+
+def classic_transform(look, l, ab, c, rgb):
+    h = np.arctan2(ab[:, 1], ab[:, 0])
+    guard = tint_guard(rgb, c)
+    shadow = smoothstep(0.03, 0.20, l) * (1 - smoothstep(0.30, 0.70, l))
+    highlight = smoothstep(0.40, 0.73, l) * (1 - smoothstep(0.85, 1.00, l))
+    if look == "teal-orange":
+        # Draw cool hues toward teal and warm hues toward orange.
+        cool = np.exp((np.cos(hue_distance(h, 240)) - 1) / np.deg2rad(34)**2)
+        warm = np.exp((np.cos(hue_distance(h, 50)) - 1) / np.deg2rad(33)**2)
+        edge = smoothstep(0, 0.22, rgb.min(axis=1)) * smoothstep(0, 0.22, 1-rgb.max(axis=1))
+        cool_mix, warm_mix = 0.40 * edge * cool, 0.15 * edge * warm
+        teal = np.array([np.cos(np.deg2rad(195)), np.sin(np.deg2rad(195))])
+        orange = np.array([np.cos(np.deg2rad(50)), np.sin(np.deg2rad(50))])
+        color = ((1-cool_mix-warm_mix)[:, None] * ab +
+                 c[:, None] * (cool_mix[:, None]*teal + warm_mix[:, None]*orange))
+        color *= (0.91 - 0.42*cool)[:, None]
+        color += guard[:, None] * (
+            shadow[:, None] * np.array([-0.024, -0.012]) +
+            highlight[:, None] * np.array([0.018, 0.027]))
+        return guarded_tone(l, rgb, 0.60, 0.035), color
+    if look == "bleach-bypass":
+        return guarded_tone(l, rgb, 0.96, 0.005), ab * 0.53
+    if look == "cross-process":
+        color = ab * 0.85 + guard[:, None] * (
+            shadow[:, None] * np.array([0.018, -0.022]) +
+            highlight[:, None] * np.array([-0.022, 0.037]))
+        return guarded_tone(l, rgb, 0.72, 0.015), color
+    if look == "vintage-fade":
+        # Intentionally lift neutral black to 18 and soften white to 247.
+        gray = encode_srgb(guarded_tone(l, rgb, -0.32, 0.025)**3)
+        target_l = np.cbrt(decode_srgb((18 + 229 * gray)/255))
+        color = ab * (0.66*smoothstep(0, 0.13, rgb.max(axis=1)))[:, None] + guard[:, None] * (
+            shadow[:, None] * np.array([-0.007, 0.010]) +
+            highlight[:, None] * np.array([0.009, 0.022]))
+        return target_l, color
+    if look == "golden-hour":
+        warmth = smoothstep(0.16, 0.48, l) * (1 - smoothstep(0.80, 1.00, l))
+        color = ab * 0.96 + (guard * warmth)[:, None] * np.array([0.014, 0.034])
+        return guarded_tone(l, rgb, 0.12, 0.065), color
+    raise ValueError(f"unknown classic look: {look}")
+
+
 def transform(srgb, look):
     """Apply the original analytic transform to any [...,3] sRGB array."""
     srgb = np.asarray(srgb, dtype=np.float64)
@@ -151,15 +209,17 @@ def transform(srgb, look):
         lab[:, 1:] += protect[:, None] * (
             low[:, None] * np.array([-0.014, -0.022]) +
             high[:, None] * np.array([0.009, 0.016]))
+    elif look in LOOKS[4:]:
+        lab[:, 0], lab[:, 1:] = classic_transform(look, l, ab, c, rgb)
     else:
         raise ValueError(f"unknown look: {look}")
     mapped = encode_srgb(gamut_map(lab))
     # Force exact achromatic endpoints and neutral ramps for neutral looks.
-    if look in ("documentary", "portrait"):
+    if look in ("documentary", "portrait", "bleach-bypass"):
         gray = encode_srgb(lab[neutral, 0] ** 3) if np.any(neutral) else np.empty(0)
         mapped[neutral] = gray[:, None]
-    mapped[np.all(rgb == 0, axis=1)] = 0
-    mapped[np.all(rgb == 1, axis=1)] = 1
+    mapped[np.all(rgb == 0, axis=1)] = 18/255 if look == "vintage-fade" else 0
+    mapped[np.all(rgb == 1, axis=1)] = 247/255 if look == "vintage-fade" else 1
     return mapped.reshape(shape)
 
 
@@ -229,13 +289,14 @@ def validate(directory):
         predicted = sample_cube(values, samples)
         assert np.all(np.isfinite(values)) and np.min(values) >= 0 and np.max(values) <= 1
         assert np.min(predicted) >= -1e-12 and np.max(predicted) <= 1 + 1e-12
-        assert np.array_equal(values[0, 0, 0], [0, 0, 0])
-        assert np.array_equal(values[-1, -1, -1], [1, 1, 1])
+        black, white = (18/255, 247/255) if look == "vintage-fade" else (0, 1)
+        assert np.max(np.abs(values[0, 0, 0] - black)) < 5.1e-9
+        assert np.max(np.abs(values[-1, -1, -1] - white)) < 5.1e-9
         assert np.max(np.abs(values - transform(grid(), look))) < 5.1e-9
         ramp = predicted[-len(gray):]
         neutral_l = to_oklab(decode_srgb(ramp))[:, 0]
         assert np.min(np.diff(neutral_l)) >= -1e-9
-        if look != "cinematic-night":
+        if look in ("documentary", "portrait", "bleach-bypass", "silver-gelatin"):
             assert np.max(np.ptp(ramp, axis=-1)) * 255 < 1.0
         if look == "silver-gelatin":
             assert np.max(np.ptp(predicted, axis=-1)) < 1e-12
@@ -252,7 +313,7 @@ def validate(directory):
             "max_gray_channel_spread_8bit": float(np.ptp(ramp, axis=-1).max()*255),
             "min_gray_lightness_step": float(np.diff(neutral_l).min()),
             "all_grid_values_in_gamut": True,
-            "exact_black_and_white": True,
+            "exact_black_and_white": look != "vintage-fade",
         }
         # Practical approximation gate; not a claim of perceptual invisibility.
         assert np.percentile(rgb_error[:len(held)], 95) < 0.5, look

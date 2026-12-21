@@ -23,6 +23,36 @@
     "output_pixels_all_black_pct": 0.008838383838383838,
     "output_pixels_all_white_pct": 0.0382996632996633
   },
+  "orange-building/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 5.472923681257014,
+    "output_pixels_any_channel_at_endpoint_pct": 0.15460157126823795,
+    "output_pixels_all_black_pct": 0.0002805836139169472,
+    "output_pixels_all_white_pct": 0.003367003367003367
+  },
+  "orange-building/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 5.472923681257014,
+    "output_pixels_any_channel_at_endpoint_pct": 0.04377104377104377,
+    "output_pixels_all_black_pct": 0.0002805836139169472,
+    "output_pixels_all_white_pct": 0.003367003367003367
+  },
+  "orange-building/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 5.472923681257014,
+    "output_pixels_any_channel_at_endpoint_pct": 0.10563973063973063,
+    "output_pixels_all_black_pct": 0.0002805836139169472,
+    "output_pixels_all_white_pct": 0.003367003367003367
+  },
+  "orange-building/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 5.472923681257014,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "orange-building/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 5.472923681257014,
+    "output_pixels_any_channel_at_endpoint_pct": 0.5116442199775534,
+    "output_pixels_all_black_pct": 0.0002805836139169472,
+    "output_pixels_all_white_pct": 0.003367003367003367
+  },
   "temple/documentary": {
     "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
     "output_pixels_any_channel_at_endpoint_pct": 0.0634567901234568,
@@ -46,6 +76,36 @@
     "output_pixels_any_channel_at_endpoint_pct": 0.010123456790123457,
     "output_pixels_all_black_pct": 0.0004938271604938272,
     "output_pixels_all_white_pct": 0.00962962962962963
+  },
+  "temple/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
+    "output_pixels_any_channel_at_endpoint_pct": 0.04049382716049383,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0022222222222222222
+  },
+  "temple/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
+    "output_pixels_any_channel_at_endpoint_pct": 0.010123456790123457,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0022222222222222222
+  },
+  "temple/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
+    "output_pixels_any_channel_at_endpoint_pct": 0.026172839506172843,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0022222222222222222
+  },
+  "temple/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "temple/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.5219753086419753,
+    "output_pixels_any_channel_at_endpoint_pct": 0.2782716049382716,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0022222222222222222
   },
   "beach/documentary": {
     "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
@@ -71,6 +131,36 @@
     "output_pixels_all_black_pct": 0.15583333333333332,
     "output_pixels_all_white_pct": 0.0011805555555555556
   },
+  "beach/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
+    "output_pixels_any_channel_at_endpoint_pct": 0.2515277777777778,
+    "output_pixels_all_black_pct": 0.009305555555555556,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "beach/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
+    "output_pixels_any_channel_at_endpoint_pct": 0.12111111111111111,
+    "output_pixels_all_black_pct": 0.009305555555555556,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "beach/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
+    "output_pixels_any_channel_at_endpoint_pct": 0.24430555555555555,
+    "output_pixels_all_black_pct": 0.009305555555555556,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "beach/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "beach/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.39965277777777775,
+    "output_pixels_any_channel_at_endpoint_pct": 0.3234722222222222,
+    "output_pixels_all_black_pct": 0.009305555555555556,
+    "output_pixels_all_white_pct": 0.0
+  },
   "portrait/documentary": {
     "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
     "output_pixels_any_channel_at_endpoint_pct": 0.010913799482056974,
@@ -93,6 +183,36 @@
     "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
     "output_pixels_any_channel_at_endpoint_pct": 0.000832408435072142,
     "output_pixels_all_black_pct": 0.000832408435072142,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "portrait/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
+    "output_pixels_any_channel_at_endpoint_pct": 0.007491675915649278,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "portrait/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0007399186089530152,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "portrait/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
+    "output_pixels_any_channel_at_endpoint_pct": 0.003792082870884203,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "portrait/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "portrait/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.019237883832778396,
+    "output_pixels_any_channel_at_endpoint_pct": 0.012301146873843876,
+    "output_pixels_all_black_pct": 0.0,
     "output_pixels_all_white_pct": 0.0
   },
   "night-street/documentary": {
@@ -119,6 +239,36 @@
     "output_pixels_all_black_pct": 0.0,
     "output_pixels_all_white_pct": 0.01045473000406009
   },
+  "night-street/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 1.4027608607389364,
+    "output_pixels_any_channel_at_endpoint_pct": 0.03603329273244011,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0008120178643930166
+  },
+  "night-street/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 1.4027608607389364,
+    "output_pixels_any_channel_at_endpoint_pct": 0.010251725537961835,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0008120178643930166
+  },
+  "night-street/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 1.4027608607389364,
+    "output_pixels_any_channel_at_endpoint_pct": 0.02953714981729598,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0008120178643930166
+  },
+  "night-street/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 1.4027608607389364,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "night-street/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 1.4027608607389364,
+    "output_pixels_any_channel_at_endpoint_pct": 0.17072675598863177,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0008120178643930166
+  },
   "rampur-station/documentary": {
     "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
     "output_pixels_any_channel_at_endpoint_pct": 0.012129629629629629,
@@ -141,6 +291,36 @@
     "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
     "output_pixels_any_channel_at_endpoint_pct": 0.00037037037037037035,
     "output_pixels_all_black_pct": 0.00037037037037037035,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "rampur-station/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
+    "output_pixels_any_channel_at_endpoint_pct": 0.009907407407407406,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "rampur-station/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0002777777777777778,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "rampur-station/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0044444444444444444,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "rampur-station/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "rampur-station/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.030185185185185186,
+    "output_pixels_any_channel_at_endpoint_pct": 0.06861111111111111,
+    "output_pixels_all_black_pct": 0.0,
     "output_pixels_all_white_pct": 0.0
   },
   "snow-mountain/documentary": {
@@ -167,6 +347,36 @@
     "output_pixels_all_black_pct": 0.03481481481481481,
     "output_pixels_all_white_pct": 0.0
   },
+  "snow-mountain/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.12407407407407409,
+    "output_pixels_any_channel_at_endpoint_pct": 0.038703703703703705,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "snow-mountain/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.12407407407407409,
+    "output_pixels_any_channel_at_endpoint_pct": 0.03342592592592592,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "snow-mountain/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.12407407407407409,
+    "output_pixels_any_channel_at_endpoint_pct": 0.08018518518518519,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "snow-mountain/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.12407407407407409,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "snow-mountain/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 0.12407407407407409,
+    "output_pixels_any_channel_at_endpoint_pct": 0.10805555555555556,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
   "atrium/documentary": {
     "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
     "output_pixels_any_channel_at_endpoint_pct": 0.5413888888888889,
@@ -190,5 +400,35 @@
     "output_pixels_any_channel_at_endpoint_pct": 0.3415740740740741,
     "output_pixels_all_black_pct": 0.005555555555555556,
     "output_pixels_all_white_pct": 0.33601851851851855
+  },
+  "atrium/teal-orange": {
+    "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
+    "output_pixels_any_channel_at_endpoint_pct": 0.5173148148148148,
+    "output_pixels_all_black_pct": 0.0005555555555555556,
+    "output_pixels_all_white_pct": 0.037592592592592594
+  },
+  "atrium/bleach-bypass": {
+    "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
+    "output_pixels_any_channel_at_endpoint_pct": 0.34546296296296297,
+    "output_pixels_all_black_pct": 0.0005555555555555556,
+    "output_pixels_all_white_pct": 0.037592592592592594
+  },
+  "atrium/cross-process": {
+    "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
+    "output_pixels_any_channel_at_endpoint_pct": 0.480462962962963,
+    "output_pixels_all_black_pct": 0.0005555555555555556,
+    "output_pixels_all_white_pct": 0.037592592592592594
+  },
+  "atrium/vintage-fade": {
+    "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
+    "output_pixels_any_channel_at_endpoint_pct": 0.0,
+    "output_pixels_all_black_pct": 0.0,
+    "output_pixels_all_white_pct": 0.0
+  },
+  "atrium/golden-hour": {
+    "input_pixels_any_channel_at_endpoint_pct": 2.1578703703703703,
+    "output_pixels_any_channel_at_endpoint_pct": 0.5653703703703703,
+    "output_pixels_all_black_pct": 0.0005555555555555556,
+    "output_pixels_all_white_pct": 0.037592592592592594
   }
 }
