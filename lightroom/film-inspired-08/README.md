@@ -6,9 +6,9 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 08.
 
 ## Color chart comparison
 
-| Lightroom export | Software-rendered LUT preview |
+| Reference chart | LUT preview (software-rendered) |
 | :---: | :---: |
-| ![Lightroom reference chart](lightroom-chart.png) | ![LUT simulation](lut-preview.png) |
+| ![Reference chart](lightroom-chart.png) | ![LUT simulation](lut-preview.png) |
 
 The previews are 760 × 760 pixels. The LUT preview was rendered numerically, **not exported from Snapseed**. Metrics were calculated using the full-resolution 3040 × 3040 sRGB TIFF and the reference chart.
 

@@ -6,9 +6,9 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 ## Color chart comparison
 
-| Lightroom Film-Inspired 04 | Snapseed with Film 04 |
+| Reference chart | Snapseed chart |
 | :---: | :---: |
-| ![Lightroom rendered chart](lightroom-chart.png) | ![Snapseed rendered chart](snapseed-chart.png) |
+| ![Reference chart](lightroom-chart.png) | ![Snapseed rendered chart](snapseed-chart.png) |
 
 The previews are resized to 760 × 760 pixels. All metrics below use the original full-resolution chart exports (3040 × 3040 pixels).
 
@@ -29,7 +29,7 @@ The previews are resized to 760 × 760 pixels. All metrics below use the origina
 | Metric | Result |
 | --- | ---: |
 | Mean RGB reconstruction error vs. TIFF (fit) | 0.0242 / 255 |
-| Mean RGB error, Lightroom vs. Snapseed chart | 0.4615 / 255 |
+| Mean RGB error, reference vs. Snapseed chart | 0.4615 / 255 |
 | Mean CIEDE2000 color difference, chart | 0.2191 |
 | Chart colors within ΔE₀₀ 1 | 97.87% |
 | Chart colors within ΔE₀₀ 2 | 99.94% |

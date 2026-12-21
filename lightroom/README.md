@@ -19,7 +19,7 @@ Independent color transformations for Snapseed and other editors that support CU
 | [Film 11](film-inspired-11/) | [Download](film-inspired-11/Film_11.cube) | 0.0436 | 0.0116 | Numerical chart fit only |
 | [Film 12](film-inspired-12/) | [Download](film-inspired-12/Film_12.cube) | 0.0373 | 0.0158 | Numerical chart fit only |
 
-Fit errors compare reconstructed values to sampled TIFF chart averages; they are not independent application or photograph accuracy measurements. Film 04 retains its original tested LUT. Other look pages provide Lightroom chart previews and software-rendered LUT simulations, rather than claiming unperformed Snapseed tests.
+Fit errors compare reconstructed values to sampled TIFF chart averages; they are not independent application or photograph accuracy measurements. Film 04 retains its original tested LUT. Other look pages provide reference chart previews and software-rendered LUT simulations, rather than claiming unperformed Snapseed tests.
 
 These experimental LUTs approximate rendered SDR sRGB color transformations. They do not contain original Adobe profile files and are not official Adobe products. Rights to redistribute the referenced color rendering have not been independently confirmed. No rights in third-party profiles are asserted or granted.
 
