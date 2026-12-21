@@ -4,6 +4,12 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 **[Download Film_04.cube](Film_04.cube)**
 
+## Photo preview
+
+[![Film 04 applied to the comparison photograph](../comparison/Film_04.jpg)](../comparison/Film_04.jpg)
+
+[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+
 ## Color chart comparison
 
 | Reference chart | Snapseed chart |

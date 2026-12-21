@@ -2,6 +2,14 @@
 
 Independent color transformations for Snapseed and other editors that support CUBE files. Each LUT is a 33³ SDR sRGB transform.
 
+## Photo comparison
+
+[![Same photograph with all 12 Film-Inspired LUTs at 100% strength](comparison/comparison.jpg)](comparison/comparison.jpg)
+
+[View larger individual previews and the reference photograph](comparison/)
+
+Photograph: [*Colourful streetscape* by McKay Savage](https://commons.wikimedia.org/wiki/File:Colourful_streetscape_(5089612436).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized and color-managed to sRGB; LUT previews also have the respective LUT applied. The previews are software-rendered, not individual Snapseed tests.
+
 ## Film-Inspired collection (12 looks)
 
 | Look | CUBE | Mean RGB fit error / 255 | Mean CIEDE2000 fit error | Application validation |

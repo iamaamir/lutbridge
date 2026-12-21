@@ -4,6 +4,12 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 05.
 
 **[Download Film_05.cube](Film_05.cube)**
 
+## Photo preview
+
+[![Film 05 applied to the comparison photograph](../comparison/Film_05.jpg)](../comparison/Film_05.jpg)
+
+[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+
 ## Color chart comparison
 
 | Reference chart | LUT preview (software-rendered) |
