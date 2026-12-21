@@ -1,0 +1,842 @@
+{
+  "documentary": [
+    {
+      "sample": "Black",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sample": "Deep gray",
+      "input": [
+        32,
+        32,
+        32
+      ],
+      "output": [
+        31,
+        31,
+        31
+      ]
+    },
+    {
+      "sample": "Dark gray",
+      "input": [
+        64,
+        64,
+        64
+      ],
+      "output": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "sample": "Mid gray",
+      "input": [
+        128,
+        128,
+        128
+      ],
+      "output": [
+        133,
+        133,
+        133
+      ]
+    },
+    {
+      "sample": "Light gray",
+      "input": [
+        192,
+        192,
+        192
+      ],
+      "output": [
+        199,
+        199,
+        199
+      ]
+    },
+    {
+      "sample": "White",
+      "input": [
+        255,
+        255,
+        255
+      ],
+      "output": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "sample": "Red",
+      "input": [
+        255,
+        0,
+        0
+      ],
+      "output": [
+        248,
+        39,
+        28
+      ]
+    },
+    {
+      "sample": "Green",
+      "input": [
+        0,
+        255,
+        0
+      ],
+      "output": [
+        58,
+        253,
+        52
+      ]
+    },
+    {
+      "sample": "Blue",
+      "input": [
+        0,
+        0,
+        255
+      ],
+      "output": [
+        14,
+        37,
+        237
+      ]
+    },
+    {
+      "sample": "Cyan",
+      "input": [
+        0,
+        255,
+        255
+      ],
+      "output": [
+        62,
+        253,
+        253
+      ]
+    },
+    {
+      "sample": "Magenta",
+      "input": [
+        255,
+        0,
+        255
+      ],
+      "output": [
+        249,
+        46,
+        249
+      ]
+    },
+    {
+      "sample": "Yellow",
+      "input": [
+        255,
+        255,
+        0
+      ],
+      "output": [
+        254,
+        255,
+        61
+      ]
+    },
+    {
+      "sample": "Light skin-like",
+      "input": [
+        215,
+        166,
+        131
+      ],
+      "output": [
+        217,
+        172,
+        139
+      ]
+    },
+    {
+      "sample": "Deep skin-like",
+      "input": [
+        96,
+        61,
+        43
+      ],
+      "output": [
+        95,
+        62,
+        45
+      ]
+    },
+    {
+      "sample": "Foliage",
+      "input": [
+        80,
+        120,
+        50
+      ],
+      "output": [
+        85,
+        122,
+        58
+      ]
+    },
+    {
+      "sample": "Sky",
+      "input": [
+        85,
+        155,
+        210
+      ],
+      "output": [
+        95,
+        160,
+        211
+      ]
+    }
+  ],
+  "portrait": [
+    {
+      "sample": "Black",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sample": "Deep gray",
+      "input": [
+        32,
+        32,
+        32
+      ],
+      "output": [
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "sample": "Dark gray",
+      "input": [
+        64,
+        64,
+        64
+      ],
+      "output": [
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "sample": "Mid gray",
+      "input": [
+        128,
+        128,
+        128
+      ],
+      "output": [
+        131,
+        131,
+        131
+      ]
+    },
+    {
+      "sample": "Light gray",
+      "input": [
+        192,
+        192,
+        192
+      ],
+      "output": [
+        190,
+        190,
+        190
+      ]
+    },
+    {
+      "sample": "White",
+      "input": [
+        255,
+        255,
+        255
+      ],
+      "output": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "sample": "Red",
+      "input": [
+        255,
+        0,
+        0
+      ],
+      "output": [
+        251,
+        28,
+        19
+      ]
+    },
+    {
+      "sample": "Green",
+      "input": [
+        0,
+        255,
+        0
+      ],
+      "output": [
+        73,
+        251,
+        66
+      ]
+    },
+    {
+      "sample": "Blue",
+      "input": [
+        0,
+        0,
+        255
+      ],
+      "output": [
+        14,
+        44,
+        230
+      ]
+    },
+    {
+      "sample": "Cyan",
+      "input": [
+        0,
+        255,
+        255
+      ],
+      "output": [
+        78,
+        252,
+        252
+      ]
+    },
+    {
+      "sample": "Magenta",
+      "input": [
+        255,
+        0,
+        255
+      ],
+      "output": [
+        246,
+        58,
+        245
+      ]
+    },
+    {
+      "sample": "Yellow",
+      "input": [
+        255,
+        255,
+        0
+      ],
+      "output": [
+        254,
+        254,
+        75
+      ]
+    },
+    {
+      "sample": "Light skin-like",
+      "input": [
+        215,
+        166,
+        131
+      ],
+      "output": [
+        215,
+        167,
+        133
+      ]
+    },
+    {
+      "sample": "Deep skin-like",
+      "input": [
+        96,
+        61,
+        43
+      ],
+      "output": [
+        106,
+        71,
+        53
+      ]
+    },
+    {
+      "sample": "Foliage",
+      "input": [
+        80,
+        120,
+        50
+      ],
+      "output": [
+        88,
+        124,
+        63
+      ]
+    },
+    {
+      "sample": "Sky",
+      "input": [
+        85,
+        155,
+        210
+      ],
+      "output": [
+        95,
+        156,
+        204
+      ]
+    }
+  ],
+  "cinematic-night": [
+    {
+      "sample": "Black",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sample": "Deep gray",
+      "input": [
+        32,
+        32,
+        32
+      ],
+      "output": [
+        19,
+        33,
+        42
+      ]
+    },
+    {
+      "sample": "Dark gray",
+      "input": [
+        64,
+        64,
+        64
+      ],
+      "output": [
+        54,
+        67,
+        76
+      ]
+    },
+    {
+      "sample": "Mid gray",
+      "input": [
+        128,
+        128,
+        128
+      ],
+      "output": [
+        141,
+        136,
+        132
+      ]
+    },
+    {
+      "sample": "Light gray",
+      "input": [
+        192,
+        192,
+        192
+      ],
+      "output": [
+        212,
+        201,
+        191
+      ]
+    },
+    {
+      "sample": "White",
+      "input": [
+        255,
+        255,
+        255
+      ],
+      "output": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "sample": "Red",
+      "input": [
+        255,
+        0,
+        0
+      ],
+      "output": [
+        243,
+        52,
+        39
+      ]
+    },
+    {
+      "sample": "Green",
+      "input": [
+        0,
+        255,
+        0
+      ],
+      "output": [
+        76,
+        251,
+        70
+      ]
+    },
+    {
+      "sample": "Blue",
+      "input": [
+        0,
+        0,
+        255
+      ],
+      "output": [
+        15,
+        46,
+        229
+      ]
+    },
+    {
+      "sample": "Cyan",
+      "input": [
+        0,
+        255,
+        255
+      ],
+      "output": [
+        49,
+        254,
+        254
+      ]
+    },
+    {
+      "sample": "Magenta",
+      "input": [
+        255,
+        0,
+        255
+      ],
+      "output": [
+        245,
+        61,
+        244
+      ]
+    },
+    {
+      "sample": "Yellow",
+      "input": [
+        255,
+        255,
+        0
+      ],
+      "output": [
+        254,
+        255,
+        70
+      ]
+    },
+    {
+      "sample": "Light skin-like",
+      "input": [
+        215,
+        166,
+        131
+      ],
+      "output": [
+        230,
+        171,
+        128
+      ]
+    },
+    {
+      "sample": "Deep skin-like",
+      "input": [
+        96,
+        61,
+        43
+      ],
+      "output": [
+        90,
+        66,
+        57
+      ]
+    },
+    {
+      "sample": "Foliage",
+      "input": [
+        80,
+        120,
+        50
+      ],
+      "output": [
+        86,
+        126,
+        59
+      ]
+    },
+    {
+      "sample": "Sky",
+      "input": [
+        85,
+        155,
+        210
+      ],
+      "output": [
+        102,
+        163,
+        213
+      ]
+    }
+  ],
+  "silver-gelatin": [
+    {
+      "sample": "Black",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sample": "Deep gray",
+      "input": [
+        32,
+        32,
+        32
+      ],
+      "output": [
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "sample": "Dark gray",
+      "input": [
+        64,
+        64,
+        64
+      ],
+      "output": [
+        58,
+        58,
+        58
+      ]
+    },
+    {
+      "sample": "Mid gray",
+      "input": [
+        128,
+        128,
+        128
+      ],
+      "output": [
+        137,
+        137,
+        137
+      ]
+    },
+    {
+      "sample": "Light gray",
+      "input": [
+        192,
+        192,
+        192
+      ],
+      "output": [
+        208,
+        208,
+        208
+      ]
+    },
+    {
+      "sample": "White",
+      "input": [
+        255,
+        255,
+        255
+      ],
+      "output": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "sample": "Red",
+      "input": [
+        255,
+        0,
+        0
+      ],
+      "output": [
+        136,
+        136,
+        136
+      ]
+    },
+    {
+      "sample": "Green",
+      "input": [
+        0,
+        255,
+        0
+      ],
+      "output": [
+        233,
+        233,
+        233
+      ]
+    },
+    {
+      "sample": "Blue",
+      "input": [
+        0,
+        0,
+        255
+      ],
+      "output": [
+        73,
+        73,
+        73
+      ]
+    },
+    {
+      "sample": "Cyan",
+      "input": [
+        0,
+        255,
+        255
+      ],
+      "output": [
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "sample": "Magenta",
+      "input": [
+        255,
+        0,
+        255
+      ],
+      "output": [
+        158,
+        158,
+        158
+      ]
+    },
+    {
+      "sample": "Yellow",
+      "input": [
+        255,
+        255,
+        0
+      ],
+      "output": [
+        251,
+        251,
+        251
+      ]
+    },
+    {
+      "sample": "Light skin-like",
+      "input": [
+        215,
+        166,
+        131
+      ],
+      "output": [
+        192,
+        192,
+        192
+      ]
+    },
+    {
+      "sample": "Deep skin-like",
+      "input": [
+        96,
+        61,
+        43
+      ],
+      "output": [
+        65,
+        65,
+        65
+      ]
+    },
+    {
+      "sample": "Foliage",
+      "input": [
+        80,
+        120,
+        50
+      ],
+      "output": [
+        114,
+        114,
+        114
+      ]
+    },
+    {
+      "sample": "Sky",
+      "input": [
+        85,
+        155,
+        210
+      ],
+      "output": [
+        162,
+        162,
+        162
+      ]
+    }
+  ]
+}
