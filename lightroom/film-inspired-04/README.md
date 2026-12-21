@@ -8,7 +8,7 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 | Reference chart | Snapseed chart |
 | :---: | :---: |
-| ![Reference chart](lightroom-chart.png) | ![Snapseed rendered chart](snapseed-chart.png) |
+| ![Reference chart](reference-chart.png) | ![Snapseed rendered chart](snapseed-chart.png) |
 
 The previews are resized to 760 × 760 pixels. All metrics below use the original full-resolution chart exports (3040 × 3040 pixels).
 
