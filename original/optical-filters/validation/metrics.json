@@ -1,0 +1,76 @@
+{
+  "grid_size": 33,
+  "held_out_random": 100000,
+  "stress_samples": 36097,
+  "filters": {
+    "red": {
+      "linear_rgb_weights": [
+        0.88,
+        0.11,
+        0.01
+      ],
+      "pure_primary_output_8bit": [
+        241,
+        93,
+        25
+      ],
+      "mean_absolute_rgb_error_8bit_held_out": 0.01859306427589004,
+      "p95_absolute_rgb_error_8bit_held_out": 0.06562531681222565,
+      "max_absolute_rgb_error_8bit_all": 0.2428778718247585,
+      "mean_delta_ok_held_out": 6.912197720919477e-05,
+      "p95_delta_ok_held_out": 0.0002566106249526349,
+      "max_delta_ok_all": 0.001153542648856587,
+      "max_neutral_ramp_error_8bit": 0.07051578749999891,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true,
+      "equal_output_channels": true,
+      "axis_monotonic": true
+    },
+    "green": {
+      "linear_rgb_weights": [
+        0.1,
+        0.85,
+        0.05
+      ],
+      "pure_primary_output_8bit": [
+        89,
+        237,
+        63
+      ],
+      "mean_absolute_rgb_error_8bit_held_out": 0.020803798613978602,
+      "p95_absolute_rgb_error_8bit_held_out": 0.06664879530082168,
+      "max_absolute_rgb_error_8bit_all": 0.1936888287481538,
+      "mean_delta_ok_held_out": 7.570216750479067e-05,
+      "p95_delta_ok_held_out": 0.0002538549931143161,
+      "max_delta_ok_all": 0.0009159359154510827,
+      "max_neutral_ramp_error_8bit": 0.08754022500000187,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true,
+      "equal_output_channels": true,
+      "axis_monotonic": true
+    },
+    "blue": {
+      "linear_rgb_weights": [
+        0.03,
+        0.17,
+        0.8
+      ],
+      "pure_primary_output_8bit": [
+        48,
+        115,
+        231
+      ],
+      "mean_absolute_rgb_error_8bit_held_out": 0.021581003545117602,
+      "p95_absolute_rgb_error_8bit_held_out": 0.06352769824288686,
+      "max_absolute_rgb_error_8bit_all": 0.19267975787031225,
+      "mean_delta_ok_held_out": 7.770289634908314e-05,
+      "p95_delta_ok_held_out": 0.00024383518722282386,
+      "max_delta_ok_all": 0.0009791461698581694,
+      "max_neutral_ramp_error_8bit": 0.11003250000000034,
+      "all_grid_values_in_gamut": true,
+      "exact_black_and_white": true,
+      "equal_output_channels": true,
+      "axis_monotonic": true
+    }
+  }
+}

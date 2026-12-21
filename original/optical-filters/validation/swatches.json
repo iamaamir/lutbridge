@@ -1,0 +1,194 @@
+[
+  {
+    "sample": "Black",
+    "input": [
+      0,
+      0,
+      0
+    ],
+    "neutral": 0,
+    "red": 0,
+    "green": 0,
+    "blue": 0
+  },
+  {
+    "sample": "Deep gray",
+    "input": [
+      32,
+      32,
+      32
+    ],
+    "neutral": 32,
+    "red": 32,
+    "green": 32,
+    "blue": 32
+  },
+  {
+    "sample": "Dark gray",
+    "input": [
+      64,
+      64,
+      64
+    ],
+    "neutral": 64,
+    "red": 64,
+    "green": 64,
+    "blue": 64
+  },
+  {
+    "sample": "Mid gray",
+    "input": [
+      128,
+      128,
+      128
+    ],
+    "neutral": 128,
+    "red": 128,
+    "green": 128,
+    "blue": 128
+  },
+  {
+    "sample": "Light gray",
+    "input": [
+      192,
+      192,
+      192
+    ],
+    "neutral": 192,
+    "red": 192,
+    "green": 192,
+    "blue": 192
+  },
+  {
+    "sample": "White",
+    "input": [
+      255,
+      255,
+      255
+    ],
+    "neutral": 255,
+    "red": 255,
+    "green": 255,
+    "blue": 255
+  },
+  {
+    "sample": "Red",
+    "input": [
+      255,
+      0,
+      0
+    ],
+    "neutral": 127,
+    "red": 241,
+    "green": 89,
+    "blue": 48
+  },
+  {
+    "sample": "Green",
+    "input": [
+      0,
+      255,
+      0
+    ],
+    "neutral": 220,
+    "red": 93,
+    "green": 237,
+    "blue": 115
+  },
+  {
+    "sample": "Blue",
+    "input": [
+      0,
+      0,
+      255
+    ],
+    "neutral": 76,
+    "red": 25,
+    "green": 63,
+    "blue": 231
+  },
+  {
+    "sample": "Cyan",
+    "input": [
+      0,
+      255,
+      255
+    ],
+    "neutral": 229,
+    "red": 97,
+    "green": 243,
+    "blue": 252
+  },
+  {
+    "sample": "Magenta",
+    "input": [
+      255,
+      0,
+      255
+    ],
+    "neutral": 145,
+    "red": 242,
+    "green": 108,
+    "blue": 235
+  },
+  {
+    "sample": "Yellow",
+    "input": [
+      255,
+      255,
+      0
+    ],
+    "neutral": 247,
+    "red": 254,
+    "green": 249,
+    "blue": 124
+  },
+  {
+    "sample": "Light skin-like",
+    "input": [
+      215,
+      166,
+      131
+    ],
+    "neutral": 176,
+    "red": 210,
+    "green": 170,
+    "blue": 141
+  },
+  {
+    "sample": "Deep skin-like",
+    "input": [
+      96,
+      61,
+      43
+    ],
+    "neutral": 69,
+    "red": 93,
+    "green": 65,
+    "blue": 49
+  },
+  {
+    "sample": "Foliage",
+    "input": [
+      80,
+      120,
+      50
+    ],
+    "neutral": 109,
+    "red": 85,
+    "green": 114,
+    "blue": 69
+  },
+  {
+    "sample": "Sky",
+    "input": [
+      85,
+      155,
+      210
+    ],
+    "neutral": 149,
+    "red": 98,
+    "green": 153,
+    "blue": 199
+  }
+]

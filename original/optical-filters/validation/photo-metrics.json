@@ -1,0 +1,122 @@
+{
+  "orange-building/red": {
+    "mean_8bit_gray": 123.07650112233445,
+    "black_pixels_pct": 0.01052188552188552,
+    "white_pixels_pct": 0.0558361391694725
+  },
+  "orange-building/green": {
+    "mean_8bit_gray": 145.74448653198652,
+    "black_pixels_pct": 0.0036475869809203146,
+    "white_pixels_pct": 0.031144781144781145
+  },
+  "orange-building/blue": {
+    "mean_8bit_gray": 157.92818041526374,
+    "black_pixels_pct": 0.01052188552188552,
+    "white_pixels_pct": 0.007575757575757576
+  },
+  "temple/red": {
+    "mean_8bit_gray": 134.95330987654322,
+    "black_pixels_pct": 0.0001234567901234568,
+    "white_pixels_pct": 0.022469135802469137
+  },
+  "temple/green": {
+    "mean_8bit_gray": 138.98433950617283,
+    "black_pixels_pct": 0.0002469135802469136,
+    "white_pixels_pct": 0.005432098765432099
+  },
+  "temple/blue": {
+    "mean_8bit_gray": 149.2333,
+    "black_pixels_pct": 0.0014814814814814814,
+    "white_pixels_pct": 0.009382716049382716
+  },
+  "beach/red": {
+    "mean_8bit_gray": 133.5372798611111,
+    "black_pixels_pct": 0.05083333333333333,
+    "white_pixels_pct": 0.0013194444444444445
+  },
+  "beach/green": {
+    "mean_8bit_gray": 155.26308541666666,
+    "black_pixels_pct": 0.10743055555555556,
+    "white_pixels_pct": 0.00048611111111111115
+  },
+  "beach/blue": {
+    "mean_8bit_gray": 172.21420208333333,
+    "black_pixels_pct": 0.15125,
+    "white_pixels_pct": 0.0019444444444444446
+  },
+  "portrait/red": {
+    "mean_8bit_gray": 117.20575286718461,
+    "black_pixels_pct": 0.0,
+    "white_pixels_pct": 0.0
+  },
+  "portrait/green": {
+    "mean_8bit_gray": 98.99744265630781,
+    "black_pixels_pct": 0.0004624491305956345,
+    "white_pixels_pct": 0.0
+  },
+  "portrait/blue": {
+    "mean_8bit_gray": 85.08657232704402,
+    "black_pixels_pct": 0.0014798372179060304,
+    "white_pixels_pct": 0.0
+  },
+  "night-street/red": {
+    "mean_8bit_gray": 83.17785322777101,
+    "black_pixels_pct": 0.0,
+    "white_pixels_pct": 0.016544863987007715
+  },
+  "night-street/green": {
+    "mean_8bit_gray": 72.94643219650833,
+    "black_pixels_pct": 0.0,
+    "white_pixels_pct": 0.006800649614291515
+  },
+  "night-street/blue": {
+    "mean_8bit_gray": 63.557366017052374,
+    "black_pixels_pct": 0.0005075111652456354,
+    "white_pixels_pct": 0.0063946406820950055
+  },
+  "rampur-station/red": {
+    "mean_8bit_gray": 153.34555462962962,
+    "black_pixels_pct": 0.00018518518518518518,
+    "white_pixels_pct": 0.0
+  },
+  "rampur-station/green": {
+    "mean_8bit_gray": 152.4490287037037,
+    "black_pixels_pct": 0.0002777777777777778,
+    "white_pixels_pct": 0.0
+  },
+  "rampur-station/blue": {
+    "mean_8bit_gray": 154.98956759259258,
+    "black_pixels_pct": 0.0012962962962962963,
+    "white_pixels_pct": 0.0
+  },
+  "snow-mountain/red": {
+    "mean_8bit_gray": 75.16415925925926,
+    "black_pixels_pct": 0.06296296296296296,
+    "white_pixels_pct": 0.0
+  },
+  "snow-mountain/green": {
+    "mean_8bit_gray": 88.96477777777778,
+    "black_pixels_pct": 0.011018518518518518,
+    "white_pixels_pct": 0.0
+  },
+  "snow-mountain/blue": {
+    "mean_8bit_gray": 120.95548796296296,
+    "black_pixels_pct": 0.0,
+    "white_pixels_pct": 0.0
+  },
+  "atrium/red": {
+    "mean_8bit_gray": 124.69470833333334,
+    "black_pixels_pct": 0.0024074074074074076,
+    "white_pixels_pct": 0.3957407407407408
+  },
+  "atrium/green": {
+    "mean_8bit_gray": 123.78623240740741,
+    "black_pixels_pct": 0.003611111111111111,
+    "white_pixels_pct": 0.2627777777777778
+  },
+  "atrium/blue": {
+    "mean_8bit_gray": 116.04972407407408,
+    "black_pixels_pct": 0.00787037037037037,
+    "white_pixels_pct": 0.09277777777777778
+  }
+}
