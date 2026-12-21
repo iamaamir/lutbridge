@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 02.
 
 **[Download Film_02.cube](Film_02.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Alpine lake.** Cool water against green slopes.
+
+[![Film 02 before and after: Alpine lake](../../examples/film-02/example-1.jpg)](../../examples/film-02/example-1.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Mountain_lake,_Mylgval_mountain_cirque,_Western_Caucasus.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Burano canal.** Blue sky against warm buildings.
+
+[![Film 02 before and after: Burano canal](../../examples/film-02/example-2.jpg)](../../examples/film-02/example-2.jpg)
+
+Photo: [Ethan Doyle White](https://commons.wikimedia.org/wiki/File:Canal_in_Burano.JPG) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Orange building — cool blues and rich greens.

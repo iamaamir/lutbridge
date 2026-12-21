@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 06.
 
 **[Download Film_06.cube](Film_06.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Natural-light portrait.** Skin tones and soft background.
+
+[![Film 06 before and after: Natural-light portrait](../../examples/film-06/example-1.jpg)](../../examples/film-06/example-1.jpg)
+
+Photo: [Lies Thru a Lens](https://commons.wikimedia.org/wiki/File:Natural_Light_Portrait_of_Rosie_(20710648621).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Lisbon tram.** Warm yellow paint and softened tonal transitions.
+
+[![Film 06 before and after: Lisbon tram](../../examples/film-06/example-2.jpg)](../../examples/film-06/example-2.jpg)
+
+Photo: [Bex Walton from London, England](https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Portrait — warm, softer skin tones.

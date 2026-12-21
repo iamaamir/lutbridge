@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 03.
 
 **[Download Film_03.cube](Film_03.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Garden portrait.** Natural daylight skin and soft background.
+
+[![Film 03 before and after: Garden portrait](../../examples/film-03/example-1.jpg)](../../examples/film-03/example-1.jpg)
+
+Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Lisbon tram.** Daylight contrast and street colors.
+
+[![Film 03 before and after: Lisbon tram](../../examples/film-03/example-2.jpg)](../../examples/film-03/example-2.jpg)
+
+Photo: [Bex Walton from London, England](https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Temple — natural daylight contrast.

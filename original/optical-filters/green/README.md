@@ -10,6 +10,22 @@ Emphasizes green tones, such as vegetation, and reduces the relative brightness 
 
 [View common orange-building comparison](comparison.jpg) · [Compare all three filters and see photo attribution](../)
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Red hibiscus.** Green leaves against red petals.
+
+[![Green optical filter before and after: Red hibiscus](../../../examples/optical-green/example-1.jpg)](../../../examples/optical-green/example-1.jpg)
+
+Photo: [Bernhard.rulla](https://commons.wikimedia.org/wiki/File:Red_flower_in_front_of_green_leaves.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
+**Alpine lake.** Foliage and grass separation from water.
+
+[![Green optical filter before and after: Alpine lake](../../../examples/optical-green/example-2.jpg)](../../../examples/optical-green/example-2.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Mountain_lake,_Mylgval_mountain_cirque,_Western_Caucasus.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Color conversion
 
 Linear-light RGB weights: **0.10, 0.85, 0.05**. The output channels are identical; no contrast curve or additional tint is applied.

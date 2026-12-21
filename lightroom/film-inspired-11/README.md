@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 11.
 
 **[Download Film_11.cube](Film_11.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Quebec at dusk.** Pink highlight tint in a twilight sky.
+
+[![Film 11 before and after: Quebec at dusk](../../examples/film-11/example-1.jpg)](../../examples/film-11/example-1.jpg)
+
+Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
+**Malapascua beach.** Warm pastel highlights and cyan water.
+
+[![Film 11 before and after: Malapascua beach](../../examples/film-11/example-2.jpg)](../../examples/film-11/example-2.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_beach,_Turquoise_water,_Philippines.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Beach — pink highlights.

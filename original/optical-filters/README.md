@@ -1,5 +1,7 @@
 # Monochrome optical-filter collection
 
+[Browse two curated photo examples for each LUT](../../examples/).
+
 Three original **digital approximations** of common red, green and blue black-and-white optical filters for mobile photography. They convert a color SDR sRGB photograph into neutral monochrome, not a colored tint.
 
 [![Source, neutral monochrome and all three optical-filter looks](comparison.jpg)](comparison.jpg)

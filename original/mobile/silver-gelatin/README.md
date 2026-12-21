@@ -4,6 +4,22 @@ Neutral black-and-white conversion from linear-light luminance with stronger ton
 
 **[Download silver-gelatin.cube](silver-gelatin.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Industrial interior.** Texture, blacks and bright openings.
+
+[![Silver Gelatin before and after: Industrial interior](../../../examples/silver-gelatin/example-1.jpg)](../../../examples/silver-gelatin/example-1.jpg)
+
+Photo: [Joshua Cooke](https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Caucasus glacier.** Snow, rock and strong tonal structure.
+
+[![Silver Gelatin before and after: Caucasus glacier](../../../examples/silver-gelatin/example-2.jpg)](../../../examples/silver-gelatin/example-2.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Dombay,_Dzhuguturlyuchat_massif_and_glacier,_Caucasus_Mountains,_Karachay-Cherkessia.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Silver Gelatin at 100% |

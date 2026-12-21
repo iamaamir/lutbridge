@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 07.
 
 **[Download Film_07.cube](Film_07.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Tokyo taxi.** Colored signs and blue-violet shadows.
+
+[![Film 07 before and after: Tokyo taxi](../../examples/film-07/example-1.jpg)](../../examples/film-07/example-1.jpg)
+
+Photo: [Basile Morin](https://commons.wikimedia.org/wiki/File:Green_and_yellow_taxi_at_night_in_Yasukuni-dori_Avenue,_Shinjuku,_Tokyo.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Quebec at night.** Colored illumination against a dark sky.
+
+[![Film 07 before and after: Quebec at night](../../examples/film-07/example-2.jpg)](../../examples/film-07/example-2.jpg)
+
+Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Price_Building_illuminated_at_night_in_Quebec_City.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Night street — blue-violet shadows.

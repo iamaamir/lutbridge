@@ -4,6 +4,22 @@ Softened contrast, gently lifted midtones and selective protection for warm skin
 
 **[Download portrait.cube](portrait.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Garden portrait.** Skin in soft natural light.
+
+[![Portrait before and after: Garden portrait](../../../examples/portrait/example-1.jpg)](../../../examples/portrait/example-1.jpg)
+
+Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Natural-light portrait.** Skin, highlights and color restraint.
+
+[![Portrait before and after: Natural-light portrait](../../../examples/portrait/example-2.jpg)](../../../examples/portrait/example-2.jpg)
+
+Photo: [Lies Thru a Lens](https://commons.wikimedia.org/wiki/File:Natural_Light_Portrait_of_Rosie_(20710648621).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Portrait at 100% |

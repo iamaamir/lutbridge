@@ -4,6 +4,22 @@ A higher-contrast, low-chroma digital interpretation of the bleach-bypass aesthe
 
 **[Download bleach-bypass.cube](bleach-bypass.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Abandoned tank.** Metal texture and desaturated shadows.
+
+[![Bleach Bypass before and after: Abandoned tank](../../../examples/bleach-bypass/example-1.jpg)](../../../examples/bleach-bypass/example-1.jpg)
+
+Photo: [darkday from Brisbane, Australia](https://commons.wikimedia.org/wiki/File:Abandoned_Tank_(16546449646).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Outdoor worker.** Contrast and muted clothing and surroundings.
+
+[![Bleach Bypass before and after: Outdoor worker](../../../examples/bleach-bypass/example-2.jpg)](../../../examples/bleach-bypass/example-2.jpg)
+
+Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Man_carrying_bucket_while_walking_in_outdoor_space.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Bleach Bypass at 100% |

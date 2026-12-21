@@ -1,5 +1,7 @@
 # Original mobile photography LUTs
 
+[Browse two curated photo examples for each LUT](../../examples/).
+
 Nine original creative looks for mobile photographs, designed in SDR sRGB. No existing commercial profile is copied or sampled. The transforms are mathematical, global, and reproducible.
 
 [![Nine LUTs on one photograph](comparison.jpg)](comparison.jpg)

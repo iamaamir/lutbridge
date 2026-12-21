@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 12.
 
 **[Download Film_12.cube](Film_12.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Industrial interior.** Restrained neutrals and shadow detail.
+
+[![Film 12 before and after: Industrial interior](../../examples/film-12/example-1.jpg)](../../examples/film-12/example-1.jpg)
+
+Photo: [Joshua Cooke](https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**San Francisco at dusk.** Cool urban colors and warm artificial lighting.
+
+[![Film 12 before and after: San Francisco at dusk](../../examples/film-12/example-2.jpg)](../../examples/film-12/example-2.jpg)
+
+Photo: [Dllu](https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall_as_seen_from_100_Van_Ness_at_dusk_(wide).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Atrium — cool, restrained neutrals.

@@ -4,6 +4,22 @@ An expressive color split with cool/magenta shadows and yellow-green highlights.
 
 **[Download cross-process.cube](cross-process.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Malapascua beach.** Cyan sea and green tropical foliage.
+
+[![Cross Process before and after: Malapascua beach](../../../examples/cross-process/example-1.jpg)](../../../examples/cross-process/example-1.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_beach,_Turquoise_water,_Philippines.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Burano, Italy.** Color shifts across contrasting painted buildings.
+
+[![Cross Process before and after: Burano, Italy](../../../examples/cross-process/example-2.jpg)](../../../examples/cross-process/example-2.jpg)
+
+Photo: [Jorge Franganillo](https://commons.wikimedia.org/wiki/File:Canal_and_colourful_houses_in_Burano_(50416720017).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Cross Process at 100% |

@@ -4,6 +4,22 @@ Gentler contrast, reduced chroma, lifted black and softer white, with a subtle w
 
 **[Download vintage-fade.cube](vintage-fade.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Lisbon tram.** Classic street palette and lifted blacks.
+
+[![Vintage Fade before and after: Lisbon tram](../../../examples/vintage-fade/example-1.jpg)](../../../examples/vintage-fade/example-1.jpg)
+
+Photo: [Bex Walton from London, England](https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Floral portrait.** Faded foliage and soft tonal contrast.
+
+[![Vintage Fade before and after: Floral portrait](../../../examples/vintage-fade/example-2.jpg)](../../../examples/vintage-fade/example-2.jpg)
+
+Photo: [Tiko Giorgadze domenika](https://commons.wikimedia.org/wiki/File:Sunlight_on_floral_face_(Unsplash).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Vintage Fade at 100% |

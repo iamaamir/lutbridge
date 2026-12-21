@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 01.
 
 **[Download Film_01.cube](Film_01.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Burano, Italy.** Vivid warm façades and cooler shadows.
+
+[![Film 01 before and after: Burano, Italy](../../examples/film-01/example-1.jpg)](../../examples/film-01/example-1.jpg)
+
+Photo: [Jorge Franganillo](https://commons.wikimedia.org/wiki/File:Canal_and_colourful_houses_in_Burano_(50416720017).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**São Paulo market.** Strong reds, yellows and greens in a dense color scene.
+
+[![Film 01 before and after: São Paulo market](../../examples/film-01/example-2.jpg)](../../examples/film-01/example-2.jpg)
+
+Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Municipal_Market_of_S%C3%A3o_Paulo_city.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Orange building — vivid warm colors.

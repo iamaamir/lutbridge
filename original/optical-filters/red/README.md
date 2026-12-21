@@ -10,6 +10,22 @@ Emphasizes warm/red colors and suppresses blue, producing dark skies and pronoun
 
 [View common orange-building comparison](comparison.jpg) · [Compare all three filters and see photo attribution](../)
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Himalayan snow and lake.** Blue sky darkening and bright snow.
+
+[![Red optical filter before and after: Himalayan snow and lake](../../../examples/optical-red/example-1.jpg)](../../../examples/optical-red/example-1.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Mountains_in_snow,_Mountain_lake,_Chola_Valley,_Nepal,_Himalayas.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Red hibiscus.** Red petals lightened relative to green leaves.
+
+[![Red optical filter before and after: Red hibiscus](../../../examples/optical-red/example-2.jpg)](../../../examples/optical-red/example-2.jpg)
+
+Photo: [Bernhard.rulla](https://commons.wikimedia.org/wiki/File:Red_flower_in_front_of_green_leaves.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Color conversion
 
 Linear-light RGB weights: **0.88, 0.11, 0.01**. The output channels are identical; no contrast curve or additional tint is applied.

@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 10.
 
 **[Download Film_10.cube](Film_10.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Himalayan snow and lake.** Deep blue sky and bright snow.
+
+[![Film 10 before and after: Himalayan snow and lake](../../examples/film-10/example-1.jpg)](../../examples/film-10/example-1.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Mountains_in_snow,_Mountain_lake,_Chola_Valley,_Nepal,_Himalayas.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Thailand beach.** Bright sun, blue sky and water.
+
+[![Film 10 before and after: Thailand beach](../../examples/film-10/example-2.jpg)](../../examples/film-10/example-2.jpg)
+
+Photo: [Gkm563](https://commons.wikimedia.org/wiki/File:White_sand_beach_and_turquoise_sea_in_Thailand_(260).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Snow mountain — deep blues and strong contrast.

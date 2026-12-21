@@ -4,6 +4,22 @@ Warm golden midtones and highlights with a gentle lift. Keeps the black and whit
 
 **[Download golden-hour.cube](golden-hour.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Desert dunes.** Warm sunlit sand and deep shadows.
+
+[![Golden Hour before and after: Desert dunes](../../../examples/golden-hour/example-1.jpg)](../../../examples/golden-hour/example-1.jpg)
+
+Photo: [Joseph Argus joseph_argus](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
+**Garden portrait.** Golden warmth across skin and neutral clothing.
+
+[![Golden Hour before and after: Garden portrait](../../../examples/golden-hour/example-2.jpg)](../../../examples/golden-hour/example-2.jpg)
+
+Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Golden Hour at 100% |

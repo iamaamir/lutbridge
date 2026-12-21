@@ -10,6 +10,22 @@ Emphasizes blue hues and darkens warm-colored subjects; useful for expressive, g
 
 [View common orange-building comparison](comparison.jpg) · [Compare all three filters and see photo attribution](../)
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Natural-light portrait.** Skin and blue-channel tonal response.
+
+[![Blue optical filter before and after: Natural-light portrait](../../../examples/optical-blue/example-1.jpg)](../../../examples/optical-blue/example-1.jpg)
+
+Photo: [Lies Thru a Lens](https://commons.wikimedia.org/wiki/File:Natural_Light_Portrait_of_Rosie_(20710648621).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Andaman shore.** Blue sky and water relative to warm sand.
+
+[![Blue optical filter before and after: Andaman shore](../../../examples/optical-blue/example-2.jpg)](../../../examples/optical-blue/example-2.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Color conversion
 
 Linear-light RGB weights: **0.03, 0.17, 0.80**. The output channels are identical; no contrast curve or additional tint is applied.

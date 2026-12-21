@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 09.
 
 **[Download Film_09.cube](Film_09.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Lisbon tram.** Vintage color and faded dark tones.
+
+[![Film 09 before and after: Lisbon tram](../../examples/film-09/example-1.jpg)](../../examples/film-09/example-1.jpg)
+
+Photo: [Bex Walton from London, England](https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**Floral portrait.** Soft contrast and warm foliage.
+
+[![Film 09 before and after: Floral portrait](../../examples/film-09/example-2.jpg)](../../examples/film-09/example-2.jpg)
+
+Photo: [Tiko Giorgadze domenika](https://commons.wikimedia.org/wiki/File:Sunlight_on_floral_face_(Unsplash).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Rampur station — faded vintage tones.

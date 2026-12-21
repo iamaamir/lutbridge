@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 08.
 
 **[Download Film_08.cube](Film_08.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Desert dunes.** Earth tones and shaded sand.
+
+[![Film 08 before and after: Desert dunes](../../examples/film-08/example-1.jpg)](../../examples/film-08/example-1.jpg)
+
+Photo: [Joseph Argus joseph_argus](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
+**Forest sunlight.** Muted foliage and warm light.
+
+[![Film 08 before and after: Forest sunlight](../../examples/film-08/example-2.jpg)](../../examples/film-08/example-2.jpg)
+
+Photo: [CLAUDIA DEA](https://commons.wikimedia.org/wiki/File:Sunbeams_through_the_forest.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Rampur station — subtle warm, earthy tones.

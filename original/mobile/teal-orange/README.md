@@ -4,6 +4,22 @@ A restrained teal-and-orange palette with cooler shadows, warmer highlights and 
 
 **[Download teal-orange.cube](teal-orange.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Tokyo taxi.** Warm street lights and cooler signs.
+
+[![Teal & Orange before and after: Tokyo taxi](../../../examples/teal-orange/example-1.jpg)](../../../examples/teal-orange/example-1.jpg)
+
+Photo: [Basile Morin](https://commons.wikimedia.org/wiki/File:Green_and_yellow_taxi_at_night_in_Yasukuni-dori_Avenue,_Shinjuku,_Tokyo.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Desert dunes.** Orange sand against blue sky.
+
+[![Teal & Orange before and after: Desert dunes](../../../examples/teal-orange/example-2.jpg)](../../../examples/teal-orange/example-2.jpg)
+
+Photo: [Joseph Argus joseph_argus](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Teal & Orange at 100% |

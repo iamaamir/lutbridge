@@ -4,6 +4,22 @@ Restrained colors, modest midtone lift and subtle contrast for everyday and trav
 
 **[Download documentary.cube](documentary.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Outdoor worker.** Natural color and tonal separation in a real scene.
+
+[![Documentary before and after: Outdoor worker](../../../examples/documentary/example-1.jpg)](../../../examples/documentary/example-1.jpg)
+
+Photo: [Shixart1985](https://commons.wikimedia.org/wiki/File:Man_carrying_bucket_while_walking_in_outdoor_space.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
+**São Paulo market.** Mixed saturated colors and everyday detail.
+
+[![Documentary before and after: São Paulo market](../../../examples/documentary/example-2.jpg)](../../../examples/documentary/example-2.jpg)
+
+Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Municipal_Market_of_S%C3%A3o_Paulo_city.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Documentary at 100% |

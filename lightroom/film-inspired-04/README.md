@@ -4,6 +4,22 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 **[Download Film_04.cube](Film_04.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Andaman shore.** Muted sand, water and shaded foliage.
+
+[![Film 04 before and after: Andaman shore](../../examples/film-04/example-1.jpg)](../../examples/film-04/example-1.jpg)
+
+Photo: [Vyacheslav Argenberg](https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Forest sunlight.** Warm midtones and cooler shade.
+
+[![Film 04 before and after: Forest sunlight](../../examples/film-04/example-2.jpg)](../../examples/film-04/example-2.jpg)
+
+Photo: [CLAUDIA DEA](https://commons.wikimedia.org/wiki/File:Sunbeams_through_the_forest.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Beach — soft, muted coastal colors.

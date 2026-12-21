@@ -4,6 +4,22 @@ Cool, blue-green shadows and gently warm highlights with protection for saturate
 
 **[Download cinematic-night.cube](cinematic-night.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Tokyo neon.** Blue-hour shadows and bright signs.
+
+[![Cinematic Night before and after: Tokyo neon](../../../examples/cinematic-night/example-1.jpg)](../../../examples/cinematic-night/example-1.jpg)
+
+Photo: [Basile Morin](https://commons.wikimedia.org/wiki/File:Buildings_with_colorful_neon_street_signs_at_blue_hour,_Shinjuku,_Tokyo.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Quebec at dusk.** Warm windows against darker twilight.
+
+[![Cinematic Night before and after: Quebec at dusk](../../../examples/cinematic-night/example-2.jpg)](../../../examples/cinematic-night/example-2.jpg)
+
+Photo: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 | Source | Cinematic Night at 100% |

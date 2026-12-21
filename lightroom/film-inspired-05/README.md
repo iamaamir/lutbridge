@@ -4,6 +4,22 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 05.
 
 **[Download Film_05.cube](Film_05.cube)**
 
+## Curated photo examples
+
+Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
+
+**Sardinia coast.** Cyan water, blue sky and warm sand.
+
+[![Film 05 before and after: Sardinia coast](../../examples/film-05/example-1.jpg)](../../examples/film-05/example-1.jpg)
+
+Photo: [Fabio Pani](https://commons.wikimedia.org/wiki/File:Turquoise_sea_at_San_Gemiliano_beach,_Tortol%C3%AC,_Sardinia,_Italy.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
+**Tokyo neon.** Bright colored signs and blue-hour sky.
+
+[![Film 05 before and after: Tokyo neon](../../examples/film-05/example-2.jpg)](../../examples/film-05/example-2.jpg)
+
+Photo: [Basile Morin](https://commons.wikimedia.org/wiki/File:Buildings_with_colorful_neon_street_signs_at_blue_hour,_Shinjuku,_Tokyo.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). Resized and LUT applied; image adaptation under the same license.
+
 ## Photo showcase
 
 Beach — bright cyan and warm sand.
