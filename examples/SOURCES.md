@@ -66,6 +66,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Source: [File:Buildings with colorful neon street signs at blue hour, Shinjuku, Tokyo.jpg](https://commons.wikimedia.org/wiki/File:Buildings_with_colorful_neon_street_signs_at_blue_hour,_Shinjuku,_Tokyo.jpg)
 - License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - Used in: [film-05/example-2.jpg](film-05/example-2.jpg), [cinematic-night/example-1.jpg](cinematic-night/example-1.jpg)
+- Also used in: [cinematic-night-enhanced/example-2.jpg](cinematic-night-enhanced/example-2.jpg)
 
 ## Price Building illuminated at night in Quebec City.jpg
 
@@ -122,6 +123,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Source: [File:Chateau Frontenac at dusk in Quebec City.jpg](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg)
 - License: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - Used in: [film-11/example-1.jpg](film-11/example-1.jpg), [cinematic-night/example-2.jpg](cinematic-night/example-2.jpg)
+- Also used in: [cinematic-night-enhanced/example-1.jpg](cinematic-night-enhanced/example-1.jpg), [cinematic-night-enhanced/core-vs-enhanced.jpg](cinematic-night-enhanced/core-vs-enhanced.jpg)
 
 ## Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg
 
@@ -179,3 +181,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - Used in: [film-12/example-1.jpg](film-12/example-1.jpg), [silver-gelatin/example-1.jpg](silver-gelatin/example-1.jpg)
 
+
+## Night street
+- Photographer: Aamir Khan ([@iamaamir](https://github.com/iamaamir)). Used with permission for this project; no separate reuse license is granted.
+- Used in: [cinematic-night-enhanced/example-3.jpg](cinematic-night-enhanced/example-3.jpg).

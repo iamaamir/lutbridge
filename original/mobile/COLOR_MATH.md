@@ -59,6 +59,10 @@ Intent: lower contrast and lift midtones gently, with less desaturation of many 
 
 Intent: separate mixed warm and cool lighting without tinting absolute black or white, with moderated color changes at saturated light sources.
 
+## Cinematic Night Enhanced
+
+An independently designed artistic variant of Cinematic Night. It changes the tonal weighting, hue targets and selective light treatment rather than scaling the Core transform. See the [Enhanced design equations and validation](cinematic-night-enhanced/COLOR_MATH.md).
+
 ## Silver Gelatin
 
 Compute linear-light luminance Y, take L = cube_root(Y), and apply T(L; 0.95, 0.03). Cube the resulting neutral lightness and encode it as equal sRGB channels. This is a digital print-inspired monochrome conversion, not a physical model of silver halide film, paper, grain or development. A global LUT cannot add grain or depend on location or neighboring pixels.

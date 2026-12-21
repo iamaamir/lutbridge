@@ -1,0 +1,14 @@
+{
+  "grid_size": 33,
+  "held_out_random": 100000,
+  "stress_samples": 36097,
+  "mean_absolute_rgb_error_8bit_held_out": 0.0811558617951489,
+  "p95_absolute_rgb_error_8bit_held_out": 0.25989786186914565,
+  "max_absolute_rgb_error_8bit_all": 1.5771127062212202,
+  "p95_delta_ok_held_out": 0.0006558162992756839,
+  "max_delta_ok_all": 0.0050105898245494,
+  "min_gray_lightness_step": 2.702742497343036e-05,
+  "all_grid_values_in_gamut": true,
+  "exact_black_and_white": true,
+  "gates_passed": true
+}

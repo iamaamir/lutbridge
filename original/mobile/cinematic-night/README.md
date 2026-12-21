@@ -4,6 +4,8 @@ Cool, blue-green shadows and gently warm highlights with protection for saturate
 
 **[Download cinematic-night.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/cinematic-night/cinematic-night.cube)**
 
+For a more atmospheric, steel-blue and amber night grade, try [Cinematic Night Enhanced](../cinematic-night-enhanced/). This original Core LUT is unchanged.
+
 ## When to use or avoid
 
 - **Use:** Night streets, lit buildings and blue-hour scenes. Separates cool shadows from warm artificial lights.
