@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 07.
 
 **[Download Film_07.cube](Film_07.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 07 applied to the comparison photograph](../comparison/Film_07.jpg)](../comparison/Film_07.jpg)
+Night street — blue-violet shadows.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 07 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/night-street.jpg)](../comparison/showcases/night-street.jpg) | [![Film 07 applied](../comparison/showcases/Film_07.jpg)](../comparison/showcases/Film_07.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_07.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

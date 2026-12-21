@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 12.
 
 **[Download Film_12.cube](Film_12.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 12 applied to the comparison photograph](../comparison/Film_12.jpg)](../comparison/Film_12.jpg)
+Atrium — cool, restrained neutrals.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 12 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/atrium.jpg)](../comparison/showcases/atrium.jpg) | [![Film 12 applied](../comparison/showcases/Film_12.jpg)](../comparison/showcases/Film_12.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_12.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

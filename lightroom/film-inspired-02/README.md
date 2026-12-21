@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 02.
 
 **[Download Film_02.cube](Film_02.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 02 applied to the comparison photograph](../comparison/Film_02.jpg)](../comparison/Film_02.jpg)
+Orange building — cool blues and rich greens.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 02 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/reference.jpg)](../comparison/reference.jpg) | [![Film 02 applied](../comparison/Film_02.jpg)](../comparison/Film_02.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_02.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

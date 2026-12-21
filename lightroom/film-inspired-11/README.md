@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 11.
 
 **[Download Film_11.cube](Film_11.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 11 applied to the comparison photograph](../comparison/Film_11.jpg)](../comparison/Film_11.jpg)
+Beach — pink highlights.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 11 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/beach.jpg)](../comparison/showcases/beach.jpg) | [![Film 11 applied](../comparison/showcases/Film_11.jpg)](../comparison/showcases/Film_11.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_11.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 05.
 
 **[Download Film_05.cube](Film_05.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 05 applied to the comparison photograph](../comparison/Film_05.jpg)](../comparison/Film_05.jpg)
+Beach — bright cyan and warm sand.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 05 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/beach.jpg)](../comparison/showcases/beach.jpg) | [![Film 05 applied](../comparison/showcases/Film_05.jpg)](../comparison/showcases/Film_05.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_05.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

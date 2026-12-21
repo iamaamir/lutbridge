@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 09.
 
 **[Download Film_09.cube](Film_09.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 09 applied to the comparison photograph](../comparison/Film_09.jpg)](../comparison/Film_09.jpg)
+Rampur station — faded vintage tones.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 09 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/rampur-station.jpg)](../comparison/showcases/rampur-station.jpg) | [![Film 09 applied](../comparison/showcases/Film_09.jpg)](../comparison/showcases/Film_09.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_09.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 10.
 
 **[Download Film_10.cube](Film_10.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 10 applied to the comparison photograph](../comparison/Film_10.jpg)](../comparison/Film_10.jpg)
+Snow mountain — deep blues and strong contrast.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 10 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/snow-mountain.jpg)](../comparison/showcases/snow-mountain.jpg) | [![Film 10 applied](../comparison/showcases/Film_10.jpg)](../comparison/showcases/Film_10.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_10.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

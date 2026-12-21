@@ -4,11 +4,17 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 **[Download Film_04.cube](Film_04.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 04 applied to the comparison photograph](../comparison/Film_04.jpg)](../comparison/Film_04.jpg)
+Beach — soft, muted coastal colors.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 04 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/beach.jpg)](../comparison/showcases/beach.jpg) | [![Film 04 applied](../comparison/showcases/Film_04.jpg)](../comparison/showcases/Film_04.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_04.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

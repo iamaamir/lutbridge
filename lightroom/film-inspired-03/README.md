@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 03.
 
 **[Download Film_03.cube](Film_03.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 03 applied to the comparison photograph](../comparison/Film_03.jpg)](../comparison/Film_03.jpg)
+Temple — natural daylight contrast.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 03 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/temple.jpg)](../comparison/showcases/temple.jpg) | [![Film 03 applied](../comparison/showcases/Film_03.jpg)](../comparison/showcases/Film_03.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_03.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

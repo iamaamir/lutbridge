@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 08.
 
 **[Download Film_08.cube](Film_08.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 08 applied to the comparison photograph](../comparison/Film_08.jpg)](../comparison/Film_08.jpg)
+Rampur station — subtle warm, earthy tones.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 08 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/rampur-station.jpg)](../comparison/showcases/rampur-station.jpg) | [![Film 08 applied](../comparison/showcases/Film_08.jpg)](../comparison/showcases/Film_08.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_08.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

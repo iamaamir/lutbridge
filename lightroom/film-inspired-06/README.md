@@ -4,11 +4,17 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 06.
 
 **[Download Film_06.cube](Film_06.cube)**
 
-## Photo preview
+## Photo showcase
 
-[![Film 06 applied to the comparison photograph](../comparison/Film_06.jpg)](../comparison/Film_06.jpg)
+Portrait — warm, softer skin tones.
 
-[Compare all 12 looks, view the reference, and see photo attribution](../comparison/). This is a software-rendered preview, not a Snapseed export.
+| Source | Film 06 at 100% |
+| :---: | :---: |
+| [![Source photograph](../comparison/showcases/portrait.jpg)](../comparison/showcases/portrait.jpg) | [![Film 06 applied](../comparison/showcases/Film_06.jpg)](../comparison/showcases/Film_06.jpg) |
+
+[View the common orange-building comparison for this LUT](../comparison/Film_06.jpg) · [Compare all 12 looks and see photo attribution](../comparison/)
+
+This is a software-rendered preview, not a Snapseed export.
 
 ## Color chart comparison
 

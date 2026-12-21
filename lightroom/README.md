@@ -4,11 +4,17 @@ Independent color transformations for Snapseed and other editors that support CU
 
 ## Photo comparison
 
-[![Same photograph with all 12 Film-Inspired LUTs at 100% strength](comparison/comparison.jpg)](comparison/comparison.jpg)
+[![Orange building rendered with all 12 Film-Inspired LUTs](comparison/comparison.jpg)](comparison/comparison.jpg)
 
-[View larger individual previews and the reference photograph](comparison/)
+[Compare the source and larger individual previews](comparison/)
 
-Photograph: [*Colourful streetscape* by McKay Savage](https://commons.wikimedia.org/wiki/File:Colourful_streetscape_(5089612436).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized and color-managed to sRGB; LUT previews also have the respective LUT applied. The previews are software-rendered, not individual Snapseed tests.
+## Individual showcases
+
+[![Selected before-and-after photographs for all 12 LUTs](comparison/showcases/showcases.jpg)](comparison/showcases/showcases.jpg)
+
+[View the showcase photographs and LUTs](comparison/#individual-showcases)
+
+Photographs by Aamir Khan ([@iamaamir](https://github.com/iamaamir)), used with permission for this project. No separate reuse license for the photographs is granted. The previews are software-rendered, not individual Snapseed tests.
 
 ## Film-Inspired collection (12 looks)
 
