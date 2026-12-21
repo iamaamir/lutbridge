@@ -2,7 +2,7 @@
 
 An expressive color split with cool/magenta shadows and yellow-green highlights. A creative interpretation, not the response of a particular film or processing chemistry.
 
-**[Download cross-process.cube](cross-process.cube)**
+**[Download cross-process.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/cross-process/cross-process.cube)**
 
 ## When to use or avoid
 

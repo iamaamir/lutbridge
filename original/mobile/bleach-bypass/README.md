@@ -2,7 +2,7 @@
 
 A higher-contrast, low-chroma digital interpretation of the bleach-bypass aesthetic. Industrial, dramatic and neutral; not a chemical process simulation.
 
-**[Download bleach-bypass.cube](bleach-bypass.cube)**
+**[Download bleach-bypass.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/bleach-bypass/bleach-bypass.cube)**
 
 ## When to use or avoid
 

@@ -1,4 +1,6 @@
 # Independent measured sRGB color transformation. Not an official Adobe profile.
+# Author: Aamir Khan (@iamaamir) - LUTBridge
+# Project: https://github.com/iamaamir/lutbridge
 # Input/output: SDR sRGB
 TITLE "Film 05"
 LUT_3D_SIZE 33

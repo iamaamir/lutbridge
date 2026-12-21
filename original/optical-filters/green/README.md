@@ -2,7 +2,7 @@
 
 Emphasizes green tones, such as vegetation, and reduces the relative brightness of red and blue subjects.
 
-**[Download optical-green.cube](optical-green.cube)**
+**[Download optical-green.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/green/optical-green.cube)**
 
 ## When to use or avoid
 

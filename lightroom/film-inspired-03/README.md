@@ -2,7 +2,7 @@
 
 Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 03.
 
-**[Download Film_03.cube](Film_03.cube)**
+**[Download Film_03.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/lightroom/film-inspired-03/Film_03.cube)**
 
 ## When to use or avoid
 

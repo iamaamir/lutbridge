@@ -1,4 +1,6 @@
 # LUTBridge original creative SDR sRGB transform
+# Author: Aamir Khan (@iamaamir) - LUTBridge
+# Project: https://github.com/iamaamir/lutbridge
 TITLE "LUTBridge Bleach Bypass"
 LUT_3D_SIZE 33
 DOMAIN_MIN 0.0 0.0 0.0

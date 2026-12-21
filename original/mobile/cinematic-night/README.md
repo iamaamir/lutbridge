@@ -2,7 +2,7 @@
 
 Cool, blue-green shadows and gently warm highlights with protection for saturated lights. Neutral grays can intentionally acquire color.
 
-**[Download cinematic-night.cube](cinematic-night.cube)**
+**[Download cinematic-night.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/cinematic-night/cinematic-night.cube)**
 
 ## When to use or avoid
 

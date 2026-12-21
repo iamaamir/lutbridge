@@ -2,7 +2,7 @@
 
 Warm golden midtones and highlights with a gentle lift. Keeps the black and white endpoints neutral; no simulated lighting or local exposure changes.
 
-**[Download golden-hour.cube](golden-hour.cube)**
+**[Download golden-hour.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/golden-hour/golden-hour.cube)**
 
 ## When to use or avoid
 

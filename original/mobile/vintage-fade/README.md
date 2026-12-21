@@ -2,7 +2,7 @@
 
 Gentler contrast, reduced chroma, lifted black and softer white, with a subtle warm cast. Intentional neutral endpoints at RGB 18 and 247.
 
-**[Download vintage-fade.cube](vintage-fade.cube)**
+**[Download vintage-fade.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/vintage-fade/vintage-fade.cube)**
 
 ## When to use or avoid
 

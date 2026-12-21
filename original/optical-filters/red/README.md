@@ -2,7 +2,7 @@
 
 Emphasizes warm/red colors and suppresses blue, producing dark skies and pronounced separation of clouds and snow.
 
-**[Download optical-red.cube](optical-red.cube)**
+**[Download optical-red.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/red/optical-red.cube)**
 
 ## When to use or avoid
 

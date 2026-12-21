@@ -233,6 +233,8 @@ def write_cube(path, look, values):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="ascii", newline="\n") as f:
         f.write("# LUTBridge original creative SDR sRGB transform\n")
+        f.write("# Author: Aamir Khan (@iamaamir) - LUTBridge\n")
+        f.write("# Project: https://github.com/iamaamir/lutbridge\n")
         f.write(f'TITLE "LUTBridge {NAMES[look]}"\nLUT_3D_SIZE {SIZE}\n')
         f.write("DOMAIN_MIN 0.0 0.0 0.0\nDOMAIN_MAX 1.0 1.0 1.0\n")
         np.savetxt(f, values.reshape(-1, 3), fmt="%.8f")

@@ -2,7 +2,7 @@
 
 Softened contrast, gently lifted midtones and selective protection for warm skin-like hues. No skin smoothing or face detection.
 
-**[Download portrait.cube](portrait.cube)**
+**[Download portrait.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/portrait/portrait.cube)**
 
 ## When to use or avoid
 

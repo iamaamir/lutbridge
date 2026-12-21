@@ -2,7 +2,7 @@
 
 A measured, independently generated color transformation inspired by Lightroom's Film-Inspired 04 look. It produces cool shadows, golden midtones and a softly compressed tonal response.
 
-**[Download Film_04.cube](Film_04.cube)**
+**[Download Film_04.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/lightroom/film-inspired-04/Film_04.cube)**
 
 ## When to use or avoid
 

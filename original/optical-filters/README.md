@@ -8,9 +8,9 @@ Three original **digital approximations** of common red, green and blue black-an
 
 | Filter | Linear-light RGB weights | Typical use | CUBE |
 | --- | --- | --- | --- |
-| [Red](red/) | 0.88, 0.11, 0.01 | Dark skies, cloud separation, bright warm colors | [Download](red/optical-red.cube) |
-| [Green](green/) | 0.10, 0.85, 0.05 | Foliage and separation of green subjects from reds and blues | [Download](green/optical-green.cube) |
-| [Blue](blue/) | 0.03, 0.17, 0.80 | Brighter blue skies, darker warm-colored subjects, expressive portraits | [Download](blue/optical-blue.cube) |
+| [Red](red/) | 0.88, 0.11, 0.01 | Dark skies, cloud separation, bright warm colors | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/red/optical-red.cube) |
+| [Green](green/) | 0.10, 0.85, 0.05 | Foliage and separation of green subjects from reds and blues | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/green/optical-green.cube) |
+| [Blue](blue/) | 0.03, 0.17, 0.80 | Brighter blue skies, darker warm-colored subjects, expressive portraits | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/blue/optical-blue.cube) |
 
 The weights are intentionally designed, not fitted to a particular manufacturer's filter. They sum to one, so the analytic response to neutral gray is identical for every filter. Positive coefficients and an increasing sRGB transfer function retain a monotonic response to each channel. No creative contrast curve, tint or grain has been added.
 

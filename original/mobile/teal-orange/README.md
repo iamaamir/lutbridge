@@ -2,7 +2,7 @@
 
 A restrained teal-and-orange palette with cooler shadows, warmer highlights and selective movement of cool hues toward teal. Designed for mixed light and complementary colors, with saturation protection near gamut boundaries.
 
-**[Download teal-orange.cube](teal-orange.cube)**
+**[Download teal-orange.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/teal-orange/teal-orange.cube)**
 
 ## When to use or avoid
 

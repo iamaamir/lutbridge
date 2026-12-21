@@ -2,7 +2,7 @@
 
 Neutral black-and-white conversion from linear-light luminance with stronger tonal separation. No grain or physical film simulation.
 
-**[Download silver-gelatin.cube](silver-gelatin.cube)**
+**[Download silver-gelatin.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/silver-gelatin/silver-gelatin.cube)**
 
 ## When to use or avoid
 

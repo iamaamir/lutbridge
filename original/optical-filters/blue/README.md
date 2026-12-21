@@ -2,7 +2,7 @@
 
 Emphasizes blue hues and darkens warm-colored subjects; useful for expressive, gritty tonal separation and lighter skies.
 
-**[Download optical-blue.cube](optical-blue.cube)**
+**[Download optical-blue.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/optical-filters/blue/optical-blue.cube)**
 
 ## When to use or avoid
 

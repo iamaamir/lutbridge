@@ -1,4 +1,6 @@
 # LUTBridge original digital optical-filter approximation
+# Author: Aamir Khan (@iamaamir) - LUTBridge
+# Project: https://github.com/iamaamir/lutbridge
 TITLE "LUTBridge Optical Red"
 LUT_3D_SIZE 33
 DOMAIN_MIN 0.0 0.0 0.0

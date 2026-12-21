@@ -8,15 +8,15 @@ Nine original creative looks for mobile photographs, designed in SDR sRGB. No ex
 
 | Look | Recommended subjects | CUBE |
 | --- | --- | --- |
-| [Documentary](documentary/) | Street, travel, everyday photographs | [Download](documentary/documentary.cube) |
-| [Portrait](portrait/) | People, indoor light | [Download](portrait/portrait.cube) |
-| [Cinematic Night](cinematic-night/) | Mixed urban lighting, night streets | [Download](cinematic-night/cinematic-night.cube) |
-| [Silver Gelatin](silver-gelatin/) | Monochrome architecture, landscape, street | [Download](silver-gelatin/silver-gelatin.cube) |
-| [Teal & Orange](teal-orange/) | Street, architecture, complementary colors | [Download](teal-orange/teal-orange.cube) |
-| [Bleach Bypass](bleach-bypass/) | Industrial, dramatic architecture and street | [Download](bleach-bypass/bleach-bypass.cube) |
-| [Cross Process](cross-process/) | Travel, daylight, editorial | [Download](cross-process/cross-process.cube) |
-| [Vintage Fade](vintage-fade/) | Nostalgic street, travel, family photographs | [Download](vintage-fade/vintage-fade.cube) |
-| [Golden Hour](golden-hour/) | Warm travel scenes and portraits | [Download](golden-hour/golden-hour.cube) |
+| [Documentary](documentary/) | Street, travel, everyday photographs | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/documentary/documentary.cube) |
+| [Portrait](portrait/) | People, indoor light | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/portrait/portrait.cube) |
+| [Cinematic Night](cinematic-night/) | Mixed urban lighting, night streets | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/cinematic-night/cinematic-night.cube) |
+| [Silver Gelatin](silver-gelatin/) | Monochrome architecture, landscape, street | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/silver-gelatin/silver-gelatin.cube) |
+| [Teal & Orange](teal-orange/) | Street, architecture, complementary colors | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/teal-orange/teal-orange.cube) |
+| [Bleach Bypass](bleach-bypass/) | Industrial, dramatic architecture and street | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/bleach-bypass/bleach-bypass.cube) |
+| [Cross Process](cross-process/) | Travel, daylight, editorial | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/cross-process/cross-process.cube) |
+| [Vintage Fade](vintage-fade/) | Nostalgic street, travel, family photographs | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/vintage-fade/vintage-fade.cube) |
+| [Golden Hour](golden-hour/) | Warm travel scenes and portraits | [Download](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/golden-hour/golden-hour.cube) |
 
 ## Individual showcases
 

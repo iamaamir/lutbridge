@@ -2,7 +2,7 @@
 
 Restrained colors, modest midtone lift and subtle contrast for everyday and travel photography.
 
-**[Download documentary.cube](documentary.cube)**
+**[Download documentary.cube](https://raw.githubusercontent.com/iamaamir/lutbridge/refs/heads/main/original/mobile/documentary/documentary.cube)**
 
 ## When to use or avoid
 
