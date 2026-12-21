@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151817">
+  <meta name="description" content="Preview LUTBridge color grades on your photos. Free, open source, private and entirely in your browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>LUTBridge — Photo grading studio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="./" class="brand"><span class="brand-mark" aria-hidden="true"></span>LUTBridge<span class="brand-accent">.</span></a>
+    <nav aria-label="Project"><a href="https://github.com/iamaamir/lutbridge" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div><h1>Your colors. Your photograph.</h1><p>Explore mathematically defined color grades. Correct first, grade here, refine afterward.</p></div>
+      <button class="primary open-photo" id="open-photo" type="button">Open photo <span aria-hidden="true">＋</span></button>
+      <input type="file" id="photo-file" accept="image/jpeg,image/png,image/webp" hidden>
+    </section>
+    <section class="studio" aria-label="Photo grading studio">
+      <div class="viewer">
+        <div class="photo-bar">
+          <div class="photo-meta"><strong id="photo-name">Desert dunes</strong><span id="photo-size">Sample photograph</span></div>
+          <div class="view-actions">
+            <button type="button" id="sample-toggle" aria-expanded="false" aria-controls="samples">Samples</button>
+            <button type="button" id="compare-toggle" aria-pressed="true">Compare</button>
+          </div>
+        </div>
+        <div id="samples" class="samples" hidden>
+          <button type="button" data-sample="dunes">Desert dunes</button>
+          <button type="button" data-sample="night">City at dusk</button>
+          <button type="button" data-sample="building">Orange building</button>
+        </div>
+        <div class="stage" id="stage" aria-label="Photo preview">
+          <div id="photo-frame" class="photo-frame">
+            <canvas id="after" aria-label="Graded photograph"></canvas>
+            <canvas id="before" aria-label="Original photograph"></canvas>
+            <div id="seam" class="seam" aria-hidden="true"><span>↔</span></div>
+            <span class="image-label before-label" id="before-label">Original</span>
+            <span class="image-label after-label" id="after-label">Graded</span>
+            <input type="range" id="split" class="split-control" min="0" max="100" value="50" aria-label="Before and after comparison position">
+          </div>
+        </div>
+        <div class="viewer-footer"><span id="credit">Joseph Argus · CC0</span><span id="preview-status" role="status" aria-live="polite">Loading grade…</span></div>
+      </div>
+      <aside class="controls" aria-label="Grade controls">
+        <div class="panel-heading"><h2>Looks</h2><span id="count">26 LUTs</span></div>
+        <div class="filters" role="group" aria-label="Filter looks">
+          <button type="button" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" data-filter="Enhanced" aria-pressed="false">Enhanced</button>
+          <button type="button" data-filter="Core" aria-pressed="false">Core</button>
+          <button type="button" data-filter="Film" aria-pressed="false">Film</button>
+          <button type="button" data-filter="Optical" aria-pressed="false">Mono</button>
+        </div>
+        <div id="looks" class="looks" role="group" aria-label="Choose LUT; thumbnails show the desert sample"></div>
+        <div class="selection" aria-live="polite"><div><span class="eyebrow" id="look-family">Enhanced</span><h3 id="look-name">Teal &amp; Orange Enhanced</h3></div><p id="look-description">Richer teal skies and warm subjects.</p></div>
+        <div class="adjustments">
+          <div class="slider-label"><label for="strength">Strength</label><output id="strength-value" for="strength">100%</output></div>
+          <input type="range" id="strength" min="0" max="100" value="100">
+          <div class="range-ends"><span>Original</span><span>Full grade</span></div>
+        </div>
+        <div class="actions">
+          <button type="button" id="export" class="primary" disabled>Save photo</button>
+          <a id="download-lut" class="secondary" aria-disabled="true">Download CUBE</a>
+        </div>
+        <p id="export-status" class="hint" role="status" aria-live="polite">Lossless PNG · up to 16 MP</p>
+      </aside>
+    </section>
+    <section class="about">
+      <div><h2>Built for your own edits.</h2><p>All photos are processed locally. No account, upload, or tracking. LUTs are fetched from the verified repository revision on demand.</p></div>
+      <div><h2>Made for SDR sRGB.</h2><p>Preview numerical color transforms, not camera RAW or HDR. Colors depend on the browser’s image decoding and screen. Each look is a starting point.</p></div>
+      <a href="https://github.com/iamaamir/lutbridge" target="_blank" rel="noopener noreferrer">Explore the open-source project ↗</a>
+    </section>
+    <noscript>This studio requires JavaScript to process your photograph locally.</noscript>
+  </main>
+  <footer>By Aamir Khan · LUTBridge</footer>
+</body>
+</html>

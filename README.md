@@ -12,6 +12,8 @@ LUTBridge author: [Aamir Khan (@iamaamir)](https://github.com/iamaamir).
 
 **[Browse curated before-and-after photo examples and direct CUBE downloads for all 26 LUTs](examples/).**
 
+**Browser studio:** [Preview LUTBridge locally or host the studio on GitHub Pages](docs/README.md). Dependency-free, private photo processing, with numerical parity tests against the Python reference.
+
 ## How to use LUTBridge
 
 **Correct before the LUT. Grade with the LUT. Refine after the LUT.**

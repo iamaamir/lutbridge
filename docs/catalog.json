@@ -1,0 +1,239 @@
+{
+  "revision": "b77dfd6c2d980c51563d51738095647eacef3dfb",
+  "luts": [
+    {
+      "id": "teal-orange-enhanced",
+      "name": "Teal & Orange Enhanced",
+      "group": "Enhanced",
+      "description": "Richer teal skies, warm subjects · travel and landscapes.",
+      "path": "original/mobile/teal-orange-enhanced/teal-orange-enhanced.cube",
+      "sha256": "1f51c4e6c4fea681fec60ba5e18d8353eba2fa0b021d039bb8d0cf28bf519087",
+      "thumbnail": 0
+    },
+    {
+      "id": "cinematic-night-enhanced",
+      "name": "Cinematic Night Enhanced",
+      "group": "Enhanced",
+      "description": "Steel-blue twilight, richer amber lights · night streets.",
+      "path": "original/mobile/cinematic-night-enhanced/cinematic-night-enhanced.cube",
+      "sha256": "bc4c7bc743241f4ffec736f75c3f32921f2bf126a3d1194c731a2b7a2cb0c8ed",
+      "thumbnail": 1
+    },
+    {
+      "id": "documentary",
+      "name": "Documentary",
+      "group": "Core",
+      "description": "Natural, restrained color · daily photography.",
+      "path": "original/mobile/documentary/documentary.cube",
+      "sha256": "873009b1f881b817c6d46fd9db1f2a3588e210e82a19a622fa560a24122e4038",
+      "thumbnail": 2
+    },
+    {
+      "id": "portrait",
+      "name": "Portrait",
+      "group": "Core",
+      "description": "Softer contrast, skin-like hue protection · people.",
+      "path": "original/mobile/portrait/portrait.cube",
+      "sha256": "4204dfabd125adb7af883d7f532f19a1428ba3da18d05da5b78fb5292be1b6b9",
+      "thumbnail": 3
+    },
+    {
+      "id": "cinematic-night",
+      "name": "Cinematic Night",
+      "group": "Core",
+      "description": "Cool shadows and amber lights · mixed urban lighting.",
+      "path": "original/mobile/cinematic-night/cinematic-night.cube",
+      "sha256": "737aa907e5c54ccb73196dfc9f4d3f43bc30c7e9efb455d9e443ca97b3ef7ebc",
+      "thumbnail": 4
+    },
+    {
+      "id": "silver-gelatin",
+      "name": "Silver Gelatin",
+      "group": "Core",
+      "description": "Print-inspired grayscale · form and texture.",
+      "path": "original/mobile/silver-gelatin/silver-gelatin.cube",
+      "sha256": "fb9d4ac165f545b6d3acc9244c223ed790643f823131b9ee69a9c00262e4f626",
+      "thumbnail": 5
+    },
+    {
+      "id": "teal-orange",
+      "name": "Teal & Orange",
+      "group": "Core",
+      "description": "Restrained complementary colors · street and architecture.",
+      "path": "original/mobile/teal-orange/teal-orange.cube",
+      "sha256": "125540461200ed9eb561907a53a1ea066b834fc8277dac2b81bdffc39c4d3dde",
+      "thumbnail": 6
+    },
+    {
+      "id": "bleach-bypass",
+      "name": "Bleach Bypass",
+      "group": "Core",
+      "description": "Low chroma and stronger contrast · industrial scenes.",
+      "path": "original/mobile/bleach-bypass/bleach-bypass.cube",
+      "sha256": "abb59fa3bb4d2b3f909e016ab36608c0ece0b810a086c81b2238d01589d5073a",
+      "thumbnail": 7
+    },
+    {
+      "id": "cross-process",
+      "name": "Cross Process",
+      "group": "Core",
+      "description": "Magenta-cool shadows and yellow-green highlights.",
+      "path": "original/mobile/cross-process/cross-process.cube",
+      "sha256": "737c50b21f79a06ac9f31d8cd4b26a316cf68c5abd9bf84a7eb6767c257a8fe7",
+      "thumbnail": 8
+    },
+    {
+      "id": "vintage-fade",
+      "name": "Vintage Fade",
+      "group": "Core",
+      "description": "Soft contrast and lifted blacks · nostalgic scenes.",
+      "path": "original/mobile/vintage-fade/vintage-fade.cube",
+      "sha256": "e6c13f4f94e031a2661d4a3996d446d5fa17e2bf293bff9a1ae2f00ef785eb3a",
+      "thumbnail": 9
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "group": "Core",
+      "description": "Warm midtones · late afternoon light.",
+      "path": "original/mobile/golden-hour/golden-hour.cube",
+      "sha256": "530ce91ec98b99c958e6d4f1dba70c6abdb424d6ead926bec5c2d13a99cb91cc",
+      "thumbnail": 10
+    },
+    {
+      "id": "film-01",
+      "name": "Film 01",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-01/Film_01.cube",
+      "sha256": "ba9801f41cdfd9a5932f9a48dcc62d459b3314c9018560136fb4f021e89b9da0",
+      "thumbnail": 11
+    },
+    {
+      "id": "film-02",
+      "name": "Film 02",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-02/Film_02.cube",
+      "sha256": "b9a7227285e7b18977c60534463e77701ff92ff2ccad4b1cde3f95d1c5523719",
+      "thumbnail": 12
+    },
+    {
+      "id": "film-03",
+      "name": "Film 03",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-03/Film_03.cube",
+      "sha256": "c9a77e06ac45e256323011bc738b71c47a5c29f46e897bb8cdc1c3167f194282",
+      "thumbnail": 13
+    },
+    {
+      "id": "film-04",
+      "name": "Film 04",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-04/Film_04.cube",
+      "sha256": "2140ba9dd5af0dbe9f3b638e4156e0abf8371792f43afef9fbb1b656d3e2486e",
+      "thumbnail": 14
+    },
+    {
+      "id": "film-05",
+      "name": "Film 05",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-05/Film_05.cube",
+      "sha256": "8954984deeb654853666589328d8030f8f793daaa94dba88f128e52cbcae4629",
+      "thumbnail": 15
+    },
+    {
+      "id": "film-06",
+      "name": "Film 06",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-06/Film_06.cube",
+      "sha256": "b8bdd70d5f744e6db6662572fd9fc511cdd0764daefeb283dd41d66cec5afb64",
+      "thumbnail": 16
+    },
+    {
+      "id": "film-07",
+      "name": "Film 07",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-07/Film_07.cube",
+      "sha256": "007eefefe29b05d17eaef6368f41477b9f9042de03e352cc0fc86ce3c2a81f62",
+      "thumbnail": 17
+    },
+    {
+      "id": "film-08",
+      "name": "Film 08",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-08/Film_08.cube",
+      "sha256": "171250a63de3fcf157a40fe1ff649d06738c34fccdd4d63145694d1279767192",
+      "thumbnail": 18
+    },
+    {
+      "id": "film-09",
+      "name": "Film 09",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-09/Film_09.cube",
+      "sha256": "8e7d1ec1796ee2611404712e1cb565a959cdda9acd101bb36eca76814d690ebd",
+      "thumbnail": 19
+    },
+    {
+      "id": "film-10",
+      "name": "Film 10",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-10/Film_10.cube",
+      "sha256": "dd9344d5a1d541f2b04c3d1b9e50bbf24757ec1bb55f133e16a38bbf90777cac",
+      "thumbnail": 20
+    },
+    {
+      "id": "film-11",
+      "name": "Film 11",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-11/Film_11.cube",
+      "sha256": "9c0a3610be93dea78d538acc0823b8bc9f922cb2c03810362ca6d48c5ec5f8b6",
+      "thumbnail": 21
+    },
+    {
+      "id": "film-12",
+      "name": "Film 12",
+      "group": "Film",
+      "description": "Film-inspired color palette · creative starting point.",
+      "path": "lightroom/film-inspired-12/Film_12.cube",
+      "sha256": "44d145880eddda1e8ba202660a2725b9f1b07bd8119c0151003f6f59a1bd5965",
+      "thumbnail": 22
+    },
+    {
+      "id": "optical-blue",
+      "name": "Blue filter",
+      "group": "Optical",
+      "description": "Monochrome channel-response approximation.",
+      "path": "original/optical-filters/blue/optical-blue.cube",
+      "sha256": "8c746328b59a85165282df8f95fa7144b73b3d23fedb80d64d51bb02f732fb38",
+      "thumbnail": 23
+    },
+    {
+      "id": "optical-green",
+      "name": "Green filter",
+      "group": "Optical",
+      "description": "Monochrome channel-response approximation.",
+      "path": "original/optical-filters/green/optical-green.cube",
+      "sha256": "7e9678745e1f8a6d0d9833a9ce82e1634d835e891e657282b91eb0bb28aeb16a",
+      "thumbnail": 24
+    },
+    {
+      "id": "optical-red",
+      "name": "Red filter",
+      "group": "Optical",
+      "description": "Monochrome channel-response approximation.",
+      "path": "original/optical-filters/red/optical-red.cube",
+      "sha256": "0797c32fec7e16e67437ee0c2dd160208b59bc11db764bb7cba5b8d683246019",
+      "thumbnail": 25
+    }
+  ]
+}
