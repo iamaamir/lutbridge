@@ -1,6 +1,8 @@
 # LUTBridge
 
-Creative CUBE LUTs for mobile photo editing in Snapseed and other compatible editors.
+Mathematics-driven CUBE LUTs for mobile photo editing in Snapseed and other compatible editors.
+
+**LUTBridge LUTs are starting points for color grading, not one-click finished photographs.** They establish a predictable color palette and tonal direction. The photographer remains responsible for adapting the look to each image.
 
 LUTBridge author: [Aamir Khan (@iamaamir)](https://github.com/iamaamir).
 
@@ -9,6 +11,18 @@ LUTBridge author: [Aamir Khan (@iamaamir)](https://github.com/iamaamir).
 - [Lightroom-inspired collection](lightroom/) — 12 independently generated approximations of rendered colors, with the collection's own technical notes and limitations.
 
 **[Browse curated before-and-after photo examples and direct CUBE downloads for all 26 LUTs](examples/).**
+
+## How to use LUTBridge
+
+**Correct before the LUT. Grade with the LUT. Refine after the LUT.**
+
+1. **Correct:** Establish appropriate exposure, white balance and shadow/highlight detail on a correctly prepared image. Follow the collection's input color-space requirements.
+2. **Grade:** Apply a LUT to establish the creative color palette or monochrome tonal response. Adjust strength if needed.
+3. **Refine:** Make photo-specific changes to curves, local contrast, selective colors, dodge and burn, and finishing effects.
+
+Core LUTs provide a restrained, flexible foundation. Enhanced LUTs provide a more defined artistic direction. Both are intended as starting points for the color grade, not replacements for image-specific editing.
+
+A LUT is a fixed, global color transformation. It does not understand composition, subject, lighting or the intent of a photograph. The same LUT can suit one image and need substantial refinement on another. The examples demonstrate the color transformation, not a guarantee of a finished result.
 
 ## Design philosophy
 
