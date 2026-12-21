@@ -4,6 +4,11 @@ Cool, blue-green shadows and gently warm highlights with protection for saturate
 
 **[Download cinematic-night.cube](cinematic-night.cube)**
 
+## When to use or avoid
+
+- **Use:** Night streets, lit buildings and blue-hour scenes. Separates cool shadows from warm artificial lights.
+- **Avoid:** Daylight scenes or neutral portraits that need accurate whites; shadows can acquire a blue-green cast.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

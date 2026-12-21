@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 07.
 
 **[Download Film_07.cube](Film_07.cube)**
 
+## When to use or avoid
+
+- **Use:** Night streets, dusk and mixed artificial light. Adds blue-violet shadows against warmer midtones.
+- **Avoid:** Neutral interiors or dark portraits; shaded skin and neutral surfaces can acquire a violet cast.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

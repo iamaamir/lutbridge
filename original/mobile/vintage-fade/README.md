@@ -4,6 +4,11 @@ Gentler contrast, reduced chroma, lifted black and softer white, with a subtle w
 
 **[Download vintage-fade.cube](vintage-fade.cube)**
 
+## When to use or avoid
+
+- **Use:** Nostalgic street scenes, family photos and softly lit travel images. Lifts blacks and softens whites and color.
+- **Avoid:** High-contrast architecture, crisp night scenes or flat images that need deep blacks and separation.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

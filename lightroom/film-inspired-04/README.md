@@ -4,6 +4,11 @@ A measured, independently generated color transformation inspired by Lightroom's
 
 **[Download Film_04.cube](Film_04.cube)**
 
+## When to use or avoid
+
+- **Use:** Coastal scenes, forests and soft daylight. Adds golden midtones, cool shadows and a muted film-like palette.
+- **Avoid:** Product photos or scenes that depend on pure whites and vivid blues; the warm cast and muted color can change their appearance.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 11.
 
 **[Download Film_11.cube](Film_11.cube)**
 
+## When to use or avoid
+
+- **Use:** Pastel beaches, soft twilight and warm architecture. Adds pink-red warmth to highlights with cooler shadows.
+- **Avoid:** Already red or orange sunsets, bright skin and neutral whites; red highlights can become too intense or clip.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

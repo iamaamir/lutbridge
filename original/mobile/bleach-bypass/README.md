@@ -4,6 +4,11 @@ A higher-contrast, low-chroma digital interpretation of the bleach-bypass aesthe
 
 **[Download bleach-bypass.cube](bleach-bypass.cube)**
 
+## When to use or avoid
+
+- **Use:** Industrial settings, weathered surfaces and dramatic street scenes. Reduces color and strengthens contrast.
+- **Avoid:** Soft portraits or underexposed scenes; muted skin and dark shadows can become harsh.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

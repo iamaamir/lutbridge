@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 03.
 
 **[Download Film_03.cube](Film_03.cube)**
 
+## When to use or avoid
+
+- **Use:** Daylight portraits, street and travel. Lifts midtones while keeping neutral grays nearly neutral.
+- **Avoid:** Very bright scenes or subjects that require exact cyan and yellow reproduction; these colors can become paler.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

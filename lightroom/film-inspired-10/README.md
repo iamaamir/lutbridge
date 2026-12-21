@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 10.
 
 **[Download Film_10.cube](Film_10.cube)**
 
+## When to use or avoid
+
+- **Use:** Snowy mountains, bright beaches and dramatic blue skies. Deepens shadows and increases contrast.
+- **Avoid:** Low-light images and soft portraits; dark skin tones, foliage and shaded detail can become too dark.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

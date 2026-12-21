@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 01.
 
 **[Download Film_01.cube](Film_01.cube)**
 
+## When to use or avoid
+
+- **Use:** Colorful daylight street scenes, markets and architecture. Brightens warm midtones and makes greens more vivid.
+- **Avoid:** Already saturated photos or natural-looking portraits; skin and foliage can become too intense.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

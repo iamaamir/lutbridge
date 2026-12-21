@@ -4,6 +4,11 @@ A restrained teal-and-orange palette with cooler shadows, warmer highlights and 
 
 **[Download teal-orange.cube](teal-orange.cube)**
 
+## When to use or avoid
+
+- **Use:** Street scenes, sunsets and architecture with complementary warm and cool colors. Adds teal shadows and warm highlights.
+- **Avoid:** Already heavily graded images, skin-critical portraits or scenes needing true blues and neutral grays.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

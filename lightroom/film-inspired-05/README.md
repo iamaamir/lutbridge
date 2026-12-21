@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 05.
 
 **[Download Film_05.cube](Film_05.cube)**
 
+## When to use or avoid
+
+- **Use:** Tropical water, bright skies and neon lights. Lifts tones and shifts blues toward cyan.
+- **Avoid:** Strong sunlight on faces or already bright images; skin can become too warm and bright colors too pale.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

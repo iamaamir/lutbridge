@@ -4,6 +4,11 @@ Emphasizes blue hues and darkens warm-colored subjects; useful for expressive, g
 
 **[Download optical-blue.cube](optical-blue.cube)**
 
+## When to use or avoid
+
+- **Use:** Expressive monochrome portraits, blue skies and water. Brightens blues and darkens warm colors.
+- **Avoid:** Flattering skin or dramatic dark skies; red skin tones become darker and sky contrast can be reduced.
+
 | Source | Blue filter at 100% |
 | :---: | :---: |
 | [![Source photograph](../../../lightroom/comparison/showcases/portrait.jpg)](../../../lightroom/comparison/showcases/portrait.jpg) | [![Filtered monochrome](showcase.jpg)](showcase.jpg) |

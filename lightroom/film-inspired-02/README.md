@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 02.
 
 **[Download Film_02.cube](Film_02.cube)**
 
+## When to use or avoid
+
+- **Use:** Alpine lakes, green landscapes and colorful buildings. Deepens cool shadows and enriches greens.
+- **Avoid:** Dim portraits or shaded interiors; cool shadows can become too dark or strongly tinted.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

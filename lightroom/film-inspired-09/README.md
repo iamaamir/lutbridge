@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 09.
 
 **[Download Film_09.cube](Film_09.cube)**
 
+## When to use or avoid
+
+- **Use:** Nostalgic street scenes, old buildings and soft editorial portraits. Lifts midtones and strongly reduces color intensity.
+- **Avoid:** Vivid landscapes, neon scenes or images that depend on strong saturated reds, greens and blues.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 06.
 
 **[Download Film_06.cube](Film_06.cube)**
 
+## When to use or avoid
+
+- **Use:** Soft daylight portraits and warm street scenes. Adds gentle warmth and shifts greens toward yellow.
+- **Avoid:** Already warm indoor light or lush landscapes where accurate green foliage matters.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

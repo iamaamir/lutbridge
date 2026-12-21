@@ -4,6 +4,11 @@ Warm golden midtones and highlights with a gentle lift. Keeps the black and whit
 
 **[Download golden-hour.cube](golden-hour.cube)**
 
+## When to use or avoid
+
+- **Use:** Warm outdoor portraits, sunlit landscapes and late-afternoon streets. Adds golden warmth and lifts midtones.
+- **Avoid:** Already orange sunsets, warm indoor lighting or neutral product photos; additional warmth may be excessive.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

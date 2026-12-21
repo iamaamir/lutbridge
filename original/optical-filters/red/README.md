@@ -4,6 +4,11 @@ Emphasizes warm/red colors and suppresses blue, producing dark skies and pronoun
 
 **[Download optical-red.cube](optical-red.cube)**
 
+## When to use or avoid
+
+- **Use:** Monochrome landscapes with blue skies, clouds or red flowers against green foliage. Lightens red relative to blue and green.
+- **Avoid:** Scenes dominated by blue subjects that should remain bright, or portraits where natural tonal separation is important.
+
 | Source | Red filter at 100% |
 | :---: | :---: |
 | [![Source photograph](../../../lightroom/comparison/showcases/snow-mountain.jpg)](../../../lightroom/comparison/showcases/snow-mountain.jpg) | [![Filtered monochrome](showcase.jpg)](showcase.jpg) |

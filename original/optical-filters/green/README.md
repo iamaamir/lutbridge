@@ -4,6 +4,11 @@ Emphasizes green tones, such as vegetation, and reduces the relative brightness 
 
 **[Download optical-green.cube](optical-green.cube)**
 
+## When to use or avoid
+
+- **Use:** Monochrome foliage, gardens and landscapes. Makes green subjects brighter relative to red and blue.
+- **Avoid:** Red flowers or blue subjects that must remain prominent; their gray tones can become too dark.
+
 | Source | Green filter at 100% |
 | :---: | :---: |
 | [![Source photograph](../../../lightroom/comparison/reference.jpg)](../../../lightroom/comparison/reference.jpg) | [![Filtered monochrome](showcase.jpg)](showcase.jpg) |

@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 12.
 
 **[Download Film_12.cube](Film_12.cube)**
 
+## When to use or avoid
+
+- **Use:** Industrial interiors, urban dusk and subdued architecture. Deepens cool shadows and softens saturated colors.
+- **Avoid:** Dim portraits or colorful flowers; dark warm tones can lose separation and vivid colors can become muted.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

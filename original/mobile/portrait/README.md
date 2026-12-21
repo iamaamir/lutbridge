@@ -4,6 +4,11 @@ Softened contrast, gently lifted midtones and selective protection for warm skin
 
 **[Download portrait.cube](portrait.cube)**
 
+## When to use or avoid
+
+- **Use:** People in soft daylight or indoor light. Gently lifts darker tones and protects skin-like hues.
+- **Avoid:** Punchy action shots or scenes that need deep blacks and vibrant backgrounds; softened contrast may reduce impact.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

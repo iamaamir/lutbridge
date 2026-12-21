@@ -4,6 +4,11 @@ Independent measured SDR sRGB LUT inspired by Lightroom Film-Inspired 08.
 
 **[Download Film_08.cube](Film_08.cube)**
 
+## When to use or avoid
+
+- **Use:** Desert scenes, woodland and earthy street photography. Adds subtle yellow-green warmth without a strong saturation boost.
+- **Avoid:** Clean neutral whites, blue-rich scenes or dark forest scenes where shadow detail is already weak.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

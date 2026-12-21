@@ -4,6 +4,11 @@ An expressive color split with cool/magenta shadows and yellow-green highlights.
 
 **[Download cross-process.cube](cross-process.cube)**
 
+## When to use or avoid
+
+- **Use:** Creative travel and editorial scenes with mixed colors. Adds magenta-cool shadows and yellow-green highlights.
+- **Avoid:** Natural skin tones, white interiors or product photography; the deliberate color cast can look unnatural.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

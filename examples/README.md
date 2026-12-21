@@ -4,42 +4,43 @@ Two before-and-after examples for every LUT. Each pair uses the same source pixe
 
 The existing same-photo comparisons remain available in the collection pages. All photographs and photo adaptations have their own licenses, separate from the LUTs. See [photo credits and licenses](SOURCES.md).
 
+The recommendations are creative guidance, not rules. Start with a correctly exposed color sRGB image. If the effect is too strong, try a lower strength where the editor supports it. Optical-filter LUTs need a color source and reduced strength can restore some color.
 
 ## Film-inspired collection
 
-| LUT | Example 1 | Example 2 |
-| --- | --- | --- |
-| [Film 01](../lightroom/film-inspired-01/) | [Burano, Italy](film-01/example-1.jpg) | [São Paulo market](film-01/example-2.jpg) |
-| [Film 02](../lightroom/film-inspired-02/) | [Alpine lake](film-02/example-1.jpg) | [Burano canal](film-02/example-2.jpg) |
-| [Film 03](../lightroom/film-inspired-03/) | [Garden portrait](film-03/example-1.jpg) | [Lisbon tram](film-03/example-2.jpg) |
-| [Film 04](../lightroom/film-inspired-04/) | [Andaman shore](film-04/example-1.jpg) | [Forest sunlight](film-04/example-2.jpg) |
-| [Film 05](../lightroom/film-inspired-05/) | [Sardinia coast](film-05/example-1.jpg) | [Tokyo neon](film-05/example-2.jpg) |
-| [Film 06](../lightroom/film-inspired-06/) | [Natural-light portrait](film-06/example-1.jpg) | [Lisbon tram](film-06/example-2.jpg) |
-| [Film 07](../lightroom/film-inspired-07/) | [Tokyo taxi](film-07/example-1.jpg) | [Quebec at night](film-07/example-2.jpg) |
-| [Film 08](../lightroom/film-inspired-08/) | [Desert dunes](film-08/example-1.jpg) | [Forest sunlight](film-08/example-2.jpg) |
-| [Film 09](../lightroom/film-inspired-09/) | [Lisbon tram](film-09/example-1.jpg) | [Floral portrait](film-09/example-2.jpg) |
-| [Film 10](../lightroom/film-inspired-10/) | [Himalayan snow and lake](film-10/example-1.jpg) | [Thailand beach](film-10/example-2.jpg) |
-| [Film 11](../lightroom/film-inspired-11/) | [Quebec at dusk](film-11/example-1.jpg) | [Malapascua beach](film-11/example-2.jpg) |
-| [Film 12](../lightroom/film-inspired-12/) | [Industrial interior](film-12/example-1.jpg) | [San Francisco at dusk](film-12/example-2.jpg) |
+| LUT | When to use | When to avoid | Examples |
+| --- | --- | --- | --- |
+| [Film 01](../lightroom/film-inspired-01/) | Colorful daylight street scenes, markets and architecture. Brightens warm midtones and makes greens more vivid. | Already saturated photos or natural-looking portraits; skin and foliage can become too intense. | [Burano, Italy](film-01/example-1.jpg) · [São Paulo market](film-01/example-2.jpg) |
+| [Film 02](../lightroom/film-inspired-02/) | Alpine lakes, green landscapes and colorful buildings. Deepens cool shadows and enriches greens. | Dim portraits or shaded interiors; cool shadows can become too dark or strongly tinted. | [Alpine lake](film-02/example-1.jpg) · [Burano canal](film-02/example-2.jpg) |
+| [Film 03](../lightroom/film-inspired-03/) | Daylight portraits, street and travel. Lifts midtones while keeping neutral grays nearly neutral. | Very bright scenes or subjects that require exact cyan and yellow reproduction; these colors can become paler. | [Garden portrait](film-03/example-1.jpg) · [Lisbon tram](film-03/example-2.jpg) |
+| [Film 04](../lightroom/film-inspired-04/) | Coastal scenes, forests and soft daylight. Adds golden midtones, cool shadows and a muted film-like palette. | Product photos or scenes that depend on pure whites and vivid blues; the warm cast and muted color can change their appearance. | [Andaman shore](film-04/example-1.jpg) · [Forest sunlight](film-04/example-2.jpg) |
+| [Film 05](../lightroom/film-inspired-05/) | Tropical water, bright skies and neon lights. Lifts tones and shifts blues toward cyan. | Strong sunlight on faces or already bright images; skin can become too warm and bright colors too pale. | [Sardinia coast](film-05/example-1.jpg) · [Tokyo neon](film-05/example-2.jpg) |
+| [Film 06](../lightroom/film-inspired-06/) | Soft daylight portraits and warm street scenes. Adds gentle warmth and shifts greens toward yellow. | Already warm indoor light or lush landscapes where accurate green foliage matters. | [Natural-light portrait](film-06/example-1.jpg) · [Lisbon tram](film-06/example-2.jpg) |
+| [Film 07](../lightroom/film-inspired-07/) | Night streets, dusk and mixed artificial light. Adds blue-violet shadows against warmer midtones. | Neutral interiors or dark portraits; shaded skin and neutral surfaces can acquire a violet cast. | [Tokyo taxi](film-07/example-1.jpg) · [Quebec at night](film-07/example-2.jpg) |
+| [Film 08](../lightroom/film-inspired-08/) | Desert scenes, woodland and earthy street photography. Adds subtle yellow-green warmth without a strong saturation boost. | Clean neutral whites, blue-rich scenes or dark forest scenes where shadow detail is already weak. | [Desert dunes](film-08/example-1.jpg) · [Forest sunlight](film-08/example-2.jpg) |
+| [Film 09](../lightroom/film-inspired-09/) | Nostalgic street scenes, old buildings and soft editorial portraits. Lifts midtones and strongly reduces color intensity. | Vivid landscapes, neon scenes or images that depend on strong saturated reds, greens and blues. | [Lisbon tram](film-09/example-1.jpg) · [Floral portrait](film-09/example-2.jpg) |
+| [Film 10](../lightroom/film-inspired-10/) | Snowy mountains, bright beaches and dramatic blue skies. Deepens shadows and increases contrast. | Low-light images and soft portraits; dark skin tones, foliage and shaded detail can become too dark. | [Himalayan snow and lake](film-10/example-1.jpg) · [Thailand beach](film-10/example-2.jpg) |
+| [Film 11](../lightroom/film-inspired-11/) | Pastel beaches, soft twilight and warm architecture. Adds pink-red warmth to highlights with cooler shadows. | Already red or orange sunsets, bright skin and neutral whites; red highlights can become too intense or clip. | [Quebec at dusk](film-11/example-1.jpg) · [Malapascua beach](film-11/example-2.jpg) |
+| [Film 12](../lightroom/film-inspired-12/) | Industrial interiors, urban dusk and subdued architecture. Deepens cool shadows and softens saturated colors. | Dim portraits or colorful flowers; dark warm tones can lose separation and vivid colors can become muted. | [Industrial interior](film-12/example-1.jpg) · [San Francisco at dusk](film-12/example-2.jpg) |
 
 ## Original mobile collection
 
-| LUT | Example 1 | Example 2 |
-| --- | --- | --- |
-| [Documentary](../original/mobile/documentary/) | [Outdoor worker](documentary/example-1.jpg) | [São Paulo market](documentary/example-2.jpg) |
-| [Portrait](../original/mobile/portrait/) | [Garden portrait](portrait/example-1.jpg) | [Natural-light portrait](portrait/example-2.jpg) |
-| [Cinematic Night](../original/mobile/cinematic-night/) | [Tokyo neon](cinematic-night/example-1.jpg) | [Quebec at dusk](cinematic-night/example-2.jpg) |
-| [Silver Gelatin](../original/mobile/silver-gelatin/) | [Industrial interior](silver-gelatin/example-1.jpg) | [Caucasus glacier](silver-gelatin/example-2.jpg) |
-| [Teal & Orange](../original/mobile/teal-orange/) | [Tokyo taxi](teal-orange/example-1.jpg) | [Desert dunes](teal-orange/example-2.jpg) |
-| [Bleach Bypass](../original/mobile/bleach-bypass/) | [Abandoned tank](bleach-bypass/example-1.jpg) | [Outdoor worker](bleach-bypass/example-2.jpg) |
-| [Cross Process](../original/mobile/cross-process/) | [Malapascua beach](cross-process/example-1.jpg) | [Burano, Italy](cross-process/example-2.jpg) |
-| [Vintage Fade](../original/mobile/vintage-fade/) | [Lisbon tram](vintage-fade/example-1.jpg) | [Floral portrait](vintage-fade/example-2.jpg) |
-| [Golden Hour](../original/mobile/golden-hour/) | [Desert dunes](golden-hour/example-1.jpg) | [Garden portrait](golden-hour/example-2.jpg) |
+| LUT | When to use | When to avoid | Examples |
+| --- | --- | --- | --- |
+| [Documentary](../original/mobile/documentary/) | Everyday street, travel and documentary photos that need restrained color and modest contrast. | Exact color reproduction or a deliberately dramatic grade; its subtle change may be insufficient for the latter. | [Outdoor worker](documentary/example-1.jpg) · [São Paulo market](documentary/example-2.jpg) |
+| [Portrait](../original/mobile/portrait/) | People in soft daylight or indoor light. Gently lifts darker tones and protects skin-like hues. | Punchy action shots or scenes that need deep blacks and vibrant backgrounds; softened contrast may reduce impact. | [Garden portrait](portrait/example-1.jpg) · [Natural-light portrait](portrait/example-2.jpg) |
+| [Cinematic Night](../original/mobile/cinematic-night/) | Night streets, lit buildings and blue-hour scenes. Separates cool shadows from warm artificial lights. | Daylight scenes or neutral portraits that need accurate whites; shadows can acquire a blue-green cast. | [Tokyo neon](cinematic-night/example-1.jpg) · [Quebec at dusk](cinematic-night/example-2.jpg) |
+| [Silver Gelatin](../original/mobile/silver-gelatin/) | Black-and-white street, mountains and architecture where light, texture and form matter more than color. | Photos whose story depends on color differences, or dark photos with little shadow detail. | [Industrial interior](silver-gelatin/example-1.jpg) · [Caucasus glacier](silver-gelatin/example-2.jpg) |
+| [Teal & Orange](../original/mobile/teal-orange/) | Street scenes, sunsets and architecture with complementary warm and cool colors. Adds teal shadows and warm highlights. | Already heavily graded images, skin-critical portraits or scenes needing true blues and neutral grays. | [Tokyo taxi](teal-orange/example-1.jpg) · [Desert dunes](teal-orange/example-2.jpg) |
+| [Bleach Bypass](../original/mobile/bleach-bypass/) | Industrial settings, weathered surfaces and dramatic street scenes. Reduces color and strengthens contrast. | Soft portraits or underexposed scenes; muted skin and dark shadows can become harsh. | [Abandoned tank](bleach-bypass/example-1.jpg) · [Outdoor worker](bleach-bypass/example-2.jpg) |
+| [Cross Process](../original/mobile/cross-process/) | Creative travel and editorial scenes with mixed colors. Adds magenta-cool shadows and yellow-green highlights. | Natural skin tones, white interiors or product photography; the deliberate color cast can look unnatural. | [Malapascua beach](cross-process/example-1.jpg) · [Burano, Italy](cross-process/example-2.jpg) |
+| [Vintage Fade](../original/mobile/vintage-fade/) | Nostalgic street scenes, family photos and softly lit travel images. Lifts blacks and softens whites and color. | High-contrast architecture, crisp night scenes or flat images that need deep blacks and separation. | [Lisbon tram](vintage-fade/example-1.jpg) · [Floral portrait](vintage-fade/example-2.jpg) |
+| [Golden Hour](../original/mobile/golden-hour/) | Warm outdoor portraits, sunlit landscapes and late-afternoon streets. Adds golden warmth and lifts midtones. | Already orange sunsets, warm indoor lighting or neutral product photos; additional warmth may be excessive. | [Desert dunes](golden-hour/example-1.jpg) · [Garden portrait](golden-hour/example-2.jpg) |
 
 ## Monochrome optical filters
 
-| LUT | Example 1 | Example 2 |
-| --- | --- | --- |
-| [Red optical filter](../original/optical-filters/red/) | [Himalayan snow and lake](optical-red/example-1.jpg) | [Red hibiscus](optical-red/example-2.jpg) |
-| [Green optical filter](../original/optical-filters/green/) | [Red hibiscus](optical-green/example-1.jpg) | [Alpine lake](optical-green/example-2.jpg) |
-| [Blue optical filter](../original/optical-filters/blue/) | [Natural-light portrait](optical-blue/example-1.jpg) | [Andaman shore](optical-blue/example-2.jpg) |
+| LUT | When to use | When to avoid | Examples |
+| --- | --- | --- | --- |
+| [Red optical filter](../original/optical-filters/red/) | Monochrome landscapes with blue skies, clouds or red flowers against green foliage. Lightens red relative to blue and green. | Scenes dominated by blue subjects that should remain bright, or portraits where natural tonal separation is important. | [Himalayan snow and lake](optical-red/example-1.jpg) · [Red hibiscus](optical-red/example-2.jpg) |
+| [Green optical filter](../original/optical-filters/green/) | Monochrome foliage, gardens and landscapes. Makes green subjects brighter relative to red and blue. | Red flowers or blue subjects that must remain prominent; their gray tones can become too dark. | [Red hibiscus](optical-green/example-1.jpg) · [Alpine lake](optical-green/example-2.jpg) |
+| [Blue optical filter](../original/optical-filters/blue/) | Expressive monochrome portraits, blue skies and water. Brightens blues and darkens warm colors. | Flattering skin or dramatic dark skies; red skin tones become darker and sky contrast can be reduced. | [Natural-light portrait](optical-blue/example-1.jpg) · [Andaman shore](optical-blue/example-2.jpg) |

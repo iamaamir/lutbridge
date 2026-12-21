@@ -4,6 +4,11 @@ Neutral black-and-white conversion from linear-light luminance with stronger ton
 
 **[Download silver-gelatin.cube](silver-gelatin.cube)**
 
+## When to use or avoid
+
+- **Use:** Black-and-white street, mountains and architecture where light, texture and form matter more than color.
+- **Avoid:** Photos whose story depends on color differences, or dark photos with little shadow detail.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.

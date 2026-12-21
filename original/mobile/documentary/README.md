@@ -4,6 +4,11 @@ Restrained colors, modest midtone lift and subtle contrast for everyday and trav
 
 **[Download documentary.cube](documentary.cube)**
 
+## When to use or avoid
+
+- **Use:** Everyday street, travel and documentary photos that need restrained color and modest contrast.
+- **Avoid:** Exact color reproduction or a deliberately dramatic grade; its subtle change may be insufficient for the latter.
+
 ## Curated photo examples
 
 Two subjects selected to demonstrate this LUT. Source on the left, LUT at 100% on the right. Software-rendered in sRGB; no additional grading.
