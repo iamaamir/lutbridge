@@ -18,12 +18,29 @@ Open http://localhost:8000/. Internet access is needed to fetch the selected pub
 
 Use **Share look** below the thumbnail strip to send the selected LUT, or **Share category** in the look browser to send the current collection. On supported devices the native share menu opens; otherwise the link is copied, or displayed for manual copying.
 
-- `https://iamaamir.github.io/lutbridge/share/lut/cinematic-night-enhanced/` opens that LUT on the default demo photo.
+- `https://iamaamir.github.io/lutbridge/share/lut/cinematic-night-enhanced/` opens that LUT on its recommended sample photograph.
 - `https://iamaamir.github.io/lutbridge/share/category/film/` opens the Film category on the Original preview. The other category values are `all`, `mobile`, and `mono`.
 
-Each new share link is a static HTML page with its own Open Graph title, description, canonical URL and JPEG example. Link-preview crawlers can read the metadata without JavaScript. Each LUT uses the graded photograph from its first curated example; categories use a representative LUT. The photos include creator and license credits, with source and license links in **Photo details & about LUTBridge**. The viewer itself still starts with its default demo photograph. Older query links (`?lut=...` and `?category=...`) still open the matching viewer state, but their social preview is generic. Messaging services control caching and presentation; the actual WhatsApp card may vary.
+Each new share link is a static HTML page with its own Open Graph title, description, canonical URL and JPEG example. Link-preview crawlers can read the metadata without JavaScript. Each LUT uses the graded photograph from its first curated example; categories use a representative LUT. The photos include creator and license credits, with source and license links in **Photo details & about LUTBridge**. The viewer starts on the corresponding recommended source photograph, then applies the unchanged LUT in the browser. Older query links (`?lut=...` and `?category=...`) still open the matching viewer state, but their social preview is generic. Messaging services control caching and presentation; the actual WhatsApp card may vary.
 
 Links contain only the public LUT ID or category. Imported photos, filenames, intensity and other private editing state are not included. Unknown IDs and categories fall back to the default viewer.
+
+## Smart samples
+
+- **Smart samples** (default): each of the 26 LUTs opens a curated ungraded source photograph from the examples gallery. Seventeen distinct sources are reused where appropriate. Original bypasses the LUT without switching the photo.
+- **Keep photo:** freezes the current sample while browsing looks. Selecting one of the four fixed samples also freezes the photo. The before/after slider still compares the same source with the selected look.
+- **Open photo:** imports a local file and immediately locks the photo against automatic switching, including while the image is decoding. Explicitly choosing Smart samples or another sample exits local-photo mode.
+
+The expanded **Samples** menu exposes these controls. Only the current source and applicable thumbnail sheet are loaded. Smart sample photos and sprite JPEGs are at most 200 KB each. The viewer applies its LUT to the ungraded source; thumbnails are separate precomputed illustrations. The share card remains a credited, already-graded example. The sample manifest records the source, author, license, and file hashes.
+
+To rebuild from the existing repository examples and verified LUT files:
+
+```sh
+python docs/tests/generate-smart-samples.py
+python docs/tests/verify-smart-samples.py
+```
+
+Each photo is extracted from the ungraded left-hand panel of the published comparison, resized/recompressed, and kept under the original photo license. Thumbnail tiles are LUT-applied adaptations under the corresponding source licenses, as recorded in [samples.json](samples.json) and [photo sources](../examples/SOURCES.md). This uses existing Python/Pillow/NumPy authoring tools; the viewer remains dependency-free.
 
 ## Color fidelity
 
@@ -31,8 +48,8 @@ Links contain only the public LUT ID or category. Imported photos, filenames, in
 - The engine uses Float64 encoded SDR sRGB values, the same red-fast storage, eight trilinear weights and accumulation order as the repository Python `sample_cube`. Strength blends original with graded encoded RGB, followed by NumPy-compatible ties-to-even rounding to 8-bit. Alpha is preserved by the pixel transform.
 - A Web Worker performs preview and export processing off the UI thread. Preview is limited to 1400 pixels on the long side. Export is a lossless PNG at the original dimensions up to 16 MP or 4096 pixels per side; larger photos are resized, and the output dimensions are shown. Metadata (including EXIF) is not retained.
 - Same input RGB bytes produce the same output as the reference. Browser decoding, ICC conversion, resizing, transparency premultiplication and display profiles can differ from Python/Pillow or Snapseed. Use SDR sRGB JPEG, PNG or WebP. RAW, log and HDR are not supported. LUTs are creative color-grading foundations, not finished photos.
-- The viewer defaults to Night street and Cinematic Night Enhanced, with intensity at 100%. Use the swipeable look strip or **Browse all** to select any of the 26 LUTs. Original bypasses the LUT entirely; CUBE download is disabled until a verified LUT is selected.
-- Thumbnails are generated at full strength from the matching demo photograph using the Python reference and verified CUBE files. Imported photos use the clearly labeled night-street sample thumbnails to avoid fetching all LUTs on mobile.
+- The viewer defaults to Quebec at dusk and Cinematic Night Enhanced, with intensity at 100%. Use the swipeable look strip or **Browse all** to select any of the 26 LUTs. Original bypasses the LUT entirely; CUBE download is disabled until a verified LUT is selected.
+- Smart thumbnails use each look’s recommended photo. Fixed thumbnails apply every LUT to the same photo. Both are generated at full strength with the verified Python reference. Imported photos use the labeled night-street thumbnails to avoid fetching every LUT on mobile.
 
 ## Validation
 

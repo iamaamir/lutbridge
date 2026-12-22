@@ -64,8 +64,8 @@ for route, lut in routes:
     assert 'Photo:' in tags['og:image:alt']
     html = (DOCS / route / 'index.html').read_text()
     prefix = '../../../' if route else './'
-    assert urljoin(url, prefix + 'app.mjs?v=5') == SITE + 'app.mjs?v=5'
-    assert 'src="' + prefix + 'app.mjs?v=5"' in html
+    assert urljoin(url, prefix + 'app.mjs?v=6') == SITE + 'app.mjs?v=6'
+    assert 'src="' + prefix + 'app.mjs?v=6"' in html
     assert 'Share preview:' in html and 'same photo license' in html
 assert len(images) == len(catalog) == 26
 assert len(titles) == len(urls) == 31

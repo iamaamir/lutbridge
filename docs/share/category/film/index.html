@@ -7,8 +7,8 @@
   <meta name="description" content="12 film-inspired color palettes for creative grading.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Film LUTs | LUTBridge</title>
-  <link rel="stylesheet" href="../../../style.css?v=4">
-  <script type="module" src="../../../app.mjs?v=5"></script>
+  <link rel="stylesheet" href="../../../style.css?v=6">
+  <script type="module" src="../../../app.mjs?v=6"></script>
   <!-- Generated share metadata -->
   <link rel="canonical" href="https://iamaamir.github.io/lutbridge/share/category/film/">
   <meta property="og:type" content="website">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <!-- End generated share metadata -->
 </head>
-<body data-sample="street">
+<body data-sample="street" data-sample-mode="smart">
   <header class="topbar">
     <a href="../../../" class="brand"><span class="brand-mark" aria-hidden="true"></span>LUTBridge</a>
     <button class="open-photo" id="open-photo" type="button">Open photo</button>
@@ -38,12 +38,16 @@
           <p id="look-family">Enhanced</p>
         </div>
         <div class="view-actions">
-          <button type="button" id="sample-toggle" aria-expanded="false" aria-controls="samples">Samples</button>
+          <button type="button" id="sample-toggle" disabled aria-expanded="false" aria-controls="samples">Samples</button>
           <button type="button" id="compare-toggle" aria-pressed="true" aria-label="Toggle before and after comparison"><span class="compare-icon" aria-hidden="true"></span><span class="compare-text">Compare</span></button>
         </div>
       </div>
       <div id="samples" class="samples" hidden>
-        <button type="button" data-sample="street">Night street</button>
+        <div class="sample-modes" role="group" aria-label="Sample mode">
+          <button type="button" id="smart-samples" aria-pressed="true">Smart samples</button>
+          <button type="button" id="keep-photo" aria-pressed="false" disabled>Keep photo</button>
+        </div>
+        <button type="button" data-sample="street" aria-pressed="false">Night street</button>
         <button type="button" data-sample="dunes">Desert dunes</button>
         <button type="button" data-sample="night">City at dusk</button>
         <button type="button" data-sample="building">Orange building</button>
@@ -59,7 +63,7 @@
             <input type="range" id="split" class="split-control" min="0" max="100" value="50" aria-label="Before and after comparison position">
           </div>
         </div>
-        <div class="viewer-footer"><span id="photo-name">Night street</span><span id="preview-status" role="status" aria-live="polite">Loading photo…</span></div>
+        <div class="viewer-footer"><span id="photo-name">Quebec at dusk</span><span id="preview-status" role="status" aria-live="polite">Loading photo…</span></div>
       </div>
       <aside class="controls" aria-label="Grade controls">
         <div class="adjustments">
@@ -72,7 +76,7 @@
             <button type="button" id="browse-looks" aria-haspopup="dialog" aria-controls="look-dialog" disabled>Browse all <span aria-hidden="true">›</span></button>
           </div>
           <div id="looks" class="looks" role="group" aria-label="Choose a look"></div>
-          <p id="thumbnail-note" class="hint" hidden>Thumbnails show the night-street sample.</p>
+          <p id="thumbnail-note" class="hint">Smart samples · each look uses a suitable photograph.</p>
         </div>
         <div class="look-details">
           <p id="look-description" class="look-description">Steel-blue twilight, richer amber lights · night streets.</p>
@@ -93,8 +97,9 @@
     </section>
     <details class="about">
       <summary>Photo details &amp; about LUTBridge</summary>
-      <p><strong id="photo-size">Sample photograph</strong> · <span id="credit">Aamir Khan · used with permission</span></p>
+      <p><strong id="photo-size">Sample photograph</strong> · <span id="credit">Wilfredo Rodríguez · CC0</span></p>
       <p>Photos stay on your device. LUTs are fetched from a verified repository revision. This viewer is for SDR sRGB JPEG, PNG and WebP, not RAW or HDR. Export is lossless PNG, with a 16 MP / 4096 px limit and no metadata.</p>
+      <p>Smart sample photographs and thumbnail tiles retain their original photo licenses. <a href="https://github.com/iamaamir/lutbridge/blob/main/examples/SOURCES.md">Photo sources and licenses</a>.</p>
       <p>Our LUTs are math-driven starting points for color grading, not finished edits. Correct first, apply a look, then refine.</p>
   <!-- Generated share photo credit -->
       <p>Share preview: Film 04 at 100% · <a href="https://commons.wikimedia.org/wiki/File:Havelock_Island,_Mangrove_tree_on_the_beach,_Andaman_Islands.jpg">Vyacheslav Argenberg</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>. Resized, LUT applied, and extracted from the published comparison; same photo license.</p>

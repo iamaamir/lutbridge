@@ -6,7 +6,7 @@ const MAX_PREVIEW_SIDE = 1400;
 const MAX_EXPORT_PIXELS = 16_000_000;
 const MAX_EXPORT_SIDE = 4096;
 const asset = path => new URL(path, import.meta.url).href;
-const samples = {
+const fixedSamples = {
   street: {src:asset('./assets/street.jpg'),name:'Night street',credit:'Aamir Khan · used with permission'},
   dunes: {src:asset('./assets/dunes.jpg'),name:'Desert dunes',credit:'Joseph Argus · CC0'},
   night: {src:asset('./assets/night.jpg'),name:'Quebec at dusk',credit:'Wilfredo Rodríguez · CC0'},
@@ -20,7 +20,8 @@ const before = $('before'), after = $('after');
 const beforeCtx = before.getContext('2d', {colorSpace:'srgb',willReadFrequently:true});
 const afterCtx = after.getContext('2d', {colorSpace:'srgb'});
 let worker, workerFailed = false;
-let catalogue, selected, active, source, imageURL, photoVersion = 0, lutVersion = 0;
+let catalogue, sampleCatalogue, selected, active, source, imageURL, photoVersion = 0, lutVersion = 0;
+let sampleMode = 'smart', photoTarget = null, sampleProblem = '';
 let loadingPhoto = false, loadingLut = false, previewReady = false;
 let requested = 0, busy = false, exportJob = null, compare = true, filter = 'All';
 let abortLut, downloadURL;
@@ -51,6 +52,7 @@ function controls() {
   $('reset-strength').disabled = !adjustable;
   $('compare-toggle').disabled = !adjustable;
   $('strength-value').value = adjustable ? $('strength').value+'%' : '—';
+  $('keep-photo').disabled = !source || loadingPhoto || sampleMode==='local';
 }
 function sizeFrame() {
   if (!source) return;
@@ -105,7 +107,8 @@ function thumbnail(item) {
   const tile=document.createElement('span');
   tile.className='thumbnail';
   tile.setAttribute('aria-hidden','true');
-  tile.style.backgroundPosition=(item.thumbnail%5)*25+'% '+Math.floor(item.thumbnail/5)*20+'%';
+  if(item.id==='original') tile.classList.add('thumbnail-original');
+  else tile.style.backgroundPosition=(item.thumbnail%5)*25+'% '+Math.floor(item.thumbnail/5)*20+'%';
   return tile;
 }
 function lookButton(item, row=false) {
@@ -244,6 +247,13 @@ async function selectLut(item) {
   $('look-description').textContent=item.description;
   setShareTarget('look',item.id==='original'?null:item.id,lookFullName(item));
   updateSelection(item);
+  if(sampleMode==='smart') {
+    // Original is a bypass; it must not change the photograph.
+    const key=item.id==='original'
+      ? (photoTarget ?? sampleCatalogue.default)
+      : sampleCatalogue.looks[item.id];
+    loadSample(key);
+  }
   if(item.id==='original') {
     active={lut:null}; loadingLut=false;
     worker.postMessage({type:'lut',lut:null});
@@ -267,10 +277,64 @@ async function selectLut(item) {
     status(error.message+' Tap the look to retry.');
   }
 }
-async function loadPhoto(url,name,credit,ownedURL=false,sampleKey='street') {
+function refreshSampleMode() {
+  document.body.dataset.sampleMode=sampleMode;
+  $('smart-samples').setAttribute('aria-pressed',String(sampleMode==='smart'));
+  $('keep-photo').setAttribute('aria-pressed',String(sampleMode!=='smart'));
+  $('sample-toggle').setAttribute('aria-label','Samples · '+({
+    smart:'Smart samples',fixed:'Fixed sample',local:'Your photo'
+  })[sampleMode]);
+  const current=sampleCatalogue?.samples[source?.key];
+  const sprite=sampleMode==='smart' ? sampleCatalogue?.sprite : sampleMode==='fixed' ? current?.sprite : null;
+  if(sprite) document.body.style.setProperty('--sprite','url("'+asset(sprite)+'")');
+  else document.body.style.removeProperty('--sprite');
+  $('thumbnail-note').textContent=sampleProblem || ({
+    smart:'Smart samples · each look uses a suitable photograph.',
+    fixed:'Fixed sample · every look uses the same photograph.',
+    local:'Your photo stays fixed. Thumbnails use the night-street sample.'
+  })[sampleMode];
+  $('thumbnail-note').hidden=false;
+  for(const button of $('samples').querySelectorAll('[data-sample]')) {
+    button.setAttribute('aria-pressed',String(sampleMode==='fixed'&&button.dataset.sample===photoTarget));
+  }
+  controls();
+}
+function loadSample(key) {
+  if(!key || (key===photoTarget && (loadingPhoto || source?.key===key))) return;
+  const item=sampleCatalogue.samples[key] ?? fixedSamples[key];
+  if(!item) throw new Error('Unknown sample.');
+  return loadPhoto(asset(item.src),item.name,item,false,key);
+}
+function chooseSmart() {
+  sampleMode='smart';sampleProblem='';
+  const key=selected?.id==='original'
+    ? (source && !source.ownedURL ? source.key : sampleCatalogue.default)
+    : sampleCatalogue.looks[selected?.id] ?? sampleCatalogue.default;
+  refreshSampleMode();
+  return loadSample(key);
+}
+function keepPhoto() {
+  if(!source || loadingPhoto || sampleMode==='local') return;
+  sampleMode='fixed';sampleProblem='';refreshSampleMode();
+}
+function chooseFixed(key) {
+  sampleMode='fixed';sampleProblem='';refreshSampleMode();
+  return loadSample(key);
+}
+function setPhotoCredit(item) {
+  const credit=$('credit');
+  credit.textContent=item.credit;
+  if(!item.source) return;
+  const author=document.createElement('a');author.href=item.source;author.textContent=item.credit;
+  const license=document.createElement('a');license.href=item.licenseURL;license.textContent=item.license;
+  for(const link of [author,license]) {link.target='_blank';link.rel='noopener noreferrer';}
+  credit.replaceChildren(author,' · ',license,' · resized from the published example');
+}
+async function loadPhoto(url,name,credit,ownedURL=false,sampleKey='local') {
   const version=++photoVersion;
+  photoTarget=sampleKey;sampleProblem='';
   loadingPhoto=true;requested++;
-  status('Opening photo…');controls();
+  status('Opening photo…');refreshSampleMode();
   const image=new Image();image.decoding='async';image.src=url;
   try {
     await image.decode();
@@ -281,13 +345,14 @@ async function loadPhoto(url,name,credit,ownedURL=false,sampleKey='street') {
     beforeCtx.drawImage(image,0,0,w,h);
     const pixels=beforeCtx.getImageData(0,0,w,h,{colorSpace:'srgb'}).data;
     const previousURL=imageURL;
-    imageURL=ownedURL?url:null;source={image,name};loadingPhoto=false;
+    imageURL=ownedURL?url:null;source={image,name,key:sampleKey,ownedURL};loadingPhoto=false;
     if(previousURL)URL.revokeObjectURL(previousURL);
     $('photo-name').textContent=name;
     $('photo-size').textContent=image.naturalWidth+' × '+image.naturalHeight+' · SDR preview';
-    $('credit').textContent=credit;
+    setPhotoCredit(credit);
     document.body.dataset.sample=sampleKey;
-    $('thumbnail-note').hidden=!ownedURL;
+    document.body.style.setProperty('--original-thumb','url("'+url+'")');
+    refreshSampleMode();
     const [ew,eh]=exportedSize();
     exportStatus('Lossless PNG · '+ew+' × '+eh+(ew!==image.naturalWidth||eh!==image.naturalHeight?' (resized)':''));
     worker.postMessage({type:'source',pixels},[pixels.buffer]);
@@ -296,7 +361,10 @@ async function loadPhoto(url,name,credit,ownedURL=false,sampleKey='street') {
   } catch(error) {
     if(ownedURL)URL.revokeObjectURL(url);
     if(version!==photoVersion)return;
-    loadingPhoto=false;controls();status('Could not open photo. Use an SDR JPEG, PNG or WebP.');
+    loadingPhoto=false;photoTarget=source?.key??null;
+    if(ownedURL) sampleMode=source?.ownedURL?'local':'fixed';
+    sampleProblem=source?'Could not open the requested photo. Current photo kept.':'Could not open photo. Choose another sample or SDR photo.';
+    refreshSampleMode();status(sampleProblem);
   }
 }
 function openFile(file) {
@@ -305,7 +373,9 @@ function openFile(file) {
       !(file.type==='' && /\.(jpe?g|png|webp)$/i.test(file.name))) {
     status('Choose an SDR JPEG, PNG or WebP.');return;
   }
-  loadPhoto(URL.createObjectURL(file),file.name,'Local photograph · never uploaded',true);
+  // Set intent synchronously: a look change during decode must not replace this file.
+  sampleMode='local';sampleProblem='';
+  loadPhoto(URL.createObjectURL(file),file.name,{credit:'Local photograph · never uploaded'},true);
 }
 function finishExport(message) {
   exportJob=null;exportStatus(message);controls();launchPreview();
@@ -363,10 +433,14 @@ async function init() {
     worker=new Worker(asset('./worker.mjs'),{type:'module'});
     worker.onmessage=handleWorker;
     worker.onerror=()=>{workerFailed=true;busy=false;exportJob=null;controls();status('Render worker unavailable. Reload in a modern browser.');};
-    const response=await fetch(asset('./catalog.json'));
-    if(!response.ok)throw new Error('Could not load the LUT catalogue.');
-    catalogue=await response.json();
-    if(catalogue.luts.length!==26)throw new Error('Catalogue is incomplete.');
+    const [response,samplesResponse]=await Promise.all([
+      fetch(asset('./catalog.json')),fetch(asset('./samples.json?v=1'))
+    ]);
+    if(!response.ok || !samplesResponse.ok)throw new Error('Could not load the LUT or sample catalogue.');
+    [catalogue,sampleCatalogue]=await Promise.all([response.json(),samplesResponse.json()]);
+    if(catalogue.luts.length!==26 || !sampleCatalogue.samples[sampleCatalogue.default] ||
+      catalogue.luts.some(item=>!sampleCatalogue.samples[sampleCatalogue.looks[item.id]]))
+      throw new Error('Catalogue is incomplete.');
     renderLooks();
     setFilter('All');
     for(const kind of ['look','category']) {
@@ -381,10 +455,14 @@ async function init() {
       $('samples').hidden=!$('samples').hidden;
       $('sample-toggle').setAttribute('aria-expanded',String(!$('samples').hidden));
     });
-    for(const button of $('samples').querySelectorAll('button'))button.addEventListener('click',()=>{
-      const item=samples[button.dataset.sample];loadPhoto(item.src,item.name,item.credit,false,button.dataset.sample);
-      $('samples').hidden=true;$('sample-toggle').setAttribute('aria-expanded','false');
+    const closeSamples=()=>{$('samples').hidden=true;$('sample-toggle').setAttribute('aria-expanded','false');};
+    $('smart-samples').addEventListener('click',()=>{chooseSmart();closeSamples();});
+    $('keep-photo').addEventListener('click',()=>{keepPhoto();closeSamples();});
+    for(const button of $('samples').querySelectorAll('[data-sample]'))button.addEventListener('click',()=>{
+      chooseFixed(button.dataset.sample);closeSamples();
     });
+    $('sample-toggle').disabled=false;
+    refreshSampleMode();
     for(const button of document.querySelectorAll('[data-filter]'))button.addEventListener('click',()=>{
       setFilter(button.dataset.filter);
     });
@@ -402,11 +480,13 @@ async function init() {
     new ResizeObserver(sizeFrame).observe($('stage'));
     const route=readShareLink(location.href,catalogue.luts);
     const initial=route.category?original:catalogue.luts.find(item=>item.id===(route.lut??'cinematic-night-enhanced'));
-    const sample=samples.street;
-    const photoTask=loadPhoto(sample.src,sample.name,sample.credit,false,'street');
-    const lookTask=selectLut(initial);
+    if(route.category) {
+      const representative={All:'teal-orange-enhanced',Mobile:'cinematic-night-enhanced',
+        Film:'film-04',Mono:'optical-red'}[route.category];
+      loadSample(sampleCatalogue.looks[representative]);
+    }
+    await selectLut(initial);
     if(route.category) {setFilter(route.category);openLooks();}
-    await Promise.all([photoTask,lookTask]);
   } catch(error) {status(error.message);controls();}
 }
 init();

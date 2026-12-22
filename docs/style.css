@@ -42,6 +42,9 @@ h1 { font-size: clamp(25px, 3vw, 32px); letter-spacing: -.65px; line-height: 1.1
 .compare-icon::after { content: ""; position: absolute; top: -2px; bottom: -2px; left: 50%; border-left: 1.5px solid currentColor; }
 .samples { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
 .samples button { flex: 1; font-size: 14px; background: var(--surface); }
+.sample-modes { flex: 1 0 100%; display: flex; gap: 8px; }
+.samples button[aria-pressed=true] { background: var(--selected); border-color: var(--accent); color: var(--accent); }
+.thumbnail.thumbnail-original { background-image: var(--original-thumb, none); background-size: cover; background-position: center; }
 .viewer, .controls { min-width: 0; }
 .stage { display: grid; place-items: center; height: clamp(360px, 62vh, 690px); min-width: 0; background: #eae8e1; border-radius: 9px; overflow: hidden; }
 .photo-frame { position: relative; overflow: hidden; line-height: 0; max-width: 100%; max-height: 100%; aspect-ratio: 1051 / 1536; width: 100%; border-radius: 6px; }

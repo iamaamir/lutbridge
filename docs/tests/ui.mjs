@@ -21,7 +21,7 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=5';
+    frame.src='../index.html?v=6';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
@@ -64,7 +64,14 @@ run.addEventListener('click',async()=>{
     };
     await render('Rendered locally');
     check($('look-name').textContent==='Cinematic Night'&&$('look-family').textContent==='Enhanced','Default enhanced look');
-    check($('photo-name').textContent==='Night street','Default night photograph');
+    check($('photo-name').textContent==='Quebec at dusk'&&d.body.dataset.sampleMode==='smart','Default smart photograph for Cinematic Night Enhanced');
+    const sampleCatalogue=await (await fetch('../samples.json?v=1')).json();
+    const sampleMatches=id=>{
+      const key=sampleCatalogue.looks[id];
+      return d.body.dataset.sample===key&&$('photo-name').textContent===sampleCatalogue.samples[key].name;
+    };
+    const currentSprite=()=>w.getComputedStyle(button('portrait').querySelector('.thumbnail')).backgroundImage;
+    check(currentSprite().includes('/assets/samples/smart-looks.jpg'),'Smart thumbnail sheet is selected');
     const cleanLink = (href,kind,value) => {
       const url=new URL(href);
       return url.origin===w.location.origin&&url.hash===''&&
@@ -95,10 +102,12 @@ run.addEventListener('click',async()=>{
     await render('Original · no LUT');
     check(!$('look-dialog').open&&button('original').getAttribute('aria-pressed')==='true','Sheet selection synchronizes the strip');
     check(identical(),'Original canvas reproduces the source bytes');
+    check(sampleMatches('cinematic-night-enhanced'),'Original keeps the active smart photograph');
     check(!$('share-look').hasAttribute('href')&&$('share-look').getAttribute('aria-disabled')==='true','Original is not a shareable LUT');
     check($('strength').disabled&&$('download-lut').getAttribute('aria-disabled')==='true'&&!$('export').disabled,'Original disables LUT controls but allows export');
     button('cinematic-night').click();
     await render('Rendered locally');
+    check(sampleMatches('cinematic-night'),'Selecting a different look changes to its recommended photo');
     check($('download-lut').href.startsWith('blob:')&&$('download-lut').download==='cinematic-night.cube','Verified CUBE download enabled');
     check(!$('strength').disabled&&!$('export').disabled,'Graded photo controls enabled');
     check(cleanLink($('share-look').href,'lut','cinematic-night'),'Share URL changes with selected LUT');
@@ -117,7 +126,63 @@ run.addEventListener('click',async()=>{
     check(!$('samples').hidden,'Sample picker opens');
     d.querySelector('[data-sample="dunes"]').click();
     await render('Rendered locally');
-    check(d.body.dataset.sample==='dunes'&&$('photo-name').textContent==='Desert dunes','Sample preview and thumbnails change together');
+    check(d.body.dataset.sample==='dunes'&&$('photo-name').textContent==='Desert dunes'&&d.body.dataset.sampleMode==='fixed','Manual sample switches to fixed mode');
+    const fixedPixels=pixels('before');
+    button('portrait').click();
+    await render('Rendered locally');
+    const switchedPixels=pixels('before');
+    check(d.body.dataset.sample==='dunes'&&fixedPixels.length===switchedPixels.length&&fixedPixels.every((v,i)=>v===switchedPixels[i]),'Manual fixed sample remains unchanged when switching looks');
+    $('sample-toggle').click();
+    $('smart-samples').click();
+    await render('Rendered locally');
+    check(sampleMatches('portrait')&&d.body.dataset.sampleMode==='smart','Smart mode restores the selected look’s recommendation');
+    const portraitPixels=pixels('before');
+    const portraitKey=d.body.dataset.sample;
+    $('sample-toggle').click();
+    $('keep-photo').click();
+    button('film-04').click();
+    await render('Rendered locally');
+    const pinnedPixels=pixels('before');
+    check(d.body.dataset.sampleMode==='fixed'&&d.body.dataset.sample===portraitKey&&
+      portraitPixels.length===pinnedPixels.length&&portraitPixels.every((v,i)=>v===pinnedPixels[i]),'Keep photo pins the exact smart source pixels');
+    check(currentSprite().includes(portraitKey+'-looks.jpg'),'Pinned photo uses its matching fixed thumbnail sheet');
+    $('sample-toggle').click();
+    $('smart-samples').click();
+    await render('Rendered locally');
+    // Rapid changes must never let a stale photo win.
+    button('portrait').click();button('optical-red').click();button('film-04').click();
+    await render('Rendered locally');
+    check(sampleMatches('film-04'),'Rapid smart selection resolves to the last look');
+    // Exercise browser photo decoding for all 26 routes, aborting obsolete CUBE requests.
+    for(const id of Object.keys(sampleCatalogue.looks)) {
+      button(id).click();
+      await until(()=>sampleMatches(id),'Wrong or unavailable smart sample: '+id);
+    }
+    await render('Rendered locally');
+    check(Object.keys(sampleCatalogue.looks).length===26,'All 26 LUT selectors load their assigned photographs');
+    // A synthetic file, not a real user photo, exercises import and pending decode.
+    const canvas=d.createElement('canvas');canvas.width=12;canvas.height=8;
+    const ctx=canvas.getContext('2d');ctx.fillStyle='#b36e42';ctx.fillRect(0,0,12,8);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+    const transfer=new w.DataTransfer();
+    transfer.items.add(new w.File([blob],'private-test.png',{type:'image/png'}));
+    $('photo-file').files=transfer.files;
+    $('photo-file').dispatchEvent(new w.Event('change',{bubbles:true}));
+    button('portrait').click();
+    await render('Rendered locally');
+    check(d.body.dataset.sampleMode==='local'&&$('photo-name').textContent==='private-test.png'&&
+      $('before').width===12&&$('before').height===8,'Import intent wins over a look change during decode');
+    const localPixels=pixels('before');
+    button('cinematic-night').click();
+    await render('Rendered locally');
+    const localAfter=pixels('before');
+    check(d.body.dataset.sampleMode==='local'&&$('photo-name').textContent==='private-test.png'&&
+      localPixels.length===localAfter.length&&localPixels.every((v,i)=>v===localAfter[i]),'Switching looks never replaces the imported photograph');
+    check(cleanLink($('share-look').href,'lut','cinematic-night'),'Imported photo data is not in the share URL');
+    $('sample-toggle').click();
+    d.querySelector('[data-sample="dunes"]').click();
+    await render('Rendered locally');
+    check(d.body.dataset.sampleMode==='fixed'&&$('photo-name').textContent==='Desert dunes','Explicit sample selection can leave local-photo mode');
     frame.width=320; frame.height=640; await nextLayout();
     check(fits(),'320px viewport has no horizontal page overflow');
     $('browse-looks').click();
@@ -148,6 +213,7 @@ run.addEventListener('click',async()=>{
     check(og(openedLook,'image')==='https://iamaamir.github.io/lutbridge/assets/share/cinematic-night.jpg','Shared LUT points to its curated example');
     check(openedLook.getElementById('share-look').href===sharedLook,'Sharing again from a nested page keeps the canonical URL');
     check(openedLook.querySelector('#looks [data-id="cinematic-night"]').getAttribute('aria-pressed')==='true','Shared LUT opens directly with verified preview');
+    check(openedLook.getElementById('photo-name').textContent==='Tokyo neon','Shared LUT opens its own smart photograph');
     openedLook.getElementById('browse-looks').click();
     openedLook.querySelector('[data-filter="Film"]').click();
     const sharedCategory=openedLook.getElementById('share-category').href;
@@ -155,6 +221,8 @@ run.addEventListener('click',async()=>{
     check(openedCategory.querySelector('[data-filter="Film"]').getAttribute('aria-pressed')==='true'&&
       openedCategory.getElementById('look-list').children.length===12,'Shared category opens the filtered sheet');
     check(openedCategory.querySelector('#looks [data-id="original"]').getAttribute('aria-pressed')==='true','Shared category starts with the Original preview');
+    await until(()=>openedCategory.getElementById('preview-status')?.textContent==='Original · no LUT','Shared category did not render.');
+    check(openedCategory.getElementById('photo-name').textContent==='Andaman shore','Shared category opens its representative smart photo');
     check(og(openedCategory,'title')==='Film LUTs | LUTBridge','Shared collection has its own Open Graph title');
     check(og(openedCategory,'url')==='https://iamaamir.github.io/lutbridge/share/category/film/','Shared collection has its own canonical URL');
     const legacy=new URL('../../../?lut=cinematic-night',sharedLook).href;
