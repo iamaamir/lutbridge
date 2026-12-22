@@ -20,7 +20,7 @@ run.addEventListener('click',async()=>{
   run.disabled=true; status.textContent='Running…'; results.textContent='';
   try {
     frame.width=390;
-    frame.src='../index.html';
+    frame.src='../index.html?v=2';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);

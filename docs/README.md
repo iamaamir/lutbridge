@@ -4,7 +4,7 @@ Static, dependency-free GitHub Pages viewer. All application files are in `docs/
 
 ## Publish
 
-In repository **Settings → Pages → Build and deployment**, select **Deploy from a branch**, then **main** and **/docs**. Save. The intended URL is https://iamaamir.github.io/lutbridge/. GitHub Pages settings are separate from the source commit.
+In repository **Settings → Pages → Build and deployment**, select **Deploy from a branch**, then **main** and **/docs**. Save. The intended URL is https://iamaamir.github.io/lutbridge/. GitHub Pages settings are separate from the source commit. Increment the asset version query in the HTML when changing its associated CSS or JavaScript, so cached files from older deployments do not initialize the wrong layout.
 
 For a local preview, run from the repository root:
 

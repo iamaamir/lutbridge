@@ -71,7 +71,7 @@ h1 { font-size: clamp(25px, 3vw, 32px); letter-spacing: -.65px; line-height: 1.1
 .looks { display: flex; gap: 9px; overflow-x: auto; overflow-y: hidden; padding: 4px 3px 9px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .look { display: flex; flex: 0 0 calc((100% - 27px) / 4); flex-direction: column; gap: 5px; min-width: 80px; text-align: center; border: 0; padding: 2px; border-radius: 8px; scroll-snap-align: start; }
 .thumbnail { aspect-ratio: 1.2; background-image: var(--sprite, url("./assets/looks-street.jpg")); background-size: 500% 600%; background-repeat: no-repeat; border-radius: 6px; display: block; background-color: #dad8d0; }
-body[data-sample=dunes] { --sprite: url("./assets/looks.jpg"); }
+body[data-sample=dunes] { --sprite: url("./assets/looks.jpg?v=2"); }
 body[data-sample=night] { --sprite: url("./assets/looks-night.jpg"); }
 body[data-sample=building] { --sprite: url("./assets/looks-building.jpg"); }
 body[data-sample=street] { --sprite: url("./assets/looks-street.jpg"); }
