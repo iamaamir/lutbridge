@@ -21,7 +21,7 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=4';
+    frame.src='../index.html?v=5';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
@@ -68,8 +68,8 @@ run.addEventListener('click',async()=>{
     const cleanLink = (href,kind,value) => {
       const url=new URL(href);
       return url.origin===w.location.origin&&url.hash===''&&
-        url.searchParams.size===1&&url.searchParams.get(kind)===value&&
-        url.pathname===new URL('./',w.location.href).pathname;
+        url.search===''&&
+        url.pathname===new URL('./share/'+kind+'/'+value+'/',w.location.href).pathname;
     };
     check(cleanLink($('share-look').href,'lut','cinematic-night-enhanced'),'Selected look has a clean share URL');
     check($('looks').children.length===27,'26 LUTs plus Original');
@@ -140,6 +140,13 @@ run.addEventListener('click',async()=>{
       return frame.contentDocument;
     };
     const openedLook=await loadShared(sharedLook,doc=>doc.getElementById('preview-status')?.textContent==='Rendered locally');
+    const og = (doc, key) => doc.querySelector('meta[property="og:'+key+'"]')?.content;
+    check(og(openedLook,'title')==='Cinematic Night · Core | LUTBridge','Shared LUT has a specific Open Graph title');
+    check(og(openedLook,'url')==='https://iamaamir.github.io/lutbridge/share/lut/cinematic-night/','Shared LUT has its own canonical URL');
+    const imageResponse=await fetch(new URL('../../../assets/share/cinematic-night.jpg',sharedLook));
+    check(imageResponse.ok&&imageResponse.headers.get('content-type')?.includes('image/jpeg'),'Shared LUT example JPEG is accessible');
+    check(og(openedLook,'image')==='https://iamaamir.github.io/lutbridge/assets/share/cinematic-night.jpg','Shared LUT points to its curated example');
+    check(openedLook.getElementById('share-look').href===sharedLook,'Sharing again from a nested page keeps the canonical URL');
     check(openedLook.querySelector('#looks [data-id="cinematic-night"]').getAttribute('aria-pressed')==='true','Shared LUT opens directly with verified preview');
     openedLook.getElementById('browse-looks').click();
     openedLook.querySelector('[data-filter="Film"]').click();
@@ -148,6 +155,11 @@ run.addEventListener('click',async()=>{
     check(openedCategory.querySelector('[data-filter="Film"]').getAttribute('aria-pressed')==='true'&&
       openedCategory.getElementById('look-list').children.length===12,'Shared category opens the filtered sheet');
     check(openedCategory.querySelector('#looks [data-id="original"]').getAttribute('aria-pressed')==='true','Shared category starts with the Original preview');
+    check(og(openedCategory,'title')==='Film LUTs | LUTBridge','Shared collection has its own Open Graph title');
+    check(og(openedCategory,'url')==='https://iamaamir.github.io/lutbridge/share/category/film/','Shared collection has its own canonical URL');
+    const legacy=new URL('../../../?lut=cinematic-night',sharedLook).href;
+    const legacyLook=await loadShared(legacy,doc=>doc.getElementById('preview-status')?.textContent==='Rendered locally');
+    check(legacyLook.querySelector('#looks [data-id="cinematic-night"]').getAttribute('aria-pressed')==='true','Legacy query links still open the correct look');
     status.textContent='PASS · UI checks complete';
   } catch(error) {
     status.textContent='FAIL · '+error.message;
@@ -155,3 +167,4 @@ run.addEventListener('click',async()=>{
     run.disabled=false;
   }
 });
+

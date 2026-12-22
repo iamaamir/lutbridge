@@ -1,15 +1,16 @@
 import { parseCube } from './lut.mjs';
-import { readShareLink, shareURL, deliverShare } from './links.mjs';
+import { readShareLink, shareURL, deliverShare } from './links.mjs?v=5';
 
 const $ = id => document.getElementById(id);
 const MAX_PREVIEW_SIDE = 1400;
 const MAX_EXPORT_PIXELS = 16_000_000;
 const MAX_EXPORT_SIDE = 4096;
+const asset = path => new URL(path, import.meta.url).href;
 const samples = {
-  street: {src:'./assets/street.jpg',name:'Night street',credit:'Aamir Khan · used with permission'},
-  dunes: {src:'./assets/dunes.jpg',name:'Desert dunes',credit:'Joseph Argus · CC0'},
-  night: {src:'./assets/night.jpg',name:'Quebec at dusk',credit:'Wilfredo Rodríguez · CC0'},
-  building: {src:'./assets/building.jpg',name:'Orange building',credit:'Aamir Khan · used with permission'}
+  street: {src:asset('./assets/street.jpg'),name:'Night street',credit:'Aamir Khan · used with permission'},
+  dunes: {src:asset('./assets/dunes.jpg'),name:'Desert dunes',credit:'Joseph Argus · CC0'},
+  night: {src:asset('./assets/night.jpg'),name:'Quebec at dusk',credit:'Wilfredo Rodríguez · CC0'},
+  building: {src:asset('./assets/building.jpg'),name:'Orange building',credit:'Aamir Khan · used with permission'}
 };
 const original = {
   id:'original', name:'Original', group:'', description:'No creative color transform.', thumbnail:26
@@ -359,10 +360,10 @@ function exportPhoto() {
 async function init() {
   try {
     if(!beforeCtx||!afterCtx)throw new Error('Canvas is unavailable in this browser.');
-    worker=new Worker('./worker.mjs',{type:'module'});
+    worker=new Worker(asset('./worker.mjs'),{type:'module'});
     worker.onmessage=handleWorker;
     worker.onerror=()=>{workerFailed=true;busy=false;exportJob=null;controls();status('Render worker unavailable. Reload in a modern browser.');};
-    const response=await fetch('./catalog.json');
+    const response=await fetch(asset('./catalog.json'));
     if(!response.ok)throw new Error('Could not load the LUT catalogue.');
     catalogue=await response.json();
     if(catalogue.luts.length!==26)throw new Error('Catalogue is incomplete.');
@@ -409,3 +410,4 @@ async function init() {
   } catch(error) {status(error.message);controls();}
 }
 init();
+

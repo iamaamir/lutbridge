@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Film-inspired color palette · creative starting point. Preview and download the free CUBE LUT.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Film 03 | LUTBridge</title>
+  <link rel="stylesheet" href="../../../style.css?v=4">
+  <script type="module" src="../../../app.mjs?v=5"></script>
+  <!-- Generated share metadata -->
+  <link rel="canonical" href="https://iamaamir.github.io/lutbridge/share/lut/film-03/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUTBridge">
+  <meta property="og:title" content="Film 03 | LUTBridge">
+  <meta property="og:description" content="Film-inspired color palette · creative starting point. Preview and download the free CUBE LUT.">
+  <meta property="og:url" content="https://iamaamir.github.io/lutbridge/share/lut/film-03/">
+  <meta property="og:image" content="https://iamaamir.github.io/lutbridge/assets/share/film-03.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="880">
+  <meta property="og:image:height" content="619">
+  <meta property="og:image:alt" content="Film 03 applied to a curated photograph. Photo: Shixart1985, CC BY 2.0.">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- End generated share metadata -->
+</head>
+<body data-sample="street">
+  <header class="topbar">
+    <a href="../../../" class="brand"><span class="brand-mark" aria-hidden="true"></span>LUTBridge</a>
+    <button class="open-photo" id="open-photo" type="button">Open photo</button>
+    <input type="file" id="photo-file" accept="image/jpeg,image/png,image/webp" hidden>
+  </header>
+  <main>
+    <section class="studio" aria-label="Photo grading studio">
+      <div class="selection">
+        <div class="look-heading">
+          <h1 id="look-name">Film 03</h1>
+          <p id="look-family">Film-inspired</p>
+        </div>
+        <div class="view-actions">
+          <button type="button" id="sample-toggle" aria-expanded="false" aria-controls="samples">Samples</button>
+          <button type="button" id="compare-toggle" aria-pressed="true" aria-label="Toggle before and after comparison"><span class="compare-icon" aria-hidden="true"></span><span class="compare-text">Compare</span></button>
+        </div>
+      </div>
+      <div id="samples" class="samples" hidden>
+        <button type="button" data-sample="street">Night street</button>
+        <button type="button" data-sample="dunes">Desert dunes</button>
+        <button type="button" data-sample="night">City at dusk</button>
+        <button type="button" data-sample="building">Orange building</button>
+      </div>
+      <div class="viewer">
+        <div class="stage" id="stage" aria-label="Photo preview">
+          <div id="photo-frame" class="photo-frame">
+            <canvas id="after" aria-label="Graded photograph"></canvas>
+            <canvas id="before" aria-label="Original photograph"></canvas>
+            <div id="seam" class="seam" aria-hidden="true"><span>↔</span></div>
+            <span class="image-label before-label" id="before-label">Original</span>
+            <span class="image-label after-label" id="after-label">Preview</span>
+            <input type="range" id="split" class="split-control" min="0" max="100" value="50" aria-label="Before and after comparison position">
+          </div>
+        </div>
+        <div class="viewer-footer"><span id="photo-name">Night street</span><span id="preview-status" role="status" aria-live="polite">Loading photo…</span></div>
+      </div>
+      <aside class="controls" aria-label="Grade controls">
+        <div class="adjustments">
+          <div class="slider-label"><label for="strength">Intensity</label><div><output id="strength-value" for="strength">100%</output><button type="button" id="reset-strength" class="reset" aria-label="Reset intensity to 100%" title="Reset intensity to 100%">↶</button></div></div>
+          <input type="range" id="strength" min="0" max="100" value="100" disabled>
+        </div>
+        <div class="look-picker">
+          <div class="picker-heading">
+            <h2>Looks</h2>
+            <button type="button" id="browse-looks" aria-haspopup="dialog" aria-controls="look-dialog" disabled>Browse all <span aria-hidden="true">›</span></button>
+          </div>
+          <div id="looks" class="looks" role="group" aria-label="Choose a look"></div>
+          <p id="thumbnail-note" class="hint" hidden>Thumbnails show the night-street sample.</p>
+        </div>
+        <div class="look-details">
+          <p id="look-description" class="look-description">Film-inspired color palette · creative starting point.</p>
+          <a id="share-look" class="share-link" aria-disabled="true">Share look</a>
+        </div>
+        <div class="share-feedback">
+          <p id="look-share-status" role="status" aria-live="polite"></p>
+          <input id="look-share-url" type="url" readonly aria-label="Look link to copy" hidden>
+        </div>
+        <div class="action-bar">
+          <div class="actions">
+            <a id="download-lut" class="secondary" aria-disabled="true">Get LUT</a>
+            <button type="button" id="export" class="primary" disabled>Export photo</button>
+          </div>
+          <p id="export-status" class="hint export-status" role="status" aria-live="polite">Lossless PNG · up to 16 MP</p>
+        </div>
+      </aside>
+    </section>
+    <details class="about">
+      <summary>Photo details &amp; about LUTBridge</summary>
+      <p><strong id="photo-size">Sample photograph</strong> · <span id="credit">Aamir Khan · used with permission</span></p>
+      <p>Photos stay on your device. LUTs are fetched from a verified repository revision. This viewer is for SDR sRGB JPEG, PNG and WebP, not RAW or HDR. Export is lossless PNG, with a 16 MP / 4096 px limit and no metadata.</p>
+      <p>Our LUTs are math-driven starting points for color grading, not finished edits. Correct first, apply a look, then refine.</p>
+  <!-- Generated share photo credit -->
+      <p>Share preview: Film 03 at 100% · <a href="https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg">Shixart1985</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. Resized, LUT applied, and extracted from the published comparison; same photo license.</p>
+      <!-- End generated share photo credit -->
+      <a href="https://github.com/iamaamir/lutbridge" target="_blank" rel="noopener noreferrer">Explore the open-source project ↗</a>
+    </details>
+    <noscript>This studio requires JavaScript to process your photograph locally.</noscript>
+  </main>
+  <dialog id="look-dialog" aria-labelledby="look-dialog-title">
+    <div class="sheet-header"><h2 id="look-dialog-title">Choose a look</h2><button type="button" id="close-looks" class="close" aria-label="Close looks" autofocus>×</button></div>
+    <div class="filters" role="group" aria-label="Filter looks">
+      <button type="button" data-filter="All" aria-pressed="true">All</button>
+      <button type="button" data-filter="Mobile" aria-pressed="false">Mobile</button>
+      <button type="button" data-filter="Film" aria-pressed="false">Film</button>
+      <button type="button" data-filter="Mono" aria-pressed="false">Mono</button>
+    </div>
+    <div id="look-list" class="look-list" role="group" aria-label="Available looks"></div>
+    <div class="sheet-footer">
+      <div class="sheet-footer-row">
+        <p class="privacy-note">Photos stay on your device.</p>
+        <a id="share-category" class="share-link">Share category</a>
+      </div>
+      <div class="share-feedback">
+        <p id="category-share-status" role="status" aria-live="polite"></p>
+        <input id="category-share-url" type="url" readonly aria-label="Category link to copy" hidden>
+      </div>
+    </div>
+  </dialog>
+  <footer>By Aamir Khan · LUTBridge</footer>
+</body>
+</html>
+

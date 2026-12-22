@@ -18,8 +18,10 @@ Open http://localhost:8000/. Internet access is needed to fetch the selected pub
 
 Use **Share look** below the thumbnail strip to send the selected LUT, or **Share category** in the look browser to send the current collection. On supported devices the native share menu opens; otherwise the link is copied, or displayed for manual copying.
 
-- `https://iamaamir.github.io/lutbridge/?lut=cinematic-night-enhanced` opens that LUT on the default demo photo.
-- `https://iamaamir.github.io/lutbridge/?category=film` opens the Film category on the Original preview. The other category values are `all`, `mobile`, and `mono`.
+- `https://iamaamir.github.io/lutbridge/share/lut/cinematic-night-enhanced/` opens that LUT on the default demo photo.
+- `https://iamaamir.github.io/lutbridge/share/category/film/` opens the Film category on the Original preview. The other category values are `all`, `mobile`, and `mono`.
+
+Each new share link is a static HTML page with its own Open Graph title, description, canonical URL and JPEG example. Link-preview crawlers can read the metadata without JavaScript. Each LUT uses the graded photograph from its first curated example; categories use a representative LUT. The photos include creator and license credits, with source and license links in **Photo details & about LUTBridge**. The viewer itself still starts with its default demo photograph. Older query links (`?lut=...` and `?category=...`) still open the matching viewer state, but their social preview is generic. Messaging services control caching and presentation; the actual WhatsApp card may vary.
 
 Links contain only the public LUT ID or category. Imported photos, filenames, intensity and other private editing state are not included. Unknown IDs and categories fall back to the default viewer.
 
@@ -44,6 +46,17 @@ This verifies all 26 LUT SHA-256 hashes, then compares the exact JavaScript engi
 
 For real-device validation, open `tests/browser.html` under the hosted site and select **Run tests**. It fetches the 26 LUTs (about 31 MB), checks hashes, exercises both worker paths at the three strengths against independently generated Python fixtures, and checks an opaque sRGB canvas round trip. The browser-specific test is supplied for device validation; it does not establish Snapseed parity. The local test run did not have an executable browser. Run `node --test docs/tests/links.test.mjs` to check share URL routing, privacy, native share and copy fallbacks. The interactive UI smoke test at `tests/ui.html` also checks deep-link navigation and the mobile bottom sheet and fixed actions, desktop layout, filtering, Original mode, intensity reset, sample switching and verified download state. Regenerate the four thumbnail sprites with `python docs/tests/generate-thumbnails.py`. When adding or replacing LUTs, update the catalogue revision, paths, hashes, thumbnail indices and reference fixtures together.
 
+Regenerate the static share pages and compressed preview JPEGs after changing the catalogue, curated examples, or viewer HTML:
+
+```sh
+python docs/tests/generate-share-pages.py
+python docs/tests/generate-share-pages.py --check
+python docs/tests/verify-share-pages.py
+node --test docs/tests/links.test.mjs
+```
+
+The share generator uses the existing Pillow authoring environment and DejaVu Sans font. No runtime libraries or server are required. The 26 JPEGs are extracted from the already graded side of the published example comparisons and individually compressed to at most 240 KB. The generated pages use the same viewer code and static metadata; do not edit the generated pages by hand.
+
 ## Sample photographs
 
 All images are resized and converted to sRGB where needed. The four thumbnail sprites use the published LUTs at full strength applied to their respective sample photos.
@@ -53,3 +66,4 @@ All images are resized and converted to sRGB where needed. The four thumbnail sp
 - Night street and orange building: Aamir Khan (@iamaamir), used with permission for the project; no separate reuse license is granted.
 
 All visual comparisons use the existing CUBE files. No LUT values were modified.
+
