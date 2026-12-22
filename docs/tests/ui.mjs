@@ -21,10 +21,16 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=6';
+    frame.src='../index.html?v=7';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
+    check($('usage-analytics').disabled && !$('usage-analytics').checked,
+      'Analytics is disabled in embedded smoke tests');
+    $('analytics-settings').click();
+    check($('about').open && $('analytics-description').textContent.includes('Photos, filenames'),
+      'Usage analytics privacy notice opens');
+    $('about').open=false;
     const render = value=>until(()=>$('preview-status').textContent===value,'Preview did not render: '+$('preview-status').textContent);
     const button=(id,container='looks')=>$(container).querySelector('[data-id="'+id+'"]');
     const pixels=id=>{

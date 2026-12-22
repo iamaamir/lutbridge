@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f6f5f0">
   <meta name="description" content="Restrained complementary colors · street and architecture. Preview and download the free CUBE LUT.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com https://lutbridge.goatcounter.com/count; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Teal &amp; Orange · Core | LUTBridge</title>
-  <link rel="stylesheet" href="../../../style.css?v=6">
-  <script type="module" src="../../../app.mjs?v=6"></script>
+  <link rel="stylesheet" href="../../../style.css?v=7">
+  <script type="module" src="../../../app.mjs?v=7"></script>
   <!-- Generated share metadata -->
   <link rel="canonical" href="https://iamaamir.github.io/lutbridge/share/lut/teal-orange/">
   <meta property="og:type" content="website">
@@ -95,11 +95,13 @@
         </div>
       </aside>
     </section>
-    <details class="about">
+    <details class="about" id="about">
       <summary>Photo details &amp; about LUTBridge</summary>
       <p><strong id="photo-size">Sample photograph</strong> · <span id="credit">Wilfredo Rodríguez · CC0</span></p>
       <p>Photos stay on your device. LUTs are fetched from a verified repository revision. This viewer is for SDR sRGB JPEG, PNG and WebP, not RAW or HDR. Export is lossless PNG, with a 16 MP / 4096 px limit and no metadata.</p>
       <p>Smart sample photographs and thumbnail tiles retain their original photo licenses. <a href="https://github.com/iamaamir/lutbridge/blob/main/examples/SOURCES.md">Photo sources and licenses</a>.</p>
+      <p id="analytics-description">Optional usage counts help us improve the LUT collection. GoatCounter receives public look and category identifiers and may derive aggregate browser/location statistics from request metadata. Photos, filenames and editing data are never sent. No tracking cookies. <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">Analytics privacy</a>.</p>
+      <p class="analytics-control"><label><input type="checkbox" id="usage-analytics" aria-describedby="analytics-description" disabled> Allow usage analytics</label></p>
       <p>Our LUTs are math-driven starting points for color grading, not finished edits. Correct first, apply a look, then refine.</p>
   <!-- Generated share photo credit -->
       <p>Share preview: Teal &amp; Orange · Core at 100% · <a href="https://commons.wikimedia.org/wiki/File:Green_and_yellow_taxi_at_night_in_Yasukuni-dori_Avenue,_Shinjuku,_Tokyo.jpg">Basile Morin</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>. Resized, LUT applied, and extracted from the published comparison; same photo license.</p>
@@ -128,7 +130,7 @@
       </div>
     </div>
   </dialog>
-  <footer>By Aamir Khan · LUTBridge</footer>
+  <footer>By Aamir Khan · LUTBridge · <button type="button" id="analytics-settings">Usage analytics</button></footer>
 </body>
 </html>
 

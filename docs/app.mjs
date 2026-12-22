@@ -1,5 +1,6 @@
 import { parseCube } from './lut.mjs';
 import { readShareLink, shareURL, deliverShare } from './links.mjs?v=5';
+import { createAnalytics } from './analytics.mjs?v=1';
 
 const $ = id => document.getElementById(id);
 const MAX_PREVIEW_SIDE = 1400;
@@ -24,7 +25,7 @@ let catalogue, sampleCatalogue, selected, active, source, imageURL, photoVersion
 let sampleMode = 'smart', photoTarget = null, sampleProblem = '';
 let loadingPhoto = false, loadingLut = false, previewReady = false;
 let requested = 0, busy = false, exportJob = null, compare = true, filter = 'All';
-let abortLut, downloadURL;
+let abortLut, downloadURL, analytics, previewIntent;
 const cache = new Map();
 
 const status = message => { $('preview-status').textContent = message; };
@@ -133,7 +134,8 @@ function lookButton(item, row=false) {
   }
   button.addEventListener('click',()=>{
     if(row) $('look-dialog').close();
-    selectLut(item);
+    analytics?.event('lut-select',item.id);
+    selectLut(item,true);
   });
   return button;
 }
@@ -235,9 +237,10 @@ async function fetchLut(item, signal) {
   if(cache.size>3) cache.delete(cache.keys().next().value);
   return entry;
 }
-async function selectLut(item) {
+async function selectLut(item, userSelected=false) {
   if (!worker || workerFailed) return;
   const version=++lutVersion;
+  previewIntent=userSelected?version:null;
   abortLut?.abort();abortLut=new AbortController();
   selected=item; active=null; loadingLut=true;requested++;
   clearDownload();showOriginal();controls();
@@ -350,6 +353,7 @@ async function loadPhoto(url,name,credit,ownedURL=false,sampleKey='local') {
     $('photo-name').textContent=name;
     $('photo-size').textContent=image.naturalWidth+' × '+image.naturalHeight+' · SDR preview';
     setPhotoCredit(credit);
+    if(ownedURL) analytics?.event('photo-opened');
     document.body.dataset.sample=sampleKey;
     document.body.style.setProperty('--original-thumb','url("'+url+'")');
     refreshSampleMode();
@@ -386,6 +390,9 @@ function handleWorker({data}) {
     if(data.id===requested && source && active && !loadingPhoto && !loadingLut) {
       afterCtx.putImageData(new ImageData(data.pixels,after.width,after.height,{colorSpace:'srgb'}),0,0);
       previewReady=true;updateSplit();status(selected?.id==='original'?'Original · no LUT':'Rendered locally');
+      if(previewIntent===lutVersion) {
+        analytics?.event('lut-preview',selected.id);previewIntent=null;
+      }
     }
     if(data.id!==requested)launchPreview();
   } else if(data.type==='export' && exportJob?.id===data.id) {
@@ -400,6 +407,7 @@ function handleWorker({data}) {
           const url=URL.createObjectURL(blob),a=document.createElement('a');
           a.href=url;a.download=job.name;document.body.append(a);a.click();a.remove();
           setTimeout(()=>URL.revokeObjectURL(url),60_000);
+          analytics?.event('photo-export-started',job.lutId);
           finishExport('PNG download started · '+job.width+' × '+job.height);
         } catch(error){finishExport(error.message);}
         finally{canvas.width=canvas.height=1;}
@@ -421,7 +429,7 @@ function exportPhoto() {
     ctx.drawImage(source.image,0,0,w,h);
     const pixels=ctx.getImageData(0,0,w,h,{colorSpace:'srgb'}).data;
     const id=Date.now();
-    exportJob={id,width:w,height:h,name:name+'-'+selected.id+'.png'};
+    exportJob={id,width:w,height:h,name:name+'-'+selected.id+'.png',lutId:selected.id};
     controls();exportStatus('Rendering '+w+' × '+h+' PNG…');
     worker.postMessage({type:'export',id,pixels,lut:active.lut,strength:strength()},[pixels.buffer]);
   }catch(error){finishExport('Export failed: '+error.message);}
@@ -441,13 +449,29 @@ async function init() {
     if(catalogue.luts.length!==26 || !sampleCatalogue.samples[sampleCatalogue.default] ||
       catalogue.luts.some(item=>!sampleCatalogue.samples[sampleCatalogue.looks[item.id]]))
       throw new Error('Catalogue is incomplete.');
+    analytics=createAnalytics({lutIds:catalogue.luts.map(item=>item.id),location,
+      platform:navigator,topLevel:window.top===window,
+      storage:{getItem:key=>localStorage.getItem(key),setItem:(key,value)=>localStorage.setItem(key,value)},
+      send:(url,options)=>fetch(url,options)});
+    const preference=$('usage-analytics');
+    const updatePreference=()=>{preference.checked=analytics.enabled();preference.disabled=!analytics.available();};
+    updatePreference();
+    $('analytics-settings').addEventListener('click',()=>{
+      $('about').open=true;preference.focus();
+    });
+    preference.addEventListener('change',()=>{analytics.setEnabled(preference.checked);updatePreference();});
+    window.addEventListener('storage',updatePreference);
     renderLooks();
     setFilter('All');
     for(const kind of ['look','category']) {
-      $('share-'+kind).addEventListener('click',event=>shareFrom(event,kind));
+      $('share-'+kind).addEventListener('click',event=>{
+        if(event.currentTarget.hasAttribute('href')) analytics.event(
+          kind==='look'?'lut-share-click':'category-share-click',kind==='look'?selected?.id:filter);
+        shareFrom(event,kind);
+      });
     }
     $('browse-looks').disabled=false;
-    $('browse-looks').addEventListener('click',openLooks);
+    $('browse-looks').addEventListener('click',()=>{analytics.event('category-opened',filter);openLooks();});
     $('close-looks').addEventListener('click',()=>$('look-dialog').close());
     $('open-photo').addEventListener('click',()=>$('photo-file').click());
     $('photo-file').addEventListener('change',event=>{openFile(event.target.files[0]);event.target.value='';});
@@ -464,7 +488,7 @@ async function init() {
     $('sample-toggle').disabled=false;
     refreshSampleMode();
     for(const button of document.querySelectorAll('[data-filter]'))button.addEventListener('click',()=>{
-      setFilter(button.dataset.filter);
+      setFilter(button.dataset.filter);analytics.event('category-opened',filter);
     });
     $('strength').addEventListener('input',()=>{
       $('strength-value').value=$('strength').value+'%';requestPreview();
@@ -474,11 +498,15 @@ async function init() {
     });
     $('compare-toggle').addEventListener('click',()=>{compare=!compare;updateSplit();});
     $('split').addEventListener('input',updateSplit);
+    $('download-lut').addEventListener('click',()=>{
+      if($('download-lut').hasAttribute('href')) analytics.event('lut-download-click',selected?.id);
+    });
     $('export').addEventListener('click',exportPhoto);
     $('stage').addEventListener('dragover',event=>event.preventDefault());
     $('stage').addEventListener('drop',event=>{event.preventDefault();openFile(event.dataTransfer.files[0]);});
     new ResizeObserver(sizeFrame).observe($('stage'));
     const route=readShareLink(location.href,catalogue.luts);
+    analytics.page(route);
     const initial=route.category?original:catalogue.luts.find(item=>item.id===(route.lut??'cinematic-night-enhanced'));
     if(route.category) {
       const representative={All:'teal-orange-enhanced',Mobile:'cinematic-night-enhanced',

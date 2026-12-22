@@ -12,7 +12,27 @@ For a local preview, run from the repository root:
 python -m http.server 8000 --directory docs
 ```
 
-Open http://localhost:8000/. Internet access is needed to fetch the selected public LUT from raw.githubusercontent.com. All photos stay in browser memory. No external fonts or analytics.
+Open http://localhost:8000/. Internet access is needed to fetch the selected public LUT from raw.githubusercontent.com. All photos stay in browser memory. No external fonts. Usage analytics is enabled only on the public production site, not local previews or embedded tests.
+
+## Usage analytics
+
+The public studio sends usage counts to [GoatCounter](https://lutbridge.goatcounter.com/) through its documented browser counting endpoint, with no third-party JavaScript, tracking cookies, credentials, referrer, query strings, photo content, filenames, or editing state. GoatCounter may derive aggregate metadata such as browser and coarse location from the request; see its [privacy policy](https://www.goatcounter.com/help/privacy). Turn off **Allow usage analytics** in **Photo details & about LUTBridge** or open **Usage analytics** in the footer. The preference is stored locally, and browser Do Not Track / Global Privacy Control signals take precedence. If storage is unavailable, analytics is off.
+
+Pageviews use only known public share routes or the studio root. Events use fixed names and catalogue IDs:
+
+| Event | Meaning |
+| --- | --- |
+| `lut-select/<id>` | Explicit selection of a LUT |
+| `lut-preview/<id>` | First successful render after that explicit selection |
+| `lut-download-click/<id>` | Click on a verified CUBE download link |
+| `lut-share-click/<id>`, `category-share-click/<category>` | Share link activation |
+| `category-opened/<category>` | Open or select a category |
+| `photo-opened` | A local photo was decoded successfully |
+| `photo-export-started/<id>` | A PNG download was initiated |
+
+Default previews, changing intensity, and automatic sample changes do not inflate the selection/preview data. GoatCounter may deduplicate, filter or miss counts; blocked or opted-out requests are not measured. These are observed site interactions, not completed file downloads or Snapseed usage. Direct raw GitHub downloads are outside the viewer. No analytics failures are allowed to block editing.
+
+Run `node --test docs/tests/analytics.test.mjs` for event validation, opt-out and failure-isolation checks.
 
 ## Share links
 
