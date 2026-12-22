@@ -7,8 +7,8 @@
   <meta name="description" content="Preview LUTBridge color grades on your photos. Free, open source, private and entirely in your browser.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>LUTBridge — Photo grading studio</title>
-  <link rel="stylesheet" href="./style.css?v=3">
-  <script type="module" src="./app.mjs?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script type="module" src="./app.mjs?v=4"></script>
 </head>
 <body data-sample="street">
   <header class="topbar">
@@ -60,7 +60,14 @@
           <div id="looks" class="looks" role="group" aria-label="Choose a look"></div>
           <p id="thumbnail-note" class="hint" hidden>Thumbnails show the night-street sample.</p>
         </div>
-        <p id="look-description" class="look-description">Steel-blue twilight, richer amber lights · night streets.</p>
+        <div class="look-details">
+          <p id="look-description" class="look-description">Steel-blue twilight, richer amber lights · night streets.</p>
+          <a id="share-look" class="share-link" aria-disabled="true">Share look</a>
+        </div>
+        <div class="share-feedback">
+          <p id="look-share-status" role="status" aria-live="polite"></p>
+          <input id="look-share-url" type="url" readonly aria-label="Look link to copy" hidden>
+        </div>
         <div class="action-bar">
           <div class="actions">
             <a id="download-lut" class="secondary" aria-disabled="true">Get LUT</a>
@@ -88,7 +95,16 @@
       <button type="button" data-filter="Mono" aria-pressed="false">Mono</button>
     </div>
     <div id="look-list" class="look-list" role="group" aria-label="Available looks"></div>
-    <p class="privacy-note">Photos stay on your device.</p>
+    <div class="sheet-footer">
+      <div class="sheet-footer-row">
+        <p class="privacy-note">Photos stay on your device.</p>
+        <a id="share-category" class="share-link">Share category</a>
+      </div>
+      <div class="share-feedback">
+        <p id="category-share-status" role="status" aria-live="polite"></p>
+        <input id="category-share-url" type="url" readonly aria-label="Category link to copy" hidden>
+      </div>
+    </div>
   </dialog>
   <footer>By Aamir Khan · LUTBridge</footer>
 </body>

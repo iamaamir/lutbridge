@@ -14,6 +14,15 @@ python -m http.server 8000 --directory docs
 
 Open http://localhost:8000/. Internet access is needed to fetch the selected public LUT from raw.githubusercontent.com. All photos stay in browser memory. No external fonts or analytics.
 
+## Share links
+
+Use **Share look** below the thumbnail strip to send the selected LUT, or **Share category** in the look browser to send the current collection. On supported devices the native share menu opens; otherwise the link is copied, or displayed for manual copying.
+
+- `https://iamaamir.github.io/lutbridge/?lut=cinematic-night-enhanced` opens that LUT on the default demo photo.
+- `https://iamaamir.github.io/lutbridge/?category=film` opens the Film category on the Original preview. The other category values are `all`, `mobile`, and `mono`.
+
+Links contain only the public LUT ID or category. Imported photos, filenames, intensity and other private editing state are not included. Unknown IDs and categories fall back to the default viewer.
+
 ## Color fidelity
 
 - The catalogue pins the exact verified CUBE files to commit `b77dfd6c2d980c51563d51738095647eacef3dfb` and records their SHA-256 hashes. The application verifies bytes before parsing them. Downloads use the same verified bytes. No duplicate LUT files.
@@ -33,7 +42,7 @@ python docs/tests/verify.py
 
 This verifies all 26 LUT SHA-256 hashes, then compares the exact JavaScript engine against the existing Python reference using 136,097 normalized RGB samples per LUT and 16,648 RGBA pixels at strengths 0%, 37% and 100%. The test permits at most one 8-bit code value due to rounding; the recorded run had zero differences. The production worker was also exercised through Node’s native worker threads for both preview and export across 156 LUT requests and two Original (no-LUT) requests, with byte-identical results. See [validation results](tests/validation.json).
 
-For real-device validation, open `tests/browser.html` under the hosted site and select **Run tests**. It fetches the 26 LUTs (about 31 MB), checks hashes, exercises both worker paths at the three strengths against independently generated Python fixtures, and checks an opaque sRGB canvas round trip. The browser-specific test is supplied for device validation; it does not establish Snapseed parity. The local test run did not have an executable browser. The interactive UI smoke test at `tests/ui.html` checks the mobile bottom sheet and fixed actions, desktop layout, filtering, Original mode, intensity reset, sample switching and verified download state. Regenerate the four thumbnail sprites with `python docs/tests/generate-thumbnails.py`. When adding or replacing LUTs, update the catalogue revision, paths, hashes, thumbnail indices and reference fixtures together.
+For real-device validation, open `tests/browser.html` under the hosted site and select **Run tests**. It fetches the 26 LUTs (about 31 MB), checks hashes, exercises both worker paths at the three strengths against independently generated Python fixtures, and checks an opaque sRGB canvas round trip. The browser-specific test is supplied for device validation; it does not establish Snapseed parity. The local test run did not have an executable browser. Run `node --test docs/tests/links.test.mjs` to check share URL routing, privacy, native share and copy fallbacks. The interactive UI smoke test at `tests/ui.html` also checks deep-link navigation and the mobile bottom sheet and fixed actions, desktop layout, filtering, Original mode, intensity reset, sample switching and verified download state. Regenerate the four thumbnail sprites with `python docs/tests/generate-thumbnails.py`. When adding or replacing LUTs, update the catalogue revision, paths, hashes, thumbnail indices and reference fixtures together.
 
 ## Sample photographs
 

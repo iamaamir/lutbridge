@@ -1,4 +1,5 @@
 import { parseCube } from './lut.mjs';
+import { readShareLink, shareURL, deliverShare } from './links.mjs';
 
 const $ = id => document.getElementById(id);
 const MAX_PREVIEW_SIDE = 1400;
@@ -132,6 +133,44 @@ function lookButton(item, row=false) {
   });
   return button;
 }
+function clearShareFeedback(kind) {
+  $(kind+'-share-status').textContent='';
+  const field=$(kind+'-share-url');
+  field.hidden=true;field.value='';
+}
+function setShareTarget(kind,value,title) {
+  const link=$('share-'+kind);
+  clearShareFeedback(kind);
+  if(value===null) {
+    link.removeAttribute('href');
+    link.setAttribute('aria-disabled','true');
+    return;
+  }
+  link.href=shareURL(location.href,kind==='look'?'lut':'category',value);
+  link.dataset.shareTitle='LUTBridge — '+title;
+  link.removeAttribute('aria-disabled');
+}
+async function shareFrom(event,kind) {
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+  event.preventDefault();
+  const link=event.currentTarget;
+  if(!link.hasAttribute('href')||link.getAttribute('aria-busy')==='true') return;
+  const url=link.href;
+  clearShareFeedback(kind);
+  link.setAttribute('aria-busy','true');
+  let result;
+  try { result=await deliverShare({title:link.dataset.shareTitle,url},navigator); }
+  finally { link.removeAttribute('aria-busy'); }
+  if(link.href!==url||result==='cancelled') return;
+  const status=$(kind+'-share-status');
+  if(result==='shared') status.textContent='Link shared.';
+  else if(result==='copied') status.textContent='Link copied.';
+  else {
+    status.textContent='Copy this link.';
+    const field=$(kind+'-share-url');
+    field.hidden=false;field.value=url;field.focus();field.select();
+  }
+}
 function renderLooks() {
   $('looks').replaceChildren(...orderedLooks().map(item=>lookButton(item)));
 }
@@ -152,14 +191,14 @@ function updateSelection(item) {
 }
 function setFilter(value) {
   filter=value;
+  setShareTarget('category',filter,filter==='All'?'All LUTs':filter+' LUTs');
   for(const button of document.querySelectorAll('[data-filter]')) {
     button.setAttribute('aria-pressed',String(button.dataset.filter===filter));
   }
   renderLookList();
 }
 function openLooks() {
-  if(selected&&!matchesFilter(selected)) setFilter('All');
-  else renderLookList();
+  renderLookList();
   $('look-dialog').showModal();
   const list=$('look-list'), item=list.querySelector('[aria-pressed="true"]');
   if(item) {
@@ -202,6 +241,7 @@ async function selectLut(item) {
   $('look-family').hidden=!item.group;
   $('look-name').textContent=lookTitle(item);
   $('look-description').textContent=item.description;
+  setShareTarget('look',item.id==='original'?null:item.id,lookFullName(item));
   updateSelection(item);
   if(item.id==='original') {
     active={lut:null}; loadingLut=false;
@@ -327,7 +367,10 @@ async function init() {
     catalogue=await response.json();
     if(catalogue.luts.length!==26)throw new Error('Catalogue is incomplete.');
     renderLooks();
-    renderLookList();
+    setFilter('All');
+    for(const kind of ['look','category']) {
+      $('share-'+kind).addEventListener('click',event=>shareFrom(event,kind));
+    }
     $('browse-looks').disabled=false;
     $('browse-looks').addEventListener('click',openLooks);
     $('close-looks').addEventListener('click',()=>$('look-dialog').close());
@@ -356,9 +399,13 @@ async function init() {
     $('stage').addEventListener('dragover',event=>event.preventDefault());
     $('stage').addEventListener('drop',event=>{event.preventDefault();openFile(event.dataTransfer.files[0]);});
     new ResizeObserver(sizeFrame).observe($('stage'));
+    const route=readShareLink(location.href,catalogue.luts);
+    const initial=route.category?original:catalogue.luts.find(item=>item.id===(route.lut??'cinematic-night-enhanced'));
     const sample=samples.street;
-    await Promise.all([loadPhoto(sample.src,sample.name,sample.credit,false,'street'),
-      selectLut(catalogue.luts.find(item=>item.id==='cinematic-night-enhanced'))]);
+    const photoTask=loadPhoto(sample.src,sample.name,sample.credit,false,'street');
+    const lookTask=selectLut(initial);
+    if(route.category) {setFilter(route.category);openLooks();}
+    await Promise.all([photoTask,lookTask]);
   } catch(error) {status(error.message);controls();}
 }
 init();

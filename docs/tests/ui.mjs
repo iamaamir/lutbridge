@@ -21,7 +21,7 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=3';
+    frame.src='../index.html?v=4';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
@@ -65,6 +65,13 @@ run.addEventListener('click',async()=>{
     await render('Rendered locally');
     check($('look-name').textContent==='Cinematic Night'&&$('look-family').textContent==='Enhanced','Default enhanced look');
     check($('photo-name').textContent==='Night street','Default night photograph');
+    const cleanLink = (href,kind,value) => {
+      const url=new URL(href);
+      return url.origin===w.location.origin&&url.hash===''&&
+        url.searchParams.size===1&&url.searchParams.get(kind)===value&&
+        url.pathname===new URL('./',w.location.href).pathname;
+    };
+    check(cleanLink($('share-look').href,'lut','cinematic-night-enhanced'),'Selected look has a clean share URL');
     check($('looks').children.length===27,'26 LUTs plus Original');
     check(fits(),'390px viewport has no horizontal page overflow');
     const bar=d.querySelector('.action-bar');
@@ -75,6 +82,7 @@ run.addEventListener('click',async()=>{
     for(const [filter,count] of [['Mobile',11],['Film',12],['Mono',4],['All',27]]) {
       d.querySelector('[data-filter="'+filter+'"]').click();
       check($('look-list').children.length===count,filter+' category contains '+count+' options');
+      check(cleanLink($('share-category').href,'category',filter.toLowerCase()),filter+' category has a clean share URL');
     }
     check(rowsFit(),'390px: no LUT row or content overlap');
     check(lastLookReachable(),'390px: scroll reaches the final LUT');
@@ -87,11 +95,13 @@ run.addEventListener('click',async()=>{
     await render('Original · no LUT');
     check(!$('look-dialog').open&&button('original').getAttribute('aria-pressed')==='true','Sheet selection synchronizes the strip');
     check(identical(),'Original canvas reproduces the source bytes');
+    check(!$('share-look').hasAttribute('href')&&$('share-look').getAttribute('aria-disabled')==='true','Original is not a shareable LUT');
     check($('strength').disabled&&$('download-lut').getAttribute('aria-disabled')==='true'&&!$('export').disabled,'Original disables LUT controls but allows export');
     button('cinematic-night').click();
     await render('Rendered locally');
     check($('download-lut').href.startsWith('blob:')&&$('download-lut').download==='cinematic-night.cube','Verified CUBE download enabled');
     check(!$('strength').disabled&&!$('export').disabled,'Graded photo controls enabled');
+    check(cleanLink($('share-look').href,'lut','cinematic-night'),'Share URL changes with selected LUT');
     $('strength').value='0';
     $('strength').dispatchEvent(new w.Event('input',{bubbles:true}));
     await render('Rendered locally');
@@ -121,6 +131,23 @@ run.addEventListener('click',async()=>{
     check(lastLookReachable(),'1024px: scroll reaches the final LUT');
     $('close-looks').click();
     check(!$('look-dialog').open,'Desktop dialog closes');
+    // Follow actual generated links in a fresh document, not synthetic state.
+    const sharedLook=$('share-look').href;
+    const loadShared=async(url,ready)=>{
+      frame.src=url;
+      await until(()=>frame.contentDocument!==d&&frame.contentWindow.location.href===url&&
+        ready(frame.contentDocument),'Shared link did not initialize.');
+      return frame.contentDocument;
+    };
+    const openedLook=await loadShared(sharedLook,doc=>doc.getElementById('preview-status')?.textContent==='Rendered locally');
+    check(openedLook.querySelector('#looks [data-id="cinematic-night"]').getAttribute('aria-pressed')==='true','Shared LUT opens directly with verified preview');
+    openedLook.getElementById('browse-looks').click();
+    openedLook.querySelector('[data-filter="Film"]').click();
+    const sharedCategory=openedLook.getElementById('share-category').href;
+    const openedCategory=await loadShared(sharedCategory,doc=>doc.getElementById('look-dialog')?.open);
+    check(openedCategory.querySelector('[data-filter="Film"]').getAttribute('aria-pressed')==='true'&&
+      openedCategory.getElementById('look-list').children.length===12,'Shared category opens the filtered sheet');
+    check(openedCategory.querySelector('#looks [data-id="original"]').getAttribute('aria-pressed')==='true','Shared category starts with the Original preview');
     status.textContent='PASS · UI checks complete';
   } catch(error) {
     status.textContent='FAIL · '+error.message;
