@@ -42,7 +42,7 @@ for(const invalid of ['LUT_3D_SIZE 33\n0 0 0','LUT_1D_SIZE 33','DOMAIN_MAX 2 1 1
   assert.throws(()=>parseCube(invalid));
 }
 const worker=new Worker(new URL('./node-worker.mjs',import.meta.url));
-let workerRequests=0;
+let workerRequests=0, originalRequests=0;
 function request(task){
   return new Promise((resolve,reject)=>{
     const cleanup=()=>{clearTimeout(timer);worker.off('message',message);worker.off('error',failed);};
@@ -69,7 +69,13 @@ try{
       }
     }
   }
+  // The viewer's Original look does not fetch or invent a CUBE.
+  worker.postMessage({type:'lut',lut:null});
+  for(const type of ['preview','export']){
+    const result=await request({type,id:++originalRequests+workerRequests,lut:null,pixels,strength:0});
+    assert.deepEqual(Buffer.from(result),rgba,'Original '+type);
+  }
 }finally{await worker.terminate();}
 console.log(JSON.stringify({luts:Object.keys(paths).length,floatSamples:compared,
   maxAbsoluteNormalizedError:worst,pixelTestsPerLut:rgba.length/4*3,
-  byteDifferencesWithinOneCodeValue:byteDifferences,workerRequests,result:'pass'},null,2));
+  byteDifferencesWithinOneCodeValue:byteDifferences,workerRequests,originalRequests,result:'pass'},null,2));

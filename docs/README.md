@@ -20,7 +20,8 @@ Open http://localhost:8000/. Internet access is needed to fetch the selected pub
 - The engine uses Float64 encoded SDR sRGB values, the same red-fast storage, eight trilinear weights and accumulation order as the repository Python `sample_cube`. Strength blends original with graded encoded RGB, followed by NumPy-compatible ties-to-even rounding to 8-bit. Alpha is preserved by the pixel transform.
 - A Web Worker performs preview and export processing off the UI thread. Preview is limited to 1400 pixels on the long side. Export is a lossless PNG at the original dimensions up to 16 MP or 4096 pixels per side; larger photos are resized, and the output dimensions are shown. Metadata (including EXIF) is not retained.
 - Same input RGB bytes produce the same output as the reference. Browser decoding, ICC conversion, resizing, transparency premultiplication and display profiles can differ from Python/Pillow or Snapseed. Use SDR sRGB JPEG, PNG or WebP. RAW, log and HDR are not supported. LUTs are creative color-grading foundations, not finished photos.
-- Look thumbnails show the desert sample, not the user's imported photo.
+- The viewer defaults to Night street and Cinematic Night Enhanced, with intensity at 100%. Use the swipeable look strip or **Browse all** to select any of the 26 LUTs. Original bypasses the LUT entirely; CUBE download is disabled until a verified LUT is selected.
+- Thumbnails are generated at full strength from the matching demo photograph using the Python reference and verified CUBE files. Imported photos use the clearly labeled night-street sample thumbnails to avoid fetching all LUTs on mobile.
 
 ## Validation
 
@@ -30,16 +31,16 @@ From the repository root with the existing Python/NumPy environment and Node ins
 python docs/tests/verify.py
 ```
 
-This verifies all 26 LUT SHA-256 hashes, then compares the exact JavaScript engine against the existing Python reference using 136,097 normalized RGB samples per LUT and 16,648 RGBA pixels at strengths 0%, 37% and 100%. The test permits at most one 8-bit code value due to rounding; the recorded run had zero differences. The production worker was also exercised through Node’s native worker threads for both preview and export across 156 requests, with byte-identical results. See [validation results](tests/validation.json).
+This verifies all 26 LUT SHA-256 hashes, then compares the exact JavaScript engine against the existing Python reference using 136,097 normalized RGB samples per LUT and 16,648 RGBA pixels at strengths 0%, 37% and 100%. The test permits at most one 8-bit code value due to rounding; the recorded run had zero differences. The production worker was also exercised through Node’s native worker threads for both preview and export across 156 LUT requests and two Original (no-LUT) requests, with byte-identical results. See [validation results](tests/validation.json).
 
-For real-device validation, open `tests/browser.html` under the hosted site and select **Run tests**. It fetches the 26 LUTs (about 31 MB), checks hashes, exercises both worker paths at the three strengths against independently generated Python fixtures, and checks an opaque sRGB canvas round trip. The browser-specific test is supplied for device validation; it does not establish Snapseed parity. The local test run did not have an executable browser. When adding or replacing LUTs, update the catalogue revision, paths, hashes, thumbnails and reference fixtures together.
+For real-device validation, open `tests/browser.html` under the hosted site and select **Run tests**. It fetches the 26 LUTs (about 31 MB), checks hashes, exercises both worker paths at the three strengths against independently generated Python fixtures, and checks an opaque sRGB canvas round trip. The browser-specific test is supplied for device validation; it does not establish Snapseed parity. The local test run did not have an executable browser. The interactive UI smoke test at `tests/ui.html` checks the mobile bottom sheet and fixed actions, desktop layout, filtering, Original mode, intensity reset, sample switching and verified download state. Regenerate the four thumbnail sprites with `python docs/tests/generate-thumbnails.py`. When adding or replacing LUTs, update the catalogue revision, paths, hashes, thumbnail indices and reference fixtures together.
 
 ## Sample photographs
 
-All images are resized and converted to sRGB where needed. The thumbnail sprite uses the published LUTs at full strength applied to the desert sample.
+All images are resized and converted to sRGB where needed. The four thumbnail sprites use the published LUTs at full strength applied to their respective sample photos.
 
-- Desert dunes and thumbnail sprite: [Joseph Argus](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Desert dunes: [Joseph Argus](https://commons.wikimedia.org/wiki/File:Sloping_Sand_(Unsplash).jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - Quebec at dusk: [Wilfredo Rodríguez (Wilfredor)](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
-- Orange building: Aamir Khan (@iamaamir), used with permission for the project; no separate reuse license is granted.
+- Night street and orange building: Aamir Khan (@iamaamir), used with permission for the project; no separate reuse license is granted.
 
 All visual comparisons use the existing CUBE files. No LUT values were modified.

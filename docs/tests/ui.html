@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LUTBridge UI smoke test</title>
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="./ui.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Viewer UI smoke test</h1>
+    <p>Run the actual viewer in an embedded mobile and desktop viewport. Requires internet access to verify the LUT files.</p>
+    <button id="run" type="button">Run UI checks</button>
+    <p id="status" role="status">Ready</p>
+    <pre id="results"></pre>
+    <iframe id="viewer" title="Viewer under test" width="390" height="844"></iframe>
+  </main>
+</body>
+</html>
