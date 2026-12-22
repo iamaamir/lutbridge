@@ -20,7 +20,8 @@ run.addEventListener('click',async()=>{
   run.disabled=true; status.textContent='Running…'; results.textContent='';
   try {
     frame.width=390;
-    frame.src='../index.html?v=2';
+    frame.height=844;
+    frame.src='../index.html?v=3';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
@@ -35,6 +36,32 @@ run.addEventListener('click',async()=>{
       return before.length===after.length && before.every((x,i)=>x===after[i]);
     };
     const fits=()=>d.documentElement.scrollWidth<=d.documentElement.clientWidth+1;
+    const rows = () => [...$('look-list').children];
+    // Check full row geometry, including rows outside the scroll viewport.
+    const rowsFit = () => {
+      let previousBottom = -Infinity;
+      for (const row of rows()) {
+        const box = row.getBoundingClientRect();
+        if (box.height < 44 || box.top < previousBottom - 1) return false;
+        for (const child of row.children) {
+          const bounds = child.getBoundingClientRect();
+          if (bounds.top < box.top - 1 || bounds.bottom > box.bottom + 1 ||
+              bounds.left < box.left - 1 || bounds.right > box.right + 1) return false;
+        }
+        previousBottom = box.bottom;
+      }
+      return true;
+    };
+    const lastLookReachable = () => {
+      const list = $('look-list');
+      const previous = list.scrollTop;
+      list.scrollTop = list.scrollHeight;
+      const last = list.lastElementChild.getBoundingClientRect();
+      const viewport = list.getBoundingClientRect();
+      const reachable = last.top >= viewport.top - 1 && last.bottom <= viewport.bottom + 1;
+      list.scrollTop = previous;
+      return list.scrollHeight > list.clientHeight && reachable;
+    };
     await render('Rendered locally');
     check($('look-name').textContent==='Cinematic Night'&&$('look-family').textContent==='Enhanced','Default enhanced look');
     check($('photo-name').textContent==='Night street','Default night photograph');
@@ -49,6 +76,13 @@ run.addEventListener('click',async()=>{
       d.querySelector('[data-filter="'+filter+'"]').click();
       check($('look-list').children.length===count,filter+' category contains '+count+' options');
     }
+    check(rowsFit(),'390px: no LUT row or content overlap');
+    check(lastLookReachable(),'390px: scroll reaches the final LUT');
+    // Restore the former flex-shrink behavior as a discriminating fault control.
+    for (const row of rows()) row.style.flexShrink='1';
+    check(!rowsFit(),'Regression detector rejects compressed rows');
+    for (const row of rows()) row.style.removeProperty('flex-shrink');
+    check(rowsFit(),'Restored row sizing passes');
     button('original','look-list').click();
     await render('Original · no LUT');
     check(!$('look-dialog').open&&button('original').getAttribute('aria-pressed')==='true','Sheet selection synchronizes the strip');
@@ -74,11 +108,17 @@ run.addEventListener('click',async()=>{
     d.querySelector('[data-sample="dunes"]').click();
     await render('Rendered locally');
     check(d.body.dataset.sample==='dunes'&&$('photo-name').textContent==='Desert dunes','Sample preview and thumbnails change together');
-    frame.width=320; await nextLayout();
+    frame.width=320; frame.height=640; await nextLayout();
     check(fits(),'320px viewport has no horizontal page overflow');
-    frame.width=1024; await nextLayout();
+    $('browse-looks').click();
+    check(rowsFit(),'320px: wrapped descriptions fit without overlap');
+    check(lastLookReachable(),'320px: scroll reaches the final LUT');
+    $('close-looks').click();
+    frame.width=1024; frame.height=844; await nextLayout();
     check(fits()&&w.getComputedStyle(bar).position!=='fixed','1024px desktop uses the adaptive workspace');
     $('browse-looks').click();
+    check(rowsFit(),'1024px: no LUT row or content overlap');
+    check(lastLookReachable(),'1024px: scroll reaches the final LUT');
     $('close-looks').click();
     check(!$('look-dialog').open,'Desktop dialog closes');
     status.textContent='PASS · UI checks complete';
