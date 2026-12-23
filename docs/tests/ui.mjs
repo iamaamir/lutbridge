@@ -21,7 +21,7 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=8';
+    frame.src='../index.html?v=9';
     await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===30,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
@@ -88,7 +88,7 @@ run.addEventListener('click',async()=>{
     check($('looks').children.length===30,'29 LUTs plus Original');
     check(fits(),'390px viewport has no horizontal page overflow');
     $('look-about').open=true;
-    check($('about-what').textContent.includes('steel-blue')&&$('about-technical').href.includes('cinematic-night-enhanced'),
+    check($('about-note').textContent.includes('streets at night')&&$('about-technical').href.includes('cinematic-night-enhanced'),
       'Default look displays its own guide and technical link');
     check(fits(),'Expanded guide fits the mobile viewport');
     $('look-about').open=false;
@@ -113,7 +113,7 @@ run.addEventListener('click',async()=>{
     await render('Original · no LUT');
     check(!$('look-dialog').open&&button('original').getAttribute('aria-pressed')==='true','Sheet selection synchronizes the strip');
     check(identical(),'Original canvas reproduces the source bytes');
-    check($('about-changes').textContent.includes('bypasses')&&$('about-technical').hidden,
+    check($('about-note').textContent.includes('without a LUT')&&$('about-technical').hidden,
       'Original shows bypass guidance and no stale technical link');
     check(sampleMatches('cinematic-night-enhanced'),'Original keeps the active smart photograph');
     check(!$('share-look').hasAttribute('href')&&$('share-look').getAttribute('aria-disabled')==='true','Original is not a shareable LUT');
@@ -166,16 +166,14 @@ run.addEventListener('click',async()=>{
     button('portrait').click();button('optical-red').click();button('film-04').click();
     await render('Rendered locally');
     check(sampleMatches('film-04'),'Rapid smart selection resolves to the last look');
-    const lookCatalogue=await (await fetch('../catalog.json?v=2')).json();
+    const lookCatalogue=await (await fetch('../catalog.json?v=3')).json();
     // Exercise browser photo decoding and contextual guidance for all 29 routes,
     // aborting obsolete CUBE requests.
     for(const id of Object.keys(sampleCatalogue.looks)) {
       button(id).click();
       await until(()=>sampleMatches(id),'Wrong or unavailable smart sample: '+id);
       const item=lookCatalogue.luts.find(look=>look.id===id);
-      for(const field of ['what','changes','when','why','avoid','method']) {
-        if($('about-'+field).textContent!==item.about[field]) throw new Error('Stale guidance: '+id+' / '+field);
-      }
+      if($('about-note').textContent!==item.about.note) throw new Error('Stale guidance: '+id);
       if($('about-technical').href!==item.about.technicalURL) throw new Error('Stale math link: '+id);
     }
     await render('Rendered locally');

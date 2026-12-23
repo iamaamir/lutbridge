@@ -47,7 +47,7 @@ Links contain only the public LUT ID or category. Imported photos, filenames, in
 
 ## About this look
 
-Expand **About this look** below the selected look's summary. Each LUT explains what it is, what visibly changes, when and why to use it, when to avoid it, and how the transform works. The technical link leads to the corresponding color mathematics or collection notes. The guide updates for each selection, including Original.
+Expand **About this look** below the selected look's summary. Each look has a short note about the effect, suitable subjects and situations where it may not work. The separate **Color math & notes** link leads to the technical documentation. The guide updates for each selection, including Original.
 
 The **Print** category contains Cyanotype, Platinum and Split Tone. They remove original chroma at full strength and map linear-light luminance to original artistic tonal palettes. They also appear in **Mono**. These are starting points, not physical print simulations.
 

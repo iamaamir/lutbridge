@@ -15,9 +15,7 @@ const fixedSamples = {
 };
 const original = {
   id:'original', name:'Original', group:'', description:'No creative color transform.', thumbnail:26,
-  about:{what:'The ungraded source photograph.',changes:'None. Original bypasses all LUT color processing.',
-    when:'Check the source before choosing a look.',why:'Compare your grade against the original colors and tones.',
-    avoid:'Choose a LUT when you want a creative color direction.',method:'No LUT is applied.'}
+  about:{note:'The photo without a LUT. Use it to compare your edits with the original colors and tones.'}
 };
 const featured = ['cinematic-night','cinematic-night-enhanced','teal-orange-enhanced','teal-orange'];
 const before = $('before'), after = $('after');
@@ -251,9 +249,7 @@ async function selectLut(item, userSelected=false) {
   $('look-family').hidden=!item.group;
   $('look-name').textContent=lookTitle(item);
   $('look-description').textContent=item.description;
-  for(const field of ['what','changes','when','why','avoid','method']) {
-    $('about-'+field).textContent=item.about[field];
-  }
+  $('about-note').textContent=item.about.note;
   const technical=$('about-technical');
   if(item.about.technicalURL) {
     technical.href=item.about.technicalURL;
@@ -456,13 +452,13 @@ async function init() {
     worker.onmessage=handleWorker;
     worker.onerror=()=>{workerFailed=true;busy=false;exportJob=null;controls();status('Render worker unavailable. Reload in a modern browser.');};
     const [response,samplesResponse]=await Promise.all([
-      fetch(asset('./catalog.json?v=2')),fetch(asset('./samples.json?v=2'))
+      fetch(asset('./catalog.json?v=3')),fetch(asset('./samples.json?v=2'))
     ]);
     if(!response.ok || !samplesResponse.ok)throw new Error('Could not load the LUT or sample catalogue.');
     [catalogue,sampleCatalogue]=await Promise.all([response.json(),samplesResponse.json()]);
     if(catalogue.luts.length!==29 || !sampleCatalogue.samples[sampleCatalogue.default] ||
       catalogue.luts.some(item=>!sampleCatalogue.samples[sampleCatalogue.looks[item.id]] ||
-        ['what','changes','when','why','avoid','method'].some(field=>!item.about?.[field]) ||
+        typeof item.about?.note!=='string' || !item.about.note.trim() ||
         !item.about.technicalURL?.startsWith('https://github.com/iamaamir/lutbridge/blob/main/')))
       throw new Error('Catalogue is incomplete.');
     analytics=createAnalytics({lutIds:catalogue.luts.map(item=>item.id),location,

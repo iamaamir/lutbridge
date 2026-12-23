@@ -10,12 +10,7 @@
       "sha256": "1f51c4e6c4fea681fec60ba5e18d8353eba2fa0b021d039bb8d0cf28bf519087",
       "thumbnail": 0,
       "about": {
-        "what": "A bolder interpretation of the complementary teal-and-orange grade.",
-        "changes": "Blues move toward rich teal; warm subjects stand out and neutral highlights stay cleaner.",
-        "when": "Travel, warm architecture and landscapes with blue skies.",
-        "why": "Separates warm subjects from cool surroundings without a global orange cast.",
-        "avoid": "Exact blues, color-critical portraits or already heavily graded photos.",
-        "method": "Independent artistic color transform with perceptual color math; not just stronger Core.",
+        "note": "Try this on a beach, desert landscape or warm-colored building against a blue sky. It pushes the blues further toward teal while keeping warm subjects prominent. Avoid it if the original blue matters to the photo.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/teal-orange-enhanced/README.md"
       }
     },
@@ -28,12 +23,7 @@
       "sha256": "bc4c7bc743241f4ffec736f75c3f32921f2bf126a3d1194c731a2b7a2cb0c8ed",
       "thumbnail": 1,
       "about": {
-        "what": "A stylized night grade based on steel-blue and amber contrasts.",
-        "changes": "Deepens cool ambient tones and enriches existing amber lights.",
-        "when": "Blue-hour buildings, night streets and mixed artificial lighting.",
-        "why": "Makes the contrast between ambient light and lit subjects more distinct.",
-        "avoid": "Severely underexposed scenes and neutral portraits.",
-        "method": "Independent artistic color transform with perceptual color math; not just stronger Core.",
+        "note": "Great for streets at night, especially when blue evening light meets warm shop signs or street lamps. It cools the darker areas and makes the lights richer. Start with a well-exposed photo; very dark images can lose detail.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/cinematic-night-enhanced/README.md"
       }
     },
@@ -46,12 +36,7 @@
       "sha256": "873009b1f881b817c6d46fd9db1f2a3588e210e82a19a622fa560a24122e4038",
       "thumbnail": 2,
       "about": {
-        "what": "A restrained everyday grade for a natural photographic appearance.",
-        "changes": "Adds modest contrast and slightly reduces color intensity.",
-        "when": "Street, travel and everyday documentary photos.",
-        "why": "Creates a consistent base while keeping attention on the subject.",
-        "avoid": "Exact color reproduction or a dramatic creative grade.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "For everyday street and travel photos where you want the scene to look natural. A little extra contrast and slightly quieter colors let the subject stand out. Leave it off if you need exact color or a more dramatic finish.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -64,12 +49,7 @@
       "sha256": "4204dfabd125adb7af883d7f532f19a1428ba3da18d05da5b78fb5292be1b6b9",
       "thumbnail": 3,
       "about": {
-        "what": "A gentle color grade for photographing people.",
-        "changes": "Softens contrast, lifts dark tones and reduces chroma while protecting skin-like hues.",
-        "when": "People in soft daylight or indoor light.",
-        "why": "Keeps the rendering gentle so skin and expression remain the focus.",
-        "avoid": "Punchy action scenes or images needing deep blacks. Hue protection is not face detection.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Softens contrast and opens up darker tones without taking much color out of skin-like hues. Useful for window light and outdoor portraits. It is a global color adjustment, not a face filter, and may look too flat in action shots.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -82,12 +62,7 @@
       "sha256": "737aa907e5c54ccb73196dfc9f4d3f43bc30c7e9efb455d9e443ca97b3ef7ebc",
       "thumbnail": 4,
       "about": {
-        "what": "A restrained cinematic base for mixed urban light.",
-        "changes": "Adds cool shadow tint and warm highlights while protecting saturated lights.",
-        "when": "Night streets, illuminated buildings and blue-hour scenes.",
-        "why": "Gives cool ambient light and warm lamps more separation.",
-        "avoid": "Natural daylight, neutral portraits or scenes requiring accurate whites.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Use this for a gentler night grade. Cool shadows and warm light give streets and illuminated buildings more depth without overpowering colored lights. It is less suitable for neutral daylight or photos that need white walls to stay white.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -100,12 +75,7 @@
       "sha256": "fb9d4ac165f545b6d3acc9244c223ed790643f823131b9ee69a9c00262e4f626",
       "thumbnail": 5,
       "about": {
-        "what": "A classic neutral black-and-white look inspired by silver gelatin prints.",
-        "changes": "Removes color and brings out light and dark contrast.",
-        "when": "Street, mountains, architecture and textures.",
-        "why": "Directs attention toward form and tonal contrast rather than hue.",
-        "avoid": "Photos that depend on color differences or already lack shadow detail.",
-        "method": "Linear-light luminance and a perceptual contrast curve produce neutral grayscale.",
+        "note": "Inspired by traditional black-and-white darkroom prints. It removes color and adds contrast, so textures, light and shape do the work. Try it on architecture or mountains; avoid it when color is important to the subject.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -118,12 +88,7 @@
       "sha256": "125540461200ed9eb561907a53a1ea066b834fc8277dac2b81bdffc39c4d3dde",
       "thumbnail": 6,
       "about": {
-        "what": "A restrained complementary color grade.",
-        "changes": "Draws cool hues toward teal, adds warmth to highlights and limits cool chroma.",
-        "when": "Street, sunset and architectural scenes.",
-        "why": "Helps warm subjects separate from cooler backgrounds.",
-        "avoid": "Strong existing grades, critical skin tones or accurate blues and neutral grays.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "A more restrained take on teal and orange. It nudges cool colors toward teal and warms brighter areas. Good for streets, sunsets and buildings with both warm and cool colors; skip it if you need natural blues or neutral grays.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -136,12 +101,7 @@
       "sha256": "abb59fa3bb4d2b3f909e016ab36608c0ece0b810a086c81b2238d01589d5073a",
       "thumbnail": 7,
       "about": {
-        "what": "A digital interpretation of the low-color, high-contrast bleach-bypass look.",
-        "changes": "Reduces color intensity and strengthens contrast.",
-        "when": "Industrial settings, weathered surfaces and dramatic streets.",
-        "why": "Gives texture and shape a gritty, graphic quality.",
-        "avoid": "Soft portraits and underexposed scenes where dark detail matters.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Inspired by a film processing technique that produces muted colors and strong contrast. Works well on concrete, metal and weathered streets. On portraits or dark photos, it can make skin and shadows look harsh.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -154,12 +114,7 @@
       "sha256": "737c50b21f79a06ac9f31d8cd4b26a316cf68c5abd9bf84a7eb6767c257a8fe7",
       "thumbnail": 8,
       "about": {
-        "what": "A deliberate color-shift look inspired by processing film in nonstandard chemistry.",
-        "changes": "Adds cool magenta shadows and yellow-green highlights, with restrained chroma.",
-        "when": "Creative travel, editorial and experimental color.",
-        "why": "Adds an unexpected palette to otherwise ordinary scenes.",
-        "avoid": "Natural skin, neutral whites and product photographs.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Inspired by developing film in the wrong type of chemistry. Expect magenta-blue shadows and yellow-green highlights. Fun for experimental travel or street photos, but not when skin, products or white surfaces need to look natural.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -172,12 +127,7 @@
       "sha256": "e6c13f4f94e031a2661d4a3996d446d5fa17e2bf293bff9a1ae2f00ef785eb3a",
       "thumbnail": 9,
       "about": {
-        "what": "A faded-print inspired palette with soft tonal contrast.",
-        "changes": "Lifts black, softens white and reduces color intensity.",
-        "when": "Old buildings, family photos and softly lit travel scenes.",
-        "why": "Creates a gentle, nostalgic appearance without adding artificial grain.",
-        "avoid": "Scenes needing crisp contrast, deep blacks or strong separation.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Blacks become softer and whites less bright, with quieter colors throughout. Think old buildings, family photographs and gentle afternoon light. Skip it on already flat images or when crisp black shadows are part of the composition.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -190,12 +140,7 @@
       "sha256": "530ce91ec98b99c958e6d4f1dba70c6abdb424d6ead926bec5c2d13a99cb91cc",
       "thumbnail": 10,
       "about": {
-        "what": "A warm grade inspired by late-afternoon sunlight.",
-        "changes": "Adds golden warmth to midtones and gently lifts them.",
-        "when": "Warm outdoor portraits, sunlit landscapes and afternoon streets.",
-        "why": "Reinforces warm light already present in the photograph.",
-        "avoid": "Very orange sunsets, warm indoor light or color-critical products.",
-        "method": "Oklab lightness and chroma adjustments, gamut mapping and SDR sRGB encoding.",
+        "note": "Use this when sunlight already feels warm but needs a little help. It adds a golden tint and lifts the midtones. Good for late-afternoon portraits and landscapes; an already orange sunset usually needs less warmth, not more.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/mobile/COLOR_MATH.md"
       }
     },
@@ -208,12 +153,7 @@
       "sha256": "ba9801f41cdfd9a5932f9a48dcc62d459b3314c9018560136fb4f021e89b9da0",
       "thumbnail": 11,
       "about": {
-        "what": "A bright, colorful film-inspired palette.",
-        "changes": "Lifts warm midtones and makes greens more vivid.",
-        "when": "Daylight streets, colorful markets and architecture.",
-        "why": "Reinforces cheerful color and sunlight.",
-        "avoid": "Already saturated photos and natural-looking portraits.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "A bright, colorful look for markets, painted buildings and sunny streets. It lifts warm midtones and makes greens more vivid. Already saturated photos can look overdone, especially if people are in the frame.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-01/README.md"
       }
     },
@@ -226,12 +166,7 @@
       "sha256": "b9a7227285e7b18977c60534463e77701ff92ff2ccad4b1cde3f95d1c5523719",
       "thumbnail": 12,
       "about": {
-        "what": "A film-inspired palette with richer cool colors.",
-        "changes": "Deepens cool shadows and enriches greens.",
-        "when": "Alpine lakes, green landscapes and colorful buildings.",
-        "why": "Adds depth and color separation to outdoor scenes.",
-        "avoid": "Dim portraits or shaded interiors; shadows can become too dark.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Try it on lakes, mountains or scenes with plenty of greenery. It makes greens richer and cool shadows deeper. Best with good daylight; dim interiors and shaded faces may become too dark.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-02/README.md"
       }
     },
@@ -244,12 +179,7 @@
       "sha256": "c9a77e06ac45e256323011bc738b71c47a5c29f46e897bb8cdc1c3167f194282",
       "thumbnail": 13,
       "about": {
-        "what": "A light, relatively neutral film-inspired palette.",
-        "changes": "Lifts midtones with nearly neutral gray tones; cyan and yellow can become paler.",
-        "when": "Daylight portraits, street scenes and travel.",
-        "why": "Adds brightness without a strong overall tint.",
-        "avoid": "Very bright photos or color-critical cyan and yellow subjects.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "A light, fairly neutral look for daylight portraits and travel photos. Midtones get brighter while cyan and yellow can become softer. Use something else if the photo is already very bright or those colors matter.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-03/README.md"
       }
     },
@@ -262,12 +192,7 @@
       "sha256": "2140ba9dd5af0dbe9f3b638e4156e0abf8371792f43afef9fbb1b656d3e2486e",
       "thumbnail": 14,
       "about": {
-        "what": "A muted, warm film-inspired palette.",
-        "changes": "Adds golden midtones and cool shadows; softens vivid colors.",
-        "when": "Coastal scenes, forests and soft daylight.",
-        "why": "Unifies the image in a gentle warm-and-cool color direction.",
-        "avoid": "Clean white products or photos that need vivid, accurate blues.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Soft colors, golden midtones and cool shadows work well on coastlines, woodland and hazy daylight. It gives the scene a quieter feel without needing heavy contrast. Not the best choice for clean whites or vivid blue skies.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-04/README.md"
       }
     },
@@ -280,12 +205,7 @@
       "sha256": "8954984deeb654853666589328d8030f8f793daaa94dba88f128e52cbcae4629",
       "thumbnail": 15,
       "about": {
-        "what": "A bright, cyan-leaning film-inspired palette.",
-        "changes": "Lifts tones and shifts blues toward cyan.",
-        "when": "Tropical water, bright skies and neon lights.",
-        "why": "Emphasizes aqua and bright travel colors.",
-        "avoid": "Strong sunlight on faces or very bright images.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "A useful base for tropical water, blue skies and neon signs. It brightens the image and shifts blues toward cyan. Be careful with harsh sunlight on faces or photos that are already very bright.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-05/README.md"
       }
     },
@@ -298,12 +218,7 @@
       "sha256": "b8bdd70d5f744e6db6662572fd9fc511cdd0764daefeb283dd41d66cec5afb64",
       "thumbnail": 16,
       "about": {
-        "what": "A gently warm film-inspired palette.",
-        "changes": "Warms tones and shifts greens toward yellow.",
-        "when": "Soft daylight portraits and warm street scenes.",
-        "why": "Gives daylight and warm subjects a cohesive appearance.",
-        "avoid": "Already warm interiors or landscapes needing accurate greens.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Adds gentle warmth and pulls greens toward yellow. Try it on outdoor portraits or street scenes in soft daylight. It can feel too yellow in warm indoor lighting or on landscapes where true greens are important.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-06/README.md"
       }
     },
@@ -316,12 +231,7 @@
       "sha256": "007eefefe29b05d17eaef6368f41477b9f9042de03e352cc0fc86ce3c2a81f62",
       "thumbnail": 17,
       "about": {
-        "what": "A film-inspired palette for mixed and low light.",
-        "changes": "Adds blue-violet shadows against warmer midtones.",
-        "when": "Night streets, dusk and artificial lighting.",
-        "why": "Separates cool ambient light from warm illumination.",
-        "avoid": "Neutral interiors or dark portraits where the violet cast is unwanted.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Blue-violet shadows against warmer midtones suit dusk and mixed street lighting. Try it when artificial light is part of the atmosphere. Dark indoor portraits and rooms with neutral walls may pick up a violet cast.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-07/README.md"
       }
     },
@@ -334,12 +244,7 @@
       "sha256": "171250a63de3fcf157a40fe1ff649d06738c34fccdd4d63145694d1279767192",
       "thumbnail": 18,
       "about": {
-        "what": "An understated, earthy film-inspired palette.",
-        "changes": "Adds yellow-green warmth without a strong saturation boost.",
-        "when": "Deserts, woodland and earthy street photography.",
-        "why": "Makes earth tones feel cohesive without exaggerated color.",
-        "avoid": "Neutral whites, blue-rich scenes or forests with weak shadow detail.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "A subtle yellow-green warmth suits sand, timber and earthy woodland colors. It is a good choice when a heavy saturation boost would feel out of place. Avoid it if white surfaces need to stay neutral or forest shadows are already weak.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-08/README.md"
       }
     },
@@ -352,12 +257,7 @@
       "sha256": "8e7d1ec1796ee2611404712e1cb565a959cdda9acd101bb36eca76814d690ebd",
       "thumbnail": 19,
       "about": {
-        "what": "A subdued, nostalgic film-inspired palette.",
-        "changes": "Lifts midtones and strongly reduces color intensity.",
-        "when": "Old buildings, nostalgic streets and soft editorial portraits.",
-        "why": "Lets shape and mood take priority over saturated color.",
-        "avoid": "Vivid landscapes, neon or subjects that rely on saturated colors.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Brightens midtones and takes a lot of color out of the image. It suits quiet streets, older buildings and softer portraits. For bright flowers, neon signs or a scene that relies on bold color, choose a different look.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-09/README.md"
       }
     },
@@ -370,12 +270,7 @@
       "sha256": "dd9344d5a1d541f2b04c3d1b9e50bbf24757ec1bb55f133e16a38bbf90777cac",
       "thumbnail": 20,
       "about": {
-        "what": "A richer-contrast film-inspired palette.",
-        "changes": "Deepens shadows and increases contrast.",
-        "when": "Snowy mountains, bright beaches and dramatic skies.",
-        "why": "Gives bright outdoor scenes greater tonal depth.",
-        "avoid": "Low-light images, soft portraits and shaded detail.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Deep shadows and stronger contrast make this useful for bright mountain scenes, snowy peaks and beaches. It gives dramatic skies more depth. Low-light scenes and soft portraits may lose too much shaded detail.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-10/README.md"
       }
     },
@@ -388,12 +283,7 @@
       "sha256": "9c0a3610be93dea78d538acc0823b8bc9f922cb2c03810362ca6d48c5ec5f8b6",
       "thumbnail": 21,
       "about": {
-        "what": "A pastel film-inspired palette with warm highlights.",
-        "changes": "Adds pink-red warmth in highlights and cooler shadows.",
-        "when": "Pastel beaches, soft twilight and warm architecture.",
-        "why": "Enhances gentle warm-cool separation in soft light.",
-        "avoid": "Already red or orange sunsets, bright skin and accurate whites.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "A little pink-red warmth in the highlights works nicely with pastel beaches and soft evening light. The shadows stay cooler. Skip it if the sunset is already red or if you need natural skin tones and clean whites.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-11/README.md"
       }
     },
@@ -406,12 +296,7 @@
       "sha256": "44d145880eddda1e8ba202660a2725b9f1b07bd8119c0151003f6f59a1bd5965",
       "thumbnail": 22,
       "about": {
-        "what": "A dark, subdued film-inspired palette.",
-        "changes": "Deepens cool shadows and softens saturated colors.",
-        "when": "Industrial interiors, urban dusk and subdued buildings.",
-        "why": "Creates a restrained, moody color direction.",
-        "avoid": "Dim portraits and colorful flowers where shadow or color detail matters.",
-        "method": "33³ sRGB chart-fit color transform; an approximation, not a physical film simulation.",
+        "note": "Cooler, darker shadows and muted color fit industrial interiors and subdued urban scenes. Use it when the mood matters more than vibrant color. It can hide detail in dim portraits or drain color from flowers.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/lightroom/film-inspired-12/README.md"
       }
     },
@@ -424,12 +309,7 @@
       "sha256": "8c746328b59a85165282df8f95fa7144b73b3d23fedb80d64d51bb02f732fb38",
       "thumbnail": 23,
       "about": {
-        "what": "A digital approximation of a blue filter used for black-and-white photography.",
-        "changes": "Brightens blue relative to warm colors; red tones become darker.",
-        "when": "Blue skies, water and expressive monochrome portraits.",
-        "why": "Emphasizes cool subjects and can accentuate skin texture.",
-        "avoid": "Flattering skin or skies that need to stay dark.",
-        "method": "Weighted linear-light RGB channels produce grayscale. Not a measured physical filter response.",
+        "note": "Like a blue filter in black-and-white photography, it makes blue subjects lighter and red or warm subjects darker. Try it on water or for a more textured portrait. Avoid it if you want flattering skin or a dark blue sky.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/optical-filters/COLOR_MATH.md"
       }
     },
@@ -442,12 +322,7 @@
       "sha256": "7e9678745e1f8a6d0d9833a9ce82e1634d835e891e657282b91eb0bb28aeb16a",
       "thumbnail": 24,
       "about": {
-        "what": "A digital approximation of a green black-and-white optical filter.",
-        "changes": "Makes green brighter relative to red and blue.",
-        "when": "Gardens, foliage and landscapes.",
-        "why": "Separates green leaves and plants from surrounding colors in grayscale.",
-        "avoid": "Red flowers or blue subjects that need to remain bright.",
-        "method": "Weighted linear-light RGB channels produce grayscale. Not a measured physical filter response.",
+        "note": "This black-and-white filter makes greens lighter than reds and blues. Useful for foliage, where it can separate leaves from dark surroundings. Red flowers and blue subjects may become too dark.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/optical-filters/COLOR_MATH.md"
       }
     },
@@ -460,12 +335,7 @@
       "sha256": "0797c32fec7e16e67437ee0c2dd160208b59bc11db764bb7cba5b8d683246019",
       "thumbnail": 25,
       "about": {
-        "what": "A digital approximation of a red black-and-white optical filter.",
-        "changes": "Makes reds brighter and blue skies darker in grayscale.",
-        "when": "Landscapes with clouds, blue sky and red flowers.",
-        "why": "Adds strong sky-cloud separation or lifts red subjects.",
-        "avoid": "Blue subjects that should stay bright or portraits needing natural tonal separation.",
-        "method": "Weighted linear-light RGB channels produce grayscale. Not a measured physical filter response.",
+        "note": "Like a red filter on black-and-white film, it darkens blue skies and makes red objects lighter. Try it on landscapes with white clouds against blue sky. On a portrait it can change the natural tones of skin and lips.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/optical-filters/COLOR_MATH.md"
       }
     },
@@ -478,12 +348,7 @@
       "sha256": "f133f508ff7e7a8c4f0d0a9e31657e7415c553c49e9f0d92c2785f2062e5fdb6",
       "thumbnail": 27,
       "about": {
-        "what": "A blue-toned monochrome look inspired by historical iron-based blue prints.",
-        "changes": "Replaces original colors with deep blue shadows, pale blue midtones and ivory highlights.",
-        "when": "Botanical silhouettes, graphic architecture and textured subjects.",
-        "why": "Highlights shape and light with an unmistakable photographic-print character.",
-        "avoid": "Photos that need original color or color-based subject separation.",
-        "method": "Linear-light relative luminance, monotone tone curve and a smooth Bézier palette. Original artistic interpretation.",
+        "note": "Inspired by the old blue photographic printing process often used for botanical prints. It turns the photo into deep blue, pale blue and ivory tones. Try it on leaves, buildings or silhouettes; it works best when shape matters more than original color.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/print-toning/COLOR_MATH.md"
       }
     },
@@ -496,12 +361,7 @@
       "sha256": "f202911cd06189dc14c8a6f2ddd2e907c7cf9a5859343127721c7535888b2143",
       "thumbnail": 28,
       "about": {
-        "what": "A soft warm-gray monochrome look inspired by platinum photographic prints.",
-        "changes": "Removes original color, softens tonal contrast and adds restrained warmth.",
-        "when": "Fine-art portraits, architecture and textured landscapes.",
-        "why": "Keeps attention on subtle transitions, surfaces and expression.",
-        "avoid": "Scenes needing pure white, deep black or strong color contrast.",
-        "method": "Linear-light relative luminance, monotone tone curve and a smooth Bézier palette. Original artistic interpretation.",
+        "note": "Inspired by platinum photographic prints, with soft warm-gray tones and gentle contrast. Try it on a portrait, a textured building or a landscape with fine detail. It is not the right choice when you want pure whites and deep blacks.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/print-toning/COLOR_MATH.md"
       }
     },
@@ -514,12 +374,7 @@
       "sha256": "a33b8ae69520acc4ef4e9151ee7c76ed064c1d25531f5b6130f6415fb5b4449a",
       "thumbnail": 29,
       "about": {
-        "what": "A toned monochrome look using different colors for light and dark areas.",
-        "changes": "Replaces source color with cool slate shadows, subdued midtones and warm ivory highlights.",
-        "when": "Twilight architecture, editorial portraits and still life.",
-        "why": "Uses temperature contrast to create depth even without source color.",
-        "avoid": "Neutral black-and-white or images whose original colors tell the story.",
-        "method": "Linear-light relative luminance, monotone tone curve and a smooth Bézier palette. Original artistic interpretation.",
+        "note": "A black-and-white conversion with cool slate shadows and warm ivory highlights. The two tints can give a twilight scene or still life a sense of depth. Skip it when you want neutral grayscale or want to keep the original colors.",
         "technicalURL": "https://github.com/iamaamir/lutbridge/blob/main/original/print-toning/COLOR_MATH.md"
       }
     }
