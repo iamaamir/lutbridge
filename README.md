@@ -8,11 +8,12 @@ LUTBridge author: [Aamir Khan (@iamaamir)](https://github.com/iamaamir).
 
 - [Original mobile photography collection](original/mobile/) — eleven reproducible, mathematically defined SDR sRGB looks (nine Core and two Enhanced).
 - [Monochrome optical-filter collection](original/optical-filters/) — three linear-light digital channel-response approximations (red, green and blue).
+- [Photographic Print & Toning](original/print-toning/) — three original toned monochrome looks: Cyanotype, Platinum and Split Tone.
 - [Lightroom-inspired collection](lightroom/) — 12 independently generated approximations of rendered colors, with the collection's own technical notes and limitations.
 
-**[Browse curated before-and-after photo examples and direct CUBE downloads for all 26 LUTs](examples/).**
+**[Browse curated before-and-after photo examples and direct CUBE downloads for all 29 LUTs](examples/).**
 
-**Browser studio:** [Preview LUTBridge locally or host the studio on GitHub Pages](docs/README.md). Dependency-free, private photo processing, with numerical parity tests against the Python reference. The public viewer has optional [usage analytics](docs/README.md#usage-analytics); photos and filenames never leave the device.
+**Browser studio:** [Preview LUTBridge locally or host the studio on GitHub Pages](docs/README.md). Dependency-free, private photo processing, with numerical parity tests against the Python reference. Each look has an expandable **About this look** guide to help you choose and understand it. The public viewer has optional [usage analytics](docs/README.md#usage-analytics); photos and filenames never leave the device.
 
 ## How to use LUTBridge
 
@@ -36,6 +37,8 @@ Color mathematics defines a predictable transformation. Photography and artistic
 - **Enhanced** — the artistic design direction for independently designed artistic grades with a distinct palette, tonal response and color separation. These are not simply stronger Core LUTs. Candidates are reviewed against Core on real photographs before publication.
 - **Optical** — digital monochrome approximations using defined linear-light RGB channel weights; no claim of a particular physical filter's spectral response.
 
+- **Print & Toning** — linear-light luminance and smooth, monotone artistic palettes inspired by historic prints.
+
 ### Color mathematics and validation
 
 The original color LUTs work in SDR sRGB. Some looks first apply a bounded encoded-RGB channel mix. They decode to linear-light RGB, use Oklab for perceptual lightness, chroma and hue adjustments, compress out-of-gamut colors, then encode back to sRGB. Monochrome looks use linear-light channel weighting. The transforms are sampled into 33³ CUBE files with red-fast ordering.
@@ -45,4 +48,7 @@ Numerical validation compares the serialized LUT's trilinear interpolation again
 - [Original mobile color mathematics](original/mobile/COLOR_MATH.md) and [validation results](original/mobile/validation/metrics.json)
 - [Optical-filter color mathematics](original/optical-filters/COLOR_MATH.md) and [validation results](original/optical-filters/validation/metrics.json)
 
+- [Print & Toning color mathematics](original/print-toning/COLOR_MATH.md) and [validation results](original/print-toning/metrics.json)
+
 Enhanced development uses the same mathematical discipline, with visual comparison against real photographs as an additional acceptance criterion. [Cinematic Night Enhanced](original/mobile/cinematic-night-enhanced/) is the first release: a distinct steel-blue and amber palette, independently designed rather than a strength increase of [Cinematic Night](original/mobile/cinematic-night/). [Teal & Orange Enhanced](original/mobile/teal-orange-enhanced/) adds richer teal blues and selective warm tones while protecting skin-like hues. Both original Core looks remain available.
+

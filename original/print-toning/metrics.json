@@ -1,0 +1,146 @@
+{
+  "cyanotype": {
+    "sha256": "f133f508ff7e7a8c4f0d0a9e31657e7415c553c49e9f0d92c2785f2062e5fdb6",
+    "size": 33,
+    "probes": 304097,
+    "p99_abs_error_8bit_codes": 0.129179,
+    "max_abs_error_8bit_codes": 0.290759,
+    "neutral_luminance_strictly_increasing": true,
+    "output_range": [
+      0.02745098,
+      0.96078431
+    ],
+    "palette_srgb_hex": [
+      "071F3B",
+      "124778",
+      "538CB5",
+      "A5CBDE",
+      "F3F5EB"
+    ],
+    "contrast": 0.28,
+    "lift": 0.0,
+    "neutral_samples_rgb8": [
+      [
+        7,
+        31,
+        59
+      ],
+      [
+        55,
+        93,
+        128
+      ],
+      [
+        119,
+        154,
+        180
+      ],
+      [
+        184,
+        206,
+        216
+      ],
+      [
+        243,
+        245,
+        235
+      ]
+    ]
+  },
+  "platinum": {
+    "sha256": "f202911cd06189dc14c8a6f2ddd2e907c7cf9a5859343127721c7535888b2143",
+    "size": 33,
+    "probes": 304097,
+    "p99_abs_error_8bit_codes": 0.163505,
+    "max_abs_error_8bit_codes": 0.298625,
+    "neutral_luminance_strictly_increasing": true,
+    "output_range": [
+      0.06666667,
+      0.94509804
+    ],
+    "palette_srgb_hex": [
+      "151311",
+      "45423F",
+      "84807A",
+      "C5C1B7",
+      "F1EFE6"
+    ],
+    "contrast": -0.2,
+    "lift": 0.035,
+    "neutral_samples_rgb8": [
+      [
+        21,
+        19,
+        17
+      ],
+      [
+        95,
+        92,
+        88
+      ],
+      [
+        150,
+        147,
+        140
+      ],
+      [
+        198,
+        195,
+        186
+      ],
+      [
+        241,
+        239,
+        230
+      ]
+    ]
+  },
+  "split-tone": {
+    "sha256": "a33b8ae69520acc4ef4e9151ee7c76ed064c1d25531f5b6130f6415fb5b4449a",
+    "size": 33,
+    "probes": 304097,
+    "p99_abs_error_8bit_codes": 0.110026,
+    "max_abs_error_8bit_codes": 0.249345,
+    "neutral_luminance_strictly_increasing": true,
+    "output_range": [
+      0.08235294,
+      0.96078431
+    ],
+    "palette_srgb_hex": [
+      "151F2C",
+      "3D5266",
+      "858684",
+      "C7BBA2",
+      "F5E9D1"
+    ],
+    "contrast": 0.32,
+    "lift": 0.01,
+    "neutral_samples_rgb8": [
+      [
+        21,
+        31,
+        44
+      ],
+      [
+        87,
+        93,
+        100
+      ],
+      [
+        149,
+        146,
+        138
+      ],
+      [
+        204,
+        194,
+        174
+      ],
+      [
+        245,
+        233,
+        209
+      ]
+    ]
+  }
+}

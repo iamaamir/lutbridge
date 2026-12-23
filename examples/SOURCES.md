@@ -23,7 +23,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Creator: Bex Walton from London, England
 - Source: [File:Yellow tram in Lisbon, Portugal.jpg](https://commons.wikimedia.org/wiki/File:Yellow_tram_in_Lisbon,_Portugal.jpg)
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- Used in: [film-03/example-2.jpg](film-03/example-2.jpg), [film-06/example-2.jpg](film-06/example-2.jpg), [film-09/example-1.jpg](film-09/example-1.jpg), [vintage-fade/example-1.jpg](vintage-fade/example-1.jpg)
+- Used in: [film-03/example-2.jpg](film-03/example-2.jpg), [film-06/example-2.jpg](film-06/example-2.jpg), [film-09/example-1.jpg](film-09/example-1.jpg), [vintage-fade/example-1.jpg](vintage-fade/example-1.jpg), [cyanotype/example-1.jpg](cyanotype/example-1.jpg)
 
 ## San Francisco City Hall as seen from 100 Van Ness at dusk (wide).jpg
 
@@ -37,7 +37,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Creator: Tiko Giorgadze domenika
 - Source: [File:Sunlight on floral face (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Sunlight_on_floral_face_(Unsplash).jpg)
 - License: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- Used in: [film-09/example-2.jpg](film-09/example-2.jpg), [vintage-fade/example-2.jpg](vintage-fade/example-2.jpg)
+- Used in: [film-09/example-2.jpg](film-09/example-2.jpg), [vintage-fade/example-2.jpg](vintage-fade/example-2.jpg), [split-tone/example-2.jpg](split-tone/example-2.jpg)
 
 ## Sloping Sand (Unsplash).jpg
 
@@ -123,7 +123,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Creator: Wilfredo Rodríguez (Wilfredor)
 - Source: [File:Chateau Frontenac at dusk in Quebec City.jpg](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_at_dusk_in_Quebec_City.jpg)
 - License: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- Used in: [film-11/example-1.jpg](film-11/example-1.jpg), [cinematic-night/example-2.jpg](cinematic-night/example-2.jpg)
+- Used in: [film-11/example-1.jpg](film-11/example-1.jpg), [cinematic-night/example-2.jpg](cinematic-night/example-2.jpg), [split-tone/example-1.jpg](split-tone/example-1.jpg)
 - Also used in: [cinematic-night-enhanced/example-1.jpg](cinematic-night-enhanced/example-1.jpg), [cinematic-night-enhanced/core-vs-enhanced.jpg](cinematic-night-enhanced/core-vs-enhanced.jpg)
 
 ## Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg
@@ -138,14 +138,14 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Creator: Bernhard.rulla
 - Source: [File:Red flower in front of green leaves.jpg](https://commons.wikimedia.org/wiki/File:Red_flower_in_front_of_green_leaves.jpg)
 - License: [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
-- Used in: [optical-red/example-2.jpg](optical-red/example-2.jpg), [optical-green/example-1.jpg](optical-green/example-1.jpg)
+- Used in: [optical-red/example-2.jpg](optical-red/example-2.jpg), [optical-green/example-1.jpg](optical-green/example-1.jpg), [cyanotype/example-2.jpg](cyanotype/example-2.jpg)
 
 ## Dombay, Dzhuguturlyuchat massif and glacier, Caucasus Mountains, Karachay-Cherkessia.jpg
 
 - Creator: Vyacheslav Argenberg
 - Source: [File:Dombay, Dzhuguturlyuchat massif and glacier, Caucasus Mountains, Karachay-Cherkessia.jpg](https://commons.wikimedia.org/wiki/File:Dombay,_Dzhuguturlyuchat_massif_and_glacier,_Caucasus_Mountains,_Karachay-Cherkessia.jpg)
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
-- Used in: [silver-gelatin/example-2.jpg](silver-gelatin/example-2.jpg)
+- Used in: [silver-gelatin/example-2.jpg](silver-gelatin/example-2.jpg), [platinum/example-2.jpg](platinum/example-2.jpg)
 
 ## Man carrying bucket while walking in outdoor space.jpg
 
@@ -159,7 +159,7 @@ Changes: resized images, converted embedded ICC profiles to sRGB where present (
 - Creator: Shixart1985
 - Source: [File:Smiling woman with curly hair relaxing in a garden.jpg](https://commons.wikimedia.org/wiki/File:Smiling_woman_with_curly_hair_relaxing_in_a_garden.jpg)
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-- Used in: [film-03/example-1.jpg](film-03/example-1.jpg), [portrait/example-1.jpg](portrait/example-1.jpg), [golden-hour/example-2.jpg](golden-hour/example-2.jpg)
+- Used in: [film-03/example-1.jpg](film-03/example-1.jpg), [portrait/example-1.jpg](portrait/example-1.jpg), [golden-hour/example-2.jpg](golden-hour/example-2.jpg), [platinum/example-1.jpg](platinum/example-1.jpg)
 - Also used in: [teal-orange-enhanced/example-3.jpg](teal-orange-enhanced/example-3.jpg)
 
 ## Turquoise sea at San Gemiliano beach, Tortolì, Sardinia, Italy.jpg
