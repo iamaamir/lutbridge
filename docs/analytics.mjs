@@ -1,7 +1,7 @@
 // Only public catalogue identifiers and fixed event names may leave the viewer.
 const endpoint = 'https://lutbridge.goatcounter.com/count';
 const preference = 'lutbridge-usage-analytics';
-const categories = new Set(['All','Mobile','Film','Mono']);
+const categories = new Set(['All','Mobile','Film','Print','Mono']);
 
 export function createAnalytics({lutIds, location, platform, storage, topLevel, send}) {
   const ids = new Set(lutIds);

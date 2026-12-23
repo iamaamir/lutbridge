@@ -1,10 +1,10 @@
 {
-  "luts": 26,
-  "floatSamples": 3538522,
+  "luts": 29,
+  "floatSamples": 3946813,
   "maxAbsoluteNormalizedError": 0,
   "pixelTestsPerLut": 49944,
   "byteDifferencesWithinOneCodeValue": 0,
-  "workerRequests": 156,
+  "workerRequests": 174,
   "originalRequests": 2,
   "result": "pass"
 }

@@ -1,7 +1,7 @@
 {
   "default": "smart-cinematic-night-enhanced",
   "sprite": "./assets/samples/smart-looks.jpg",
-  "spriteSha256": "6c8266292b285751dd968d6e29e9806096054192afe10177dd41e719756a29a2",
+  "spriteSha256": "90be0b5e0311ebd680b1ed545c8e1a0e2f71e1c24b54ff863fbad56aaf494b09",
   "samples": {
     "smart-teal-orange-enhanced": {
       "name": "Desert dunes",
@@ -13,7 +13,7 @@
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "example": "teal-orange-enhanced/example-1.jpg",
       "sha256": "9763a59abea37222968c9537871cae0c4ecfc62dfa119f79afbcaac3822d9440",
-      "spriteSha256": "0e346a386afb44aabd186fb51f98fe7dd9342482486dd8447b27a30e189298eb"
+      "spriteSha256": "bc9aeb1f9e1b611a26cfb32da557a06d99318edca46e44a2bd582d75d3727df5"
     },
     "smart-cinematic-night-enhanced": {
       "name": "Quebec at dusk",
@@ -25,7 +25,7 @@
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "example": "cinematic-night-enhanced/example-1.jpg",
       "sha256": "72ffa458a3e4e03cd1da62b4cf6a3f5789d697276dfa4be08cb276bfa672e53b",
-      "spriteSha256": "29265cbb53d76e93aa80b84c1f1f7de5c95291823592b36c8d56ccf958563a3a"
+      "spriteSha256": "8b9ae8d0093dde230f9b2ffc096fa29f14d9c1a7b1e4d89f43eb67df5291a81a"
     },
     "smart-documentary": {
       "name": "Outdoor worker",
@@ -37,7 +37,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "documentary/example-1.jpg",
       "sha256": "648dd051964cf8a5448bd62c9e0c0425029a4bf2cc885f201b30bd8a829829d7",
-      "spriteSha256": "dc3adbff396594cc368230365951cf9ef41e486f2d5685272cf2dc379671b9fc"
+      "spriteSha256": "be0ca0eb5fcbc4f3fbfdfa518f96c903663882c529094c51a4c11ba3845ef34a"
     },
     "smart-portrait": {
       "name": "Garden portrait",
@@ -49,7 +49,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "portrait/example-1.jpg",
       "sha256": "e88b8736bed9f621ae6c56ed08675a18ccc4e236b8ed26fdedb25cd39131b34f",
-      "spriteSha256": "a8bc71cbe72baff2409a571c8a7eba18ecdce55ee3260ebb0f2dbcdcddfb149f"
+      "spriteSha256": "56004c06fbf9a9d0b277a482fb34adc6339b6aa693072a06c9ec074928b506bd"
     },
     "smart-cinematic-night": {
       "name": "Tokyo neon",
@@ -61,7 +61,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "example": "cinematic-night/example-1.jpg",
       "sha256": "9bbcb077374033d6da48ef358d647aa6fe034c373aec37a3a8433995e149f18a",
-      "spriteSha256": "534a864495dd24529be32b404b8d2e40134265ea9e829483f9b2fcde5884450b"
+      "spriteSha256": "302314fa7246653530d6d66b4bef8db036155156de9221fef29283943aadfe63"
     },
     "smart-silver-gelatin": {
       "name": "Industrial interior",
@@ -73,7 +73,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "example": "silver-gelatin/example-1.jpg",
       "sha256": "b29ee5650a0a673c93819d2e1f46e1ee4bc0eb7d6c2e93c6d30bf01505af6512",
-      "spriteSha256": "b34670e595e4a037185e165c92035c824c5537d0e34ad7ebdb6cfd779f03f46f"
+      "spriteSha256": "f233eb7068c4024cd6a53078a1bd7de9115a7add1c54eeb7e7448aa35b889b97"
     },
     "smart-teal-orange": {
       "name": "Tokyo taxi",
@@ -85,7 +85,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "example": "teal-orange/example-1.jpg",
       "sha256": "1a85ec5719a91125961875be85b5cb165288242c5efba45a1c477f227f512c70",
-      "spriteSha256": "ffbc0b8f5b90e15b121d7292ed6eb153af16098a707c5f56eaa49fc8f654ee58"
+      "spriteSha256": "5b83d81c75d3be7ab432409ba8fc97d438cfff34f8119fef73b237b72e794369"
     },
     "smart-bleach-bypass": {
       "name": "Abandoned tank",
@@ -97,7 +97,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "bleach-bypass/example-1.jpg",
       "sha256": "93d0682e608ef6bc3349f50f5c43bdb8bc8a26cb211d98538b8b7d020c80953e",
-      "spriteSha256": "d1f51b58b8f5c3624d5637b60dbaeb8ee4f0f2c9d2fd5a09601a97176f1d236d"
+      "spriteSha256": "6edefe7fed79750dbe8e602c1a08b31fc494b7b52a4f8cb11565589c212968fd"
     },
     "smart-cross-process": {
       "name": "Malapascua beach",
@@ -109,7 +109,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "example": "cross-process/example-1.jpg",
       "sha256": "d333d2a537344c98e5d39b5d7c3195987dc60e6545a3d2113425e54817f94591",
-      "spriteSha256": "309cc7623a88d7c16bb270a0091ccb5e1953ac9ba83c1c18092b7a494c9a3cee"
+      "spriteSha256": "e20e63b7c9cda5a121ef0f596f96c440cbc0dc6fc764458b1fc245d317401b19"
     },
     "smart-vintage-fade": {
       "name": "Lisbon tram",
@@ -121,7 +121,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "vintage-fade/example-1.jpg",
       "sha256": "ba457273a5fad76be0be94069623a6f51391a6d8c1938d222d7ab50e06b41973",
-      "spriteSha256": "64432e39404507c27676941f44af76fe65f57704068ceb5bff14d24e7756a38e"
+      "spriteSha256": "e6a54eacf36ef99f8f512166877ed6a85aa8bd61f052d36ec28d8ecb86c3f81a"
     },
     "smart-film-01": {
       "name": "Burano, Italy",
@@ -133,7 +133,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "film-01/example-1.jpg",
       "sha256": "03f4be1b2d0cbfba22642e10f9a00f3b1dbbe130a462d44fa2d96024afb4e653",
-      "spriteSha256": "17c49d34e7fd2f6f9ff2dabbc9e006b89e37a54629816e845ea1b55ebec415ba"
+      "spriteSha256": "6fd6edaa12e885a1df286fd3eabf77e409d0059d612744080bc45d8863634b3a"
     },
     "smart-film-02": {
       "name": "Alpine lake",
@@ -145,7 +145,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "example": "film-02/example-1.jpg",
       "sha256": "8798392ff5c01871d7ddafc8a469e3aefd3965f16bf2ed80950c1f289bf96bb8",
-      "spriteSha256": "a8bfe4b2db97cfb041eeaff09daf39abcbd0e381b4e75e628040cf752859d87e"
+      "spriteSha256": "7beb346da9bf543ba92a8ff7eadaed837a640717a3d9a0f65e5333acdf954b67"
     },
     "smart-film-04": {
       "name": "Andaman shore",
@@ -157,7 +157,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "example": "film-04/example-1.jpg",
       "sha256": "d8b218c968ae27974e9733baf91f5781820e672265957b5a71414f63fc78ef48",
-      "spriteSha256": "6e647009b67a66390abac084e47a612eaf2af37d2bb793b8454a93a50694a7bf"
+      "spriteSha256": "489614bdbab36242fbf6b325325eebcc9f51511f364d0b948462aa983c929cd9"
     },
     "smart-film-05": {
       "name": "Sardinia coast",
@@ -169,7 +169,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "example": "film-05/example-1.jpg",
       "sha256": "85e133c10b75e6b0e32b59255b0da728402573efecd916f55ec15ca90154705e",
-      "spriteSha256": "a36ba2fa7836fb8aa228aa5ce8e874b4a3c52cbb7582d5c44553eaf4da76da49"
+      "spriteSha256": "b3999b5c62f183eb1dd7879e5fed915ecb4380bfab4113d5d45119555e5b6d53"
     },
     "smart-film-06": {
       "name": "Natural-light portrait",
@@ -181,7 +181,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "example": "film-06/example-1.jpg",
       "sha256": "5aaa3e230b6ed7f06b5bff31e1278589846a50e8b8997a9ca04ec5714abf7fc0",
-      "spriteSha256": "f22e7614ccbf238568bd2b00ffde98b0cd38b2f0d41738bdfd5b6f15365ed784"
+      "spriteSha256": "631d8eb6166337c223fa15aa4a217e8f725b9067f710723cb2da42c1b7d8afd5"
     },
     "smart-film-10": {
       "name": "Himalayan snow and lake",
@@ -193,7 +193,7 @@
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "example": "film-10/example-1.jpg",
       "sha256": "3be9519f37626c07f8d63ff996b29e0d269155bfebf2bfeba5cd1a5e59432030",
-      "spriteSha256": "3682f6bbd133822cc0fdb4bc730a5b75a6dfe88ec54092f58701fc45dd63e79a"
+      "spriteSha256": "c836b0e30ec34c038d85971d48af2e207bde3ab58d77509e05e852cd085c9955"
     },
     "smart-optical-green": {
       "name": "Red hibiscus",
@@ -205,7 +205,7 @@
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "example": "optical-green/example-1.jpg",
       "sha256": "b51e7b92b171b3a511783ddefe96a9dab552791347482484eb84e31e7f89aa04",
-      "spriteSha256": "0a32f18eab3c09c01c1b4bba07939f20e4602d4554c78268fa1955c89190feba"
+      "spriteSha256": "6878d67dc7af0e2bfc6db9416bf670d510e116a142194189ed48aafcaec5a2d0"
     }
   },
   "looks": {
@@ -234,6 +234,9 @@
     "film-12": "smart-silver-gelatin",
     "optical-blue": "smart-film-06",
     "optical-green": "smart-optical-green",
-    "optical-red": "smart-film-10"
+    "optical-red": "smart-film-10",
+    "cyanotype": "smart-vintage-fade",
+    "platinum": "smart-portrait",
+    "split-tone": "smart-cinematic-night-enhanced"
   }
 }

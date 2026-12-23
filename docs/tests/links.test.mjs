@@ -12,7 +12,7 @@ test('Every catalogue LUT can be linked and read',()=>{
   }
 });
 test('Every category round trips and ignores case',()=>{
-  for(const category of ['All','Mobile','Film','Mono']){
+  for(const category of ['All','Mobile','Film','Print','Mono']){
     assert.equal(shareURL(base,'category',category),base+'share/category/'+category.toLowerCase()+'/');
     assert.deepEqual(readShareLink(base+'?category='+category.toUpperCase(),luts),{lut:null,category});
   }

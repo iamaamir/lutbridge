@@ -41,9 +41,9 @@ for item in catalogue:
     tables[item['id']] = g.read_cube(path)
 
 
-def jpeg_bytes(image, profile, budget):
+def jpeg_bytes(image, profile, budget, sprite=False):
     options = {'icc_profile': profile} if profile else {}
-    for quality in (87, 82, 77, 72, 67, 62):
+    for quality in (range(87, 61, -1) if sprite else (87, 82, 77, 72, 67, 62)):
         output = BytesIO()
         image.save(output, format='JPEG', quality=quality, optimize=True, **options)
         data = output.getvalue()
@@ -106,13 +106,13 @@ for key, sample in samples.items():
         if recommendations[item['id']] == key:
             paste(smart, tile, item['thumbnail'])
     paste(fixed, thumbs[key], 26)
-    data = jpeg_bytes(fixed, profiles[key], 200_000)
+    data = jpeg_bytes(fixed, profiles[key], 200_000, sprite=True)
     (assets / (key + '-looks.jpg')).write_bytes(data)
     sample['spriteSha256'] = hashlib.sha256(data).hexdigest()
     print(key, sample['name'])
 default = recommendations['cinematic-night-enhanced']
 paste(smart, thumbs[default], 26)
-data = jpeg_bytes(smart, profiles[default], 200_000)
+data = jpeg_bytes(smart, profiles[default], 200_000, sprite=True)
 (assets / 'smart-looks.jpg').write_bytes(data)
 manifest = {
     'default': default, 'sprite': './assets/samples/smart-looks.jpg',

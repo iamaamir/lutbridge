@@ -21,8 +21,8 @@ run.addEventListener('click',async()=>{
   try {
     frame.width=390;
     frame.height=844;
-    frame.src='../index.html?v=7';
-    await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===27,'Viewer did not initialize.');
+    frame.src='../index.html?v=8';
+    await until(()=>frame.contentDocument?.getElementById('looks')?.children.length===30,'Viewer did not initialize.');
     const d=frame.contentDocument, w=frame.contentWindow;
     const $=id=>d.getElementById(id);
     check($('usage-analytics').disabled && !$('usage-analytics').checked,
@@ -71,7 +71,7 @@ run.addEventListener('click',async()=>{
     await render('Rendered locally');
     check($('look-name').textContent==='Cinematic Night'&&$('look-family').textContent==='Enhanced','Default enhanced look');
     check($('photo-name').textContent==='Quebec at dusk'&&d.body.dataset.sampleMode==='smart','Default smart photograph for Cinematic Night Enhanced');
-    const sampleCatalogue=await (await fetch('../samples.json?v=1')).json();
+    const sampleCatalogue=await (await fetch('../samples.json?v=2')).json();
     const sampleMatches=id=>{
       const key=sampleCatalogue.looks[id];
       return d.body.dataset.sample===key&&$('photo-name').textContent===sampleCatalogue.samples[key].name;
@@ -85,14 +85,19 @@ run.addEventListener('click',async()=>{
         url.pathname===new URL('./share/'+kind+'/'+value+'/',w.location.href).pathname;
     };
     check(cleanLink($('share-look').href,'lut','cinematic-night-enhanced'),'Selected look has a clean share URL');
-    check($('looks').children.length===27,'26 LUTs plus Original');
+    check($('looks').children.length===30,'29 LUTs plus Original');
     check(fits(),'390px viewport has no horizontal page overflow');
+    $('look-about').open=true;
+    check($('about-what').textContent.includes('steel-blue')&&$('about-technical').href.includes('cinematic-night-enhanced'),
+      'Default look displays its own guide and technical link');
+    check(fits(),'Expanded guide fits the mobile viewport');
+    $('look-about').open=false;
     const bar=d.querySelector('.action-bar');
     check(w.getComputedStyle(bar).position==='fixed'&&Math.abs(bar.getBoundingClientRect().bottom-w.innerHeight)<2,'Mobile actions remain at viewport bottom');
     $('browse-looks').click();
     check($('look-dialog').open,'Native look dialog opens');
     check(Math.abs($('look-dialog').getBoundingClientRect().bottom-w.innerHeight)<2,'Mobile dialog is a bottom sheet');
-    for(const [filter,count] of [['Mobile',11],['Film',12],['Mono',4],['All',27]]) {
+    for(const [filter,count] of [['Mobile',11],['Film',12],['Print',3],['Mono',7],['All',30]]) {
       d.querySelector('[data-filter="'+filter+'"]').click();
       check($('look-list').children.length===count,filter+' category contains '+count+' options');
       check(cleanLink($('share-category').href,'category',filter.toLowerCase()),filter+' category has a clean share URL');
@@ -108,6 +113,8 @@ run.addEventListener('click',async()=>{
     await render('Original · no LUT');
     check(!$('look-dialog').open&&button('original').getAttribute('aria-pressed')==='true','Sheet selection synchronizes the strip');
     check(identical(),'Original canvas reproduces the source bytes');
+    check($('about-changes').textContent.includes('bypasses')&&$('about-technical').hidden,
+      'Original shows bypass guidance and no stale technical link');
     check(sampleMatches('cinematic-night-enhanced'),'Original keeps the active smart photograph');
     check(!$('share-look').hasAttribute('href')&&$('share-look').getAttribute('aria-disabled')==='true','Original is not a shareable LUT');
     check($('strength').disabled&&$('download-lut').getAttribute('aria-disabled')==='true'&&!$('export').disabled,'Original disables LUT controls but allows export');
@@ -159,13 +166,21 @@ run.addEventListener('click',async()=>{
     button('portrait').click();button('optical-red').click();button('film-04').click();
     await render('Rendered locally');
     check(sampleMatches('film-04'),'Rapid smart selection resolves to the last look');
-    // Exercise browser photo decoding for all 26 routes, aborting obsolete CUBE requests.
+    const lookCatalogue=await (await fetch('../catalog.json?v=2')).json();
+    // Exercise browser photo decoding and contextual guidance for all 29 routes,
+    // aborting obsolete CUBE requests.
     for(const id of Object.keys(sampleCatalogue.looks)) {
       button(id).click();
       await until(()=>sampleMatches(id),'Wrong or unavailable smart sample: '+id);
+      const item=lookCatalogue.luts.find(look=>look.id===id);
+      for(const field of ['what','changes','when','why','avoid','method']) {
+        if($('about-'+field).textContent!==item.about[field]) throw new Error('Stale guidance: '+id+' / '+field);
+      }
+      if($('about-technical').href!==item.about.technicalURL) throw new Error('Stale math link: '+id);
     }
     await render('Rendered locally');
-    check(Object.keys(sampleCatalogue.looks).length===26,'All 26 LUT selectors load their assigned photographs');
+    check(Object.keys(sampleCatalogue.looks).length===29,'All 29 LUT selectors load their assigned photographs');
+    check(true,'All 29 looks display their own contextual guidance and technical link');
     // A synthetic file, not a real user photo, exercises import and pending decode.
     const canvas=d.createElement('canvas');canvas.width=12;canvas.height=8;
     const ctx=canvas.getContext('2d');ctx.fillStyle='#b36e42';ctx.fillRect(0,0,12,8);

@@ -1,5 +1,5 @@
 // Only public catalogue identifiers belong in a shared URL.
-const categories = ['All','Mobile','Film','Mono'];
+const categories = ['All','Mobile','Film','Print','Mono'];
 const sharePath = /\/share\/(lut|category)\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/(?:index\.html)?)?$/;
 
 export function readShareLink(href,luts) {

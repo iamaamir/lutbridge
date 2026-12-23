@@ -36,13 +36,13 @@ test('arbitrary filenames, queries, IDs, event names and objects are rejected',(
 });
 test('category, photo and Original export are fixed events',()=>{
   const {calls,analytics}=setup();
-  for(const category of ['All','Mobile','Film','Mono']) {
+  for(const category of ['All','Mobile','Film','Print','Mono']) {
     analytics.event('category-opened',category);analytics.event('category-share-click',category);
   }
   analytics.event('photo-opened');analytics.event('photo-export-started','original');
   assert.deepEqual(calls.map(x=>x.url.searchParams.get('p')),[
     'category-opened/all','category-share-click/all','category-opened/mobile','category-share-click/mobile',
-    'category-opened/film','category-share-click/film','category-opened/mono','category-share-click/mono',
+    'category-opened/film','category-share-click/film','category-opened/print','category-share-click/print','category-opened/mono','category-share-click/mono',
     'photo-opened','photo-export-started/original']);
 });
 test('pageview is emitted once and strips URL data to validated public routes',()=>{

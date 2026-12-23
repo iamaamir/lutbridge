@@ -73,11 +73,11 @@ h1 { font-size: clamp(25px, 3vw, 32px); letter-spacing: -.65px; line-height: 1.1
 #browse-looks span { font-size: 20px; vertical-align: -1px; margin-left: 3px; }
 .looks { display: flex; gap: 9px; overflow-x: auto; overflow-y: hidden; padding: 4px 3px 9px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .look { display: flex; flex: 0 0 calc((100% - 27px) / 4); flex-direction: column; gap: 5px; min-width: 80px; text-align: center; border: 0; padding: 2px; border-radius: 8px; scroll-snap-align: start; }
-.thumbnail { aspect-ratio: 1.2; background-image: var(--sprite, url("./assets/looks-street.jpg")); background-size: 500% 600%; background-repeat: no-repeat; border-radius: 6px; display: block; background-color: #dad8d0; }
-body[data-sample=dunes] { --sprite: url("./assets/looks.jpg?v=2"); }
-body[data-sample=night] { --sprite: url("./assets/looks-night.jpg"); }
-body[data-sample=building] { --sprite: url("./assets/looks-building.jpg"); }
-body[data-sample=street] { --sprite: url("./assets/looks-street.jpg"); }
+.thumbnail { aspect-ratio: 1.2; background-image: var(--sprite, url("./assets/looks-street.jpg?v=2")); background-size: 500% 600%; background-repeat: no-repeat; border-radius: 6px; display: block; background-color: #dad8d0; }
+body[data-sample=dunes] { --sprite: url("./assets/looks.jpg?v=3"); }
+body[data-sample=night] { --sprite: url("./assets/looks-night.jpg?v=2"); }
+body[data-sample=building] { --sprite: url("./assets/looks-building.jpg?v=2"); }
+body[data-sample=street] { --sprite: url("./assets/looks-street.jpg?v=2"); }
 .look .thumbnail { aspect-ratio: 1.2; }
 .look[aria-pressed=true] .thumbnail { outline: 2px solid var(--accent); outline-offset: 2px; }
 .look[aria-pressed=true] .look-label { color: var(--accent); font-weight: 750; }
@@ -93,6 +93,14 @@ body[data-sample=street] { --sprite: url("./assets/looks-street.jpg"); }
 .actions > * { min-height: 49px; display: flex; align-items: center; justify-content: center; border-radius: 8px; text-align: center; font-size: 15px; padding: 8px 10px; }
 .hint { color: var(--muted); font-size: 12px; margin-top: 8px; }
 .export-status { text-align: center; }
+.look-about { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 0 16px; }
+.look-about summary { min-height: 44px; padding: 11px 0; cursor: pointer; font-weight: 650; color: var(--accent); }
+.look-guide { padding: 0 0 14px; font-size: 14px; line-height: 1.5; }
+.look-guide p { color: var(--text); }
+.look-guide dl { margin: 12px 0; }
+.look-guide dt { font-weight: 650; margin: 12px 0 3px; }
+.look-guide dd { color: var(--muted); margin: 0; }
+.look-guide a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); text-decoration: underline; }
 .about { border-top: 1px solid var(--line); margin-top: 24px; font-size: 13px; color: var(--muted); padding-top: 8px; }
 .about summary { min-height: 44px; padding: 10px 0; cursor: pointer; color: var(--text); font-weight: 600; }
 .about p { margin: 0 0 10px; }
@@ -104,8 +112,8 @@ footer { padding: 12px 16px max(20px, env(safe-area-inset-bottom)); font-size: 1
 .sheet-header { flex-shrink: 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .sheet-header h2 { font-size: 23px; letter-spacing: -.5px; }
 .close { border: 0; width: 44px; padding: 0; font-size: 27px; }
-.filters { display: flex; border-bottom: 1px solid var(--line); gap: 10px; flex-shrink: 0; }
-.filters button { flex: 1; border: 0; border-radius: 0; color: var(--muted); padding: 8px 5px; border-bottom: 3px solid transparent; }
+.filters { display: flex; border-bottom: 1px solid var(--line); gap: 2px; flex-shrink: 0; }
+.filters button { flex: 1; border: 0; border-radius: 0; color: var(--muted); padding: 8px 3px; font-size: 14px; border-bottom: 3px solid transparent; }
 .filters button[aria-pressed=true] { border-bottom-color: var(--accent); color: var(--accent); font-weight: 750; }
 .look-list { display: flex; flex: 1 1 auto; flex-direction: column; overflow-y: auto; overscroll-behavior: contain; min-height: 0; padding-block: 6px; gap: 3px; }
 .look-row { flex: 0 0 auto; display: grid; grid-template-columns: 76px minmax(0, 1fr) 22px; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 9px; border: 1px solid transparent; border-radius: 9px; }

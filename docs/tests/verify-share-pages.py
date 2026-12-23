@@ -34,7 +34,7 @@ class Metadata(HTMLParser):
 
 catalog = json.loads((DOCS / 'catalog.json').read_text())['luts']
 routes = [('share/lut/' + item['id'] + '/', item['id']) for item in catalog]
-routes += [('share/category/' + key + '/', None) for key in ('all', 'mobile', 'film', 'mono')]
+routes += [('share/category/' + key + '/', None) for key in ('all', 'mobile', 'film', 'print', 'mono')]
 routes += [('', None)]
 titles, images, urls = set(), set(), set()
 for route, lut in routes:
@@ -64,9 +64,9 @@ for route, lut in routes:
     assert 'Photo:' in tags['og:image:alt']
     html = (DOCS / route / 'index.html').read_text()
     prefix = '../../../' if route else './'
-    assert urljoin(url, prefix + 'app.mjs?v=7') == SITE + 'app.mjs?v=7'
-    assert 'src="' + prefix + 'app.mjs?v=7"' in html
+    assert urljoin(url, prefix + 'app.mjs?v=8') == SITE + 'app.mjs?v=8'
+    assert 'src="' + prefix + 'app.mjs?v=8"' in html
     assert 'Share preview:' in html and 'same photo license' in html
-assert len(images) == len(catalog) == 26
-assert len(titles) == len(urls) == 31
-print('PASS: 30 static share pages and root metadata, 26 unique credited JPEGs.')
+assert len(images) == len(catalog) == 29
+assert len(titles) == len(urls) == 35
+print('PASS: 34 static share pages and root metadata, 29 unique credited JPEGs.')

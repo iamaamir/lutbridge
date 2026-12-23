@@ -28,7 +28,7 @@ for item in catalog['luts']:
     path = Path(mapping.get(item['path'], args.root/item['path']))
     assert hashlib.sha256(path.read_bytes()).hexdigest() == item['sha256'], item['id']
     tables.append((item['thumbnail'], g.read_cube(path)))
-assert sorted(index for index, _ in tables) == list(range(26)), 'Unexpected sprite indices'
+assert sorted(index for index, _ in tables) == list(range(26)) + [27, 28, 29], 'Unexpected sprite indices'
 
 assets = DOCS/'assets'
 icc = ImageCms.ImageCmsProfile(ImageCms.createProfile('sRGB'))

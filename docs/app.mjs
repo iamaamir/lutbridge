@@ -1,6 +1,6 @@
 import { parseCube } from './lut.mjs';
-import { readShareLink, shareURL, deliverShare } from './links.mjs?v=5';
-import { createAnalytics } from './analytics.mjs?v=1';
+import { readShareLink, shareURL, deliverShare } from './links.mjs?v=6';
+import { createAnalytics } from './analytics.mjs?v=2';
 
 const $ = id => document.getElementById(id);
 const MAX_PREVIEW_SIDE = 1400;
@@ -14,7 +14,10 @@ const fixedSamples = {
   building: {src:asset('./assets/building.jpg'),name:'Orange building',credit:'Aamir Khan · used with permission'}
 };
 const original = {
-  id:'original', name:'Original', group:'', description:'No creative color transform.', thumbnail:26
+  id:'original', name:'Original', group:'', description:'No creative color transform.', thumbnail:26,
+  about:{what:'The ungraded source photograph.',changes:'None. Original bypasses all LUT color processing.',
+    when:'Check the source before choosing a look.',why:'Compare your grade against the original colors and tones.',
+    avoid:'Choose a LUT when you want a creative color direction.',method:'No LUT is applied.'}
 };
 const featured = ['cinematic-night','cinematic-night-enhanced','teal-orange-enhanced','teal-orange'];
 const before = $('before'), after = $('after');
@@ -32,7 +35,7 @@ const status = message => { $('preview-status').textContent = message; };
 const exportStatus = message => { $('export-status').textContent = message; };
 const strength = () => selected?.id==='original' ? 0 : Number($('strength').value) / 100;
 const lookTitle = item => item.group==='Enhanced' ? item.name.replace(/ Enhanced$/,'') : item.name;
-const familyTitle = item => ({Film:'Film-inspired',Optical:'Optical filter'}[item.group] ?? item.group);
+const familyTitle = item => ({Film:'Film-inspired',Optical:'Optical filter',Print:'Print & Toning'}[item.group] ?? item.group);
 const lookFullName = item => item.group==='Core' || item.group==='Enhanced' ?
   lookTitle(item)+' · '+item.group : item.name;
 const rawURL = item => 'https://raw.githubusercontent.com/iamaamir/lutbridge/' +
@@ -101,7 +104,7 @@ function orderedLooks() {
 function matchesFilter(item) {
   if(filter==='All') return true;
   if(filter==='Mobile') return item.group==='Core'||item.group==='Enhanced';
-  if(filter==='Mono') return item.group==='Optical'||item.id==='silver-gelatin';
+  if(filter==='Mono') return item.group==='Optical'||item.group==='Print'||item.id==='silver-gelatin';
   return item.group===filter;
 }
 function thumbnail(item) {
@@ -248,6 +251,17 @@ async function selectLut(item, userSelected=false) {
   $('look-family').hidden=!item.group;
   $('look-name').textContent=lookTitle(item);
   $('look-description').textContent=item.description;
+  for(const field of ['what','changes','when','why','avoid','method']) {
+    $('about-'+field).textContent=item.about[field];
+  }
+  const technical=$('about-technical');
+  if(item.about.technicalURL) {
+    technical.href=item.about.technicalURL;
+    technical.hidden=false;
+  } else {
+    technical.removeAttribute('href');
+    technical.hidden=true;
+  }
   setShareTarget('look',item.id==='original'?null:item.id,lookFullName(item));
   updateSelection(item);
   if(sampleMode==='smart') {
@@ -289,7 +303,7 @@ function refreshSampleMode() {
   })[sampleMode]);
   const current=sampleCatalogue?.samples[source?.key];
   const sprite=sampleMode==='smart' ? sampleCatalogue?.sprite : sampleMode==='fixed' ? current?.sprite : null;
-  if(sprite) document.body.style.setProperty('--sprite','url("'+asset(sprite)+'")');
+  if(sprite) document.body.style.setProperty('--sprite','url("'+asset(sprite+'?v=2')+'")');
   else document.body.style.removeProperty('--sprite');
   $('thumbnail-note').textContent=sampleProblem || ({
     smart:'Smart samples · each look uses a suitable photograph.',
@@ -442,12 +456,14 @@ async function init() {
     worker.onmessage=handleWorker;
     worker.onerror=()=>{workerFailed=true;busy=false;exportJob=null;controls();status('Render worker unavailable. Reload in a modern browser.');};
     const [response,samplesResponse]=await Promise.all([
-      fetch(asset('./catalog.json')),fetch(asset('./samples.json?v=1'))
+      fetch(asset('./catalog.json?v=2')),fetch(asset('./samples.json?v=2'))
     ]);
     if(!response.ok || !samplesResponse.ok)throw new Error('Could not load the LUT or sample catalogue.');
     [catalogue,sampleCatalogue]=await Promise.all([response.json(),samplesResponse.json()]);
-    if(catalogue.luts.length!==26 || !sampleCatalogue.samples[sampleCatalogue.default] ||
-      catalogue.luts.some(item=>!sampleCatalogue.samples[sampleCatalogue.looks[item.id]]))
+    if(catalogue.luts.length!==29 || !sampleCatalogue.samples[sampleCatalogue.default] ||
+      catalogue.luts.some(item=>!sampleCatalogue.samples[sampleCatalogue.looks[item.id]] ||
+        ['what','changes','when','why','avoid','method'].some(field=>!item.about?.[field]) ||
+        !item.about.technicalURL?.startsWith('https://github.com/iamaamir/lutbridge/blob/main/')))
       throw new Error('Catalogue is incomplete.');
     analytics=createAnalytics({lutIds:catalogue.luts.map(item=>item.id),location,
       platform:navigator,topLevel:window.top===window,
@@ -510,7 +526,7 @@ async function init() {
     const initial=route.category?original:catalogue.luts.find(item=>item.id===(route.lut??'cinematic-night-enhanced'));
     if(route.category) {
       const representative={All:'teal-orange-enhanced',Mobile:'cinematic-night-enhanced',
-        Film:'film-04',Mono:'optical-red'}[route.category];
+        Film:'film-04',Print:'cyanotype',Mono:'optical-red'}[route.category];
       loadSample(sampleCatalogue.looks[representative]);
     }
     await selectLut(initial);

@@ -16,10 +16,11 @@ DOCS = Path(__file__).resolve().parents[1]
 SITE = 'https://iamaamir.github.io/lutbridge/'
 CATALOGUE = json.loads((DOCS / 'catalog.json').read_text())['luts']
 CATEGORIES = {
-    'all': ('All LUTs', 'Explore all 26 LUTBridge color and monochrome looks.', 'teal-orange-enhanced'),
+    'all': ('All LUTs', 'Explore LUTBridge color and monochrome looks.', 'teal-orange-enhanced'),
     'mobile': ('Mobile LUTs', '11 original Core and Enhanced looks for mobile photography.', 'cinematic-night-enhanced'),
     'film': ('Film LUTs', '12 film-inspired color palettes for creative grading.', 'film-04'),
-    'mono': ('Monochrome LUTs', 'Silver Gelatin and three optical-filter approximations.', 'optical-red'),
+    'print': ('Photographic Print & Toning', 'Cyanotype, Platinum and Split Tone: three original toned monochrome looks.', 'cyanotype'),
+    'mono': ('Monochrome LUTs', 'Silver Gelatin, optical filters and toned monochrome looks.', 'optical-red'),
 }
 OG_START = '<!-- Generated share metadata -->'
 OG_END = '<!-- End generated share metadata -->'
@@ -129,7 +130,7 @@ def render(template, path, title, description, representative, card, item=None):
         html = html.replace('href="./', 'href="../../../').replace('src="./', 'src="../../../')
         if item:
             name = item['name'].removesuffix(' Enhanced')
-            group = {'Film': 'Film-inspired', 'Optical': 'Optical filter'}.get(item['group'], item['group'])
+            group = {'Film': 'Film-inspired', 'Optical': 'Optical filter', 'Print': 'Print & Toning'}.get(item['group'], item['group'])
             html = html.replace('id="look-name">Cinematic Night', f'id="look-name">{escape(name)}')
             html = html.replace('id="look-family">Enhanced', f'id="look-family">{escape(group)}')
             html = html.replace('Steel-blue twilight, richer amber lights · night streets.',
